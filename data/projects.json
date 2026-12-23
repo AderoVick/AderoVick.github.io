@@ -1,5 +1,27 @@
 [
   {
+    "repo": "panel-linkage-uncertainty",
+    "title": "Record-Linkage Ambiguity in Panel Surveys",
+    "summary": "Exact counting of optimal record links across survey waves and a joint Bayesian model that removes linkage bias from labour-force gross flows.",
+    "category": "Research",
+    "language": "Python",
+    "topics": [
+      "Record Linkage",
+      "Survey Statistics",
+      "Bayesian Inference",
+      "Monte Carlo",
+      "Python",
+      "Research"
+    ],
+    "websiteUrl": "https://aderovick.github.io/panel-linkage-uncertainty/",
+    "appUrl": "",
+    "repoUrl": "https://github.com/AderoVick/panel-linkage-uncertainty",
+    "updatedAt": "2026-12-23T16:06:02Z",
+    "status": "Working paper",
+    "featured": true,
+    "stars": 0
+  },
+  {
     "repo": "AderoVick.github.io",
     "title": "AderoVick Digital Hub",
     "summary": "Central platform for live applications, analytical services, client orders and published work.",
@@ -17,27 +39,6 @@
     "status": "Live",
     "featured": true,
     "stars": 1
-  },
-  {
-    "repo": "panel-linkage-uncertainty",
-    "title": "Record-Linkage Ambiguity in Panel Surveys",
-    "summary": "Exact counting of optimal record links across survey waves and a joint Bayesian model that removes linkage bias from labour-force gross flows.",
-    "category": "Research",
-    "language": "Python",
-    "topics": [
-      "Record Linkage",
-      "Survey Statistics",
-      "Bayesian Inference",
-      "Monte Carlo",
-      "Python"
-    ],
-    "websiteUrl": "https://aderovick.github.io/panel-linkage-uncertainty/",
-    "appUrl": "",
-    "repoUrl": "https://github.com/AderoVick/panel-linkage-uncertainty",
-    "updatedAt": "2026-12-23T18:00:00Z",
-    "status": "Working paper",
-    "featured": true,
-    "stars": 0
   },
   {
     "repo": "stem-arma-lab",
