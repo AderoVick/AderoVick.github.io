@@ -52,11 +52,11 @@
       "Analytics",
       "Urban Analytics"
     ],
-    "websiteUrl": "",
+    "websiteUrl": "https://aderovick.github.io/city-insights-platform/",
     "appUrl": "",
     "repoUrl": "https://github.com/AderoVick/city-insights-platform",
     "updatedAt": "2025-11-16T19:50:48Z",
-    "status": "Source available",
+    "status": "Live",
     "featured": true,
     "stars": 1
   },
@@ -74,11 +74,11 @@
       "Python",
       "Full-stack Analytics"
     ],
-    "websiteUrl": "",
+    "websiteUrl": "https://aderovick.github.io/urban-analytics-suite/",
     "appUrl": "",
     "repoUrl": "https://github.com/AderoVick/urban-analytics-suite",
     "updatedAt": "2025-11-05T07:48:00Z",
-    "status": "Source available",
+    "status": "Live",
     "featured": true,
     "stars": 0
   },
@@ -96,11 +96,11 @@
       "Jupyter Notebook",
       "Data Portfolio"
     ],
-    "websiteUrl": "",
+    "websiteUrl": "https://aderovick.github.io/victor-analytics-portfolio/",
     "appUrl": "",
     "repoUrl": "https://github.com/AderoVick/victor-analytics-portfolio",
     "updatedAt": "2025-11-05T07:56:41Z",
-    "status": "Source available",
+    "status": "Live",
     "featured": false,
     "stars": 2
   }

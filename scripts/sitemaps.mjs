@@ -1,0 +1,48 @@
+// Run npm run sitemap to regenerate both formats. npm run check detects drift.
+import { readFileSync, writeFileSync } from 'node:fs';
+import { strict as assert } from 'node:assert';
+import { fileURLToPath } from 'node:url';
+import { resolve } from 'node:path';
+
+const root = fileURLToPath(new URL('../', import.meta.url));
+const base = 'https://aderovick.github.io/';
+const read = file => readFileSync(resolve(root, file), 'utf8').replaceAll('\r\n', '\n');
+const write = process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)
+  && process.argv.includes('--write');
+
+// Only public content belongs here. Keep demo flows, errors and admin out.
+const pages = [
+  '', 'portfolio/', 'research-consulting/', 'guides/survey-response-rates/',
+  'privacy.html', 'terms.html', 'security.html'
+];
+// These pages live in separate public GitHub Pages repositories on this host.
+const projects = [
+  'stem-arma-lab/', 'stem-arma-lab/DEPLOYMENT.html', 'stem-arma-lab/CHANGELOG.html',
+  'stem-arma-lab/UPGRADE_SUMMARY.html', 'city-insights-platform/', 'urban-analytics-suite/',
+  'victor-analytics-portfolio/', 'victor-analytics-portfolio/powerbi/'
+];
+const home = read('index.html');
+const urls = [...pages, ...projects].map(route => base + route);
+assert.equal(new Set(urls).size, urls.length, 'Duplicate sitemap entry');
+for (const route of pages) {
+  const file = route === '' || route.endsWith('/') ? route + 'index.html' : route;
+  const html = read(file);
+  assert.ok(html.includes('rel="canonical" href="' + base + route + '"'), 'Missing canonical for ' + file);
+  assert.doesNotMatch(html, /<meta\b[^>]*\bnoindex\b/i, file + ' is marked noindex');
+}
+for (const route of projects) {
+  assert.ok(home.includes('href="' + route + '"'), 'Missing homepage link for ' + route);
+}
+const xml = [
+  '<?xml version="1.0" encoding="UTF-8"?>',
+  '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+  ...urls.map(url => '  <url><loc>' + url.replaceAll('&', '&amp;') + '</loc></url>'),
+  '</urlset>', ''
+].join('\n');
+const robots = read('robots.txt').split('\n');
+for (const [file, content] of [['sitemap.xml', xml], ['sitemap.txt', urls.join('\n') + '\n']]) {
+  assert.ok(robots.includes('Sitemap: ' + base + file), 'Missing robots.txt entry for ' + file);
+  if (write) writeFileSync(resolve(root, file), content, 'utf8');
+  else assert.equal(read(file), content, file + ' is stale. Run npm run sitemap.');
+}
+console.log('Checked XML and text sitemaps for ' + urls.length + ' public pages.');

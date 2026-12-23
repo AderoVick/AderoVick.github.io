@@ -8,6 +8,7 @@
     "dev": "wrangler pages dev .",
     "deploy": "wrangler pages deploy . --project-name=aderovick-digital-hub",
     "sync-projects": "python scripts/sync_projects.py",
+    "sitemap": "node scripts/sitemaps.mjs --write",
     "check": "node scripts/check.mjs"
   },
   "devDependencies": {
