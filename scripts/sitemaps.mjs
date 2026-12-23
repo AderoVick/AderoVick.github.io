@@ -12,7 +12,7 @@ const write = process.argv[1] && resolve(process.argv[1]) === fileURLToPath(impo
 
 // Only public content belongs here. Keep demo flows, errors and admin out.
 const pages = [
-  '', 'portfolio/', 'research-consulting/', 'guides/survey-response-rates/',
+  '', 'portfolio/', 'research/', 'research-consulting/', 'guides/survey-response-rates/',
   'privacy.html', 'terms.html', 'security.html', 'liftscope/'
 ];
 // These pages live in separate public GitHub Pages repositories on this host.
@@ -20,7 +20,8 @@ const projects = [
   'stem-arma-lab/', 'stem-arma-lab/DEPLOYMENT.html', 'stem-arma-lab/CHANGELOG.html',
   'stem-arma-lab/UPGRADE_SUMMARY.html', 'city-insights-platform/', 'urban-analytics-suite/',
   'victor-analytics-portfolio/', 'victor-analytics-portfolio/powerbi/',
-  'panel-linkage-uncertainty/', 'panel-linkage-uncertainty/paper.html'
+  'panel-linkage-uncertainty/', 'panel-linkage-uncertainty/paper.html',
+  'panel-linkage-uncertainty/paper.pdf'
 ];
 const home = read('index.html');
 const urls = [...pages, ...projects].map(route => base + route);

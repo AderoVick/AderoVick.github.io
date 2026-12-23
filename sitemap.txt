@@ -1,5 +1,6 @@
 https://aderovick.github.io/
 https://aderovick.github.io/portfolio/
+https://aderovick.github.io/research/
 https://aderovick.github.io/research-consulting/
 https://aderovick.github.io/guides/survey-response-rates/
 https://aderovick.github.io/privacy.html
@@ -16,3 +17,4 @@ https://aderovick.github.io/victor-analytics-portfolio/
 https://aderovick.github.io/victor-analytics-portfolio/powerbi/
 https://aderovick.github.io/panel-linkage-uncertainty/
 https://aderovick.github.io/panel-linkage-uncertainty/paper.html
+https://aderovick.github.io/panel-linkage-uncertainty/paper.pdf

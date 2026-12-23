@@ -131,6 +131,7 @@ h1 span{color:var(--blue)}
 .published{padding-top:2.8rem;border-top:1px solid #cfdbed;gap:1.5rem}
 .published .btn{flex:none}
 .published+.published{margin-top:2.8rem}
+.all-research{margin-top:2.6rem;padding-top:1.6rem;border-top:1px solid #cfdbed}
 .small{font-size:.85rem;color:#516280;line-height:1.55}
 .experiment{padding:clamp(22px,2.4vw,38px);border-radius:16px;border:1px solid var(--line);background:#fff}
 .choices{display:flex;gap:10%;margin:1.2rem 0 1.6rem}

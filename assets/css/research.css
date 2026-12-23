@@ -67,6 +67,37 @@
 .guide-end { padding:clamp(1.4rem,3vw,2.4rem); border-radius:18px; margin-top:3rem; }
 .guide-end h2 { margin-top:0; }
 .guide-end .btn { margin-top:1.4rem; }
+/* Research and publications page */
+.pub-jump { display:flex; flex-wrap:wrap; gap:.6rem 1.5rem; margin-top:2rem; font-size:.95rem; font-weight:600; }
+.pub-jump a { color:#1346d5; border-bottom:1px solid #b5c6f2; padding-bottom:2px; }
+.pub-jump a:hover { color:#0c37ad; border-color:currentColor; }
+.pub-stats { margin:0 0 1rem; }
+.pub-stats div { padding:.95rem 0; border-bottom:1px solid var(--line); }
+.pub-stats div:first-child { padding-top:0; }
+.pub-stats dt { font-family:var(--display); font-weight:750; font-size:1.55rem; letter-spacing:-.035em; line-height:1.2; color:var(--ink); font-variant-numeric:tabular-nums; }
+.pub-stats dd { margin:.25rem 0 0; color:var(--gray); font-size:.95rem; line-height:1.5; }
+.pubs .aside-copy { font-size:1rem; line-height:1.6; }
+.pub-list, .code-list { min-width:0; }
+.pub { padding-block:1.9rem; border-top:1px solid var(--line); min-width:0; }
+.pub:first-child { padding-top:.4rem; border-top:0; }
+.pub h3 { font-size:clamp(1.3rem,1.85vw,1.62rem); line-height:1.3; margin:.45rem 0 .55rem; }
+.pub h3 a:hover { color:#0c37ad; }
+.pub-meta { color:var(--ink); font-weight:550; font-size:.98rem; }
+.pub-meta em { font-weight:500; }
+.pub-abstract { color:var(--gray); line-height:1.72; margin-top:.75rem; }
+.pub-links { display:flex; flex-wrap:wrap; gap:.55rem 1.4rem; margin-top:1rem; font-size:.95rem; }
+.pub-links a, .pub summary { font-weight:600; color:#1346d5; text-decoration:underline; text-underline-offset:.2em; text-decoration-color:#97afea; }
+.pub-links a:hover, .pub summary:hover { text-decoration-color:currentColor; }
+.pub details { margin-top:.9rem; font-size:.95rem; }
+.pub summary { cursor:pointer; width:fit-content; }
+.pub pre { max-width:100%; margin:.75rem 0 0; padding:1rem 1.1rem; background:var(--pale); border:1px solid var(--line); border-radius:10px; overflow-x:auto; font:.8rem/1.55 ui-monospace,"Cascadia Code",Consolas,monospace; color:var(--ink); }
+.wash .pub pre { background:white; }
+.code-list { list-style:none; margin:0; padding:0; }
+.code-list li { display:grid; gap:.3rem; padding-block:1.25rem; border-top:1px solid #d3ddef; }
+.code-list li:first-child { padding-top:.4rem; border-top:0; }
+.code-list a { font-family:var(--display); font-size:1.2rem; letter-spacing:-.03em; color:var(--ink); width:fit-content; }
+.code-list a:hover { color:#0c37ad; }
+.code-list span { color:var(--gray); line-height:1.65; }
 @media(max-width:900px){
   .split, .editorial .section.split { grid-template-columns:1fr; gap:1.6rem; }
   .lead .split { gap:2.75rem; }

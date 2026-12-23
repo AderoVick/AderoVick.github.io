@@ -125,7 +125,8 @@ function renderPosts() {
 function commandItems() {
   const staticItems = [
     { title: 'Research consulting', subtitle: 'Survey design, statistical analysis and dashboards', url: 'research-consulting/', icon: 'RC' },
-    { title: 'Victor Odhiambo', subtitle: 'Portfolio and research', url: 'portfolio/', icon: 'VO' },
+    { title: 'Victor Odhiambo', subtitle: 'Portfolio and CV', url: 'portfolio/', icon: 'VO' },
+    { title: 'Research and publications', subtitle: 'Working papers, a journal article and guides', url: 'research/', icon: 'RP' },
     { title: 'Survey response rates', subtitle: 'Interactive guide to weighting', url: 'guides/survey-response-rates/', icon: '01' },
     { title: config.demoMode ? 'Preview an order' : 'Place a new order', subtitle: config.demoMode ? 'Demo requests stay in this browser' : 'Submit a project request and receive a tracking code', url: 'order.html', icon: '02' },
     { title: 'Track an order', subtitle: 'Open the client portal', url: 'portal.html', icon: 'CP' },
