@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Research and Publications | Victor Odhiambo, Statistician</title>
-<meta name="description" content="Working papers, a peer-reviewed article and survey methods guides by Kenyan statistician Victor Odhiambo, covering record linkage, panel surveys and labour-force statistics. Includes open code and PDFs.">
+<meta name="description" content="Working papers, a peer-reviewed article and survey methods guides by Kenyan statistician Victor Odhiambo, covering record linkage, panel surveys, labour-force statistics and AI evaluation. Includes open code and PDFs.">
 <meta name="author" content="Victor Odhiambo">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://aderovick.github.io/research/">
@@ -60,6 +60,21 @@
           "position": 1,
           "item": {
             "@type": "ScholarlyArticle",
+            "@id": "https://aderovick.github.io/reasoning-reliability/#paper",
+            "headline": "Right answer, wrong reasoning: estimating how often correct answers rest on invalid reasoning, with imperfect verifiers and a small expert audit",
+            "author": {"@type": "Person", "@id": "https://aderovick.github.io/portfolio/#victor", "name": "Victor Odhiambo"},
+            "datePublished": "2026-12-23",
+            "url": "https://aderovick.github.io/reasoning-reliability/",
+            "encoding": {"@type": "MediaObject", "contentUrl": "https://aderovick.github.io/reasoning-reliability/paper.pdf", "encodingFormat": "application/pdf"},
+            "isBasedOn": "https://github.com/AderoVick/reasoning-reliability",
+            "license": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "ScholarlyArticle",
             "@id": "https://aderovick.github.io/panel-linkage-uncertainty/#paper",
             "headline": "When the best match is not unique: record-linkage ambiguity and labour-force gross flows in panel household surveys",
             "author": [{"@type": "Person", "@id": "https://aderovick.github.io/portfolio/#victor", "name": "Victor Odhiambo"}, {"@type": "Person", "name": "Happiness Atieno Otieno"}],
@@ -73,7 +88,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 2,
+          "position": 3,
           "item": {
             "@type": "ScholarlyArticle",
             "@id": "https://doi.org/10.58283/fce.v2i2.143",
@@ -88,7 +103,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 3,
+          "position": 4,
           "item": {
             "@type": "Article",
             "@id": "https://aderovick.github.io/guides/survey-response-rates/#article",
@@ -119,7 +134,7 @@
       <div>
         <p class="kicker">Research</p>
         <h1>Research and <span>publications</span></h1>
-        <p class="dek">My research is on survey methods and applied statistics: how record linkage, nonresponse and design choices change the numbers that reach a report. Each working paper comes with its code, so you can rerun every table.</p>
+        <p class="dek">My research is on survey methods and applied statistics: how record linkage, nonresponse and design choices change the numbers that reach a report, and how to measure whether an AI model's reasoning holds up. Each working paper comes with its code, so you can rerun every table.</p>
         <p class="small"><a class="read" href="https://odhiambo-publications.lush-bear-8096.chatgpt.site/">Visit my research library</a> to search articles, open PDFs and copy citations.</p>
         <nav class="pub-jump" aria-label="On this page">
           <a href="#working-papers">Working papers</a><a href="#peer-reviewed">Peer-reviewed articles</a><a href="#guides">Methods guides</a><a href="#code">Open code</a>
@@ -146,6 +161,31 @@
       <p class="aside-copy">Not yet peer reviewed. The code, data-generating process and results are public.</p>
     </div>
     <div class="pub-list">
+      <article class="pub" aria-labelledby="pub-reasoning">
+        <p class="type">Working paper · 23 December 2026 · Open code</p>
+        <h3 id="pub-reasoning"><a href="../reasoning-reliability/">Right answer, wrong reasoning: estimating how often correct answers rest on invalid reasoning, with imperfect verifiers and a small expert audit</a></h3>
+        <p class="pub-meta">Victor Odhiambo</p>
+        <p class="pub-abstract">AI benchmarks score the final answer, but a correct answer can rest on invalid working. In a simulation study with known ground truth, 6.4–25.6% of correct answers rested on invalid reasoning. Verifier scores taken at face value were biased, and a label-free latent class model understated the share when the verifiers shared blind spots. A two-phase audit, in which verifier flags only decide which answers an expert checks, was unbiased in every setting. With 100 expert checks it was more accurate than a random audit of 400.</p>
+        <div class="pub-links">
+          <a href="../reasoning-reliability/paper.html">Read online</a>
+          <a href="../reasoning-reliability/paper.pdf">PDF</a>
+          <a href="../reasoning-reliability/#demo">Step checker demo</a>
+          <a href="../reasoning-reliability/brief.html">Brief for evaluation teams</a>
+          <a href="https://github.com/AderoVick/reasoning-reliability">Code on GitHub</a>
+        </div>
+        <details>
+          <summary>Cite this paper</summary>
+<pre><code>@techreport{odhiambo2026reasoning,
+  author      = {Odhiambo, Victor},
+  title       = {Right answer, wrong reasoning: estimating how often correct
+                 answers rest on invalid reasoning, with imperfect verifiers
+                 and a small expert audit},
+  institution = {AderoVick working papers},
+  year        = {2026},
+  url         = {https://aderovick.github.io/reasoning-reliability/}
+}</code></pre>
+        </details>
+      </article>
       <article class="pub" aria-labelledby="pub-linkage">
         <p class="type">Working paper · 23 December 2026 · Open code</p>
         <h3 id="pub-linkage"><a href="../panel-linkage-uncertainty/">When the best match is not unique: record-linkage ambiguity and labour-force gross flows in panel household surveys</a></h3>
@@ -240,6 +280,7 @@
         <p class="aside-copy">These tools run in your browser or install from GitHub.</p>
       </div>
       <ul class="code-list">
+        <li><a href="https://github.com/AderoVick/reasoning-reliability"><strong>stepaudit</strong></a><span>Python toolkit for auditing AI reasoning: an exact step checker, latent class models of verifiers and two-phase audit designs, with the study behind the working paper.</span></li>
         <li><a href="https://github.com/AderoVick/panel-linkage-uncertainty"><strong>linkflow</strong></a><span>Python package for exact ambiguity analysis in within-household record linkage, with the Monte Carlo study behind the working paper.</span></li>
         <li><a href="https://aderovick.github.io/stem-arma-lab/"><strong>TextPulse Forecast Lab</strong></a><span>Tests whether ARIMA forecasts of topic mentions in dated text beat a simple baseline.</span></li>
         <li><a href="../liftscope/"><strong>LiftScope</strong></a><span>Estimates campaign lift against a synthetic control, a weighted mix of markets where the campaign did not run.</span></li>
