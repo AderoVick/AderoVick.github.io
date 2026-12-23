@@ -1,0 +1,9 @@
+{
+  "name": "liftscope-geo-analysis",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test data.test.cjs model.test.cjs export.test.cjs"
+  }
+}

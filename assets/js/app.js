@@ -1,5 +1,15 @@
 const config = window.ADEROVICK_CONFIG;
 const state = { projects: [], services: [], posts: [], projectFilter: 'all', search: '' };
+// This app lives in the hub itself, outside the generated repository catalogue.
+const liftScope = {
+  title: 'LiftScope',
+  category: 'Marketing analytics',
+  summary: 'Estimate incremental orders with a synthetic control. Try simulated data or import a CSV, compare placebo results and download a report.',
+  topics: ['Marketing analytics', 'Synthetic control', 'JavaScript'],
+  status: 'Live',
+  appUrl: 'liftscope/',
+  repoUrl: 'https://github.com/AderoVick/AderoVick.github.io/tree/main/liftscope'
+};
 
 const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
@@ -76,7 +86,7 @@ function renderProjects() {
         ${(project.topics || [project.language, project.category]).filter(Boolean).slice(0, 5).map(tag => `<span class="tag">${escapeHtml(tag)}</span>`).join('')}
       </div>
       <div class="project-actions">${projectButtons(project)}</div>
-      <div class="project-meta">Updated ${formatDate(project.updatedAt)}${Number.isFinite(project.stars) ? ` · ${project.stars} stars` : ''}</div>
+      <div class="project-meta">${project === liftScope ? 'Runs in your browser' : `Updated ${formatDate(project.updatedAt)}`}${Number.isFinite(project.stars) ? ` · ${project.stars} stars` : ''}</div>
     </article>
   `).join('');
 }
@@ -198,15 +208,16 @@ async function initializeData() {
     [state.projects, state.services, state.posts] = await Promise.all([
       getJson('data/projects.json'), getJson('data/services.json'), getJson('data/posts.json')
     ]);
+    state.projects.unshift(liftScope);
     renderProjects();
     renderServices();
     renderPosts();
     renderCommands();
     const count = $('#projectCount');
-    if (count) count.textContent = `${state.projects.length}+`;
+    if (count) count.textContent = String(state.projects.length);
     const sync = $('#syncStatus');
     if (sync) {
-      const latest = [...state.projects].sort((a, b) => new Date(b.updatedAt) - new Date(a.updatedAt))[0];
+      const latest = state.projects.filter(p => p.updatedAt).sort((a, b) => new Date(b.updatedAt) - new Date(a.updatedAt))[0];
       sync.textContent = latest ? `Catalogue refreshed · latest project update ${formatDate(latest.updatedAt)}` : 'Project catalogue ready.';
     }
   } catch (error) {

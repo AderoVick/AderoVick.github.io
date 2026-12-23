@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LiftScope | Campaign Incrementality &amp; Geo Lift Analysis</title>
+<meta name="description" content="Estimate incremental orders and return on ad spend with a synthetic control. Explore a simulated marketing campaign or analyse daily orders from a CSV in your browser.">
+<meta name="theme-color" content="#11223b">
+<meta property="og:title" content="LiftScope · How many orders did your campaign add?">
+<meta property="og:description" content="An interactive marketing measurement lab by Victor Odhiambo. Compare a campaign with its estimated no-ad baseline, inspect model fit and export the results.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aderovick.github.io/liftscope/">
+<meta property="og:image" content="https://aderovick.github.io/liftscope/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="LiftScope estimates 20.6% more orders than the baseline in a simulated campaign.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://aderovick.github.io/liftscope/">
+<link rel="icon" href="mark.svg">
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"LiftScope","url":"https://aderovick.github.io/liftscope/","applicationCategory":"BusinessApplication","operatingSystem":"Web browser","description":"A browser-based campaign incrementality and synthetic control analysis tool for daily market-level order counts.","author":{"@type":"Person","name":"Victor Odhiambo","url":"https://aderovick.github.io/portfolio/"}}
+</script>
+<script defer src="data.js"></script>
+<script defer src="demo.js"></script>
+<script defer src="model.js"></script>
+<script defer src="chart.js"></script>
+<script defer src="export.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to dashboard</a>
+<header class="top">
+  <div class="frame nav">
+    <a href="#overview" class="brand" aria-label="LiftScope overview"><img src="mark.svg" width="35" height="35" alt="">LiftScope</a>
+    <nav aria-label="Analysis">
+      <a href="#overview" aria-current="page"><i data-i="grid"></i>Overview</a>
+      <a href="#diagnostics"><i data-i="pulse"></i>Diagnostics</a>
+      <a href="#method"><i data-i="book"></i>Method</a>
+    </nav>
+    <div class="navbtns">
+      <button class="btn" id="import"><i data-i="upload"></i>Import<span class="wide"> CSV</span></button>
+      <button class="btn ink" id="export"><i data-i="download"></i>Export<span class="wide"> report</span></button>
+    </div>
+  </div>
+</header>
+<main class="frame" id="main">
+  <noscript>This dashboard needs JavaScript to calculate the synthetic control. You can also read the <a href="README.md">method and source notes</a>.</noscript>
+  <div id="error" class="warning" role="alert" hidden></div>
+  <div class="page-head">
+    <div>
+      <div class="heading"><h1 id="heading">Campaign impact</h1><span id="tag" class="tag">Simulated data</span></div>
+      <p id="context">Estimate the orders a campaign added by comparing one market with a weighted mix of other markets.</p>
+    </div>
+    <div class="scenario-wrap">
+      <label class="picker" for="case"><i data-i="layers"></i><select id="case" aria-label="Data scenario">
+        <option value="social">Paid social launch</option>
+        <option value="flat">No added effect</option>
+        <option value="stock">Stock disruption</option>
+      </select><i data-i="chev"></i></label>
+    </div>
+  </div>
+  <section id="overview" aria-label="Campaign impact">
+    <div class="kpis" id="stats" aria-live="polite"></div>
+    <div class="workspace">
+      <section class="plot" aria-labelledby="trend-title">
+        <div class="plot-head">
+          <div><h2 id="trend-title">Order trend</h2></div>
+          <div id="plot-tabs" class="segments" role="group" aria-label="Chart view">
+            <button data-view="orders" aria-pressed="true">Daily</button>
+            <button data-view="gap" aria-pressed="false">Lift</button>
+            <button data-view="sum" aria-pressed="false">Cumulative</button>
+          </div>
+        </div>
+        <div class="legend" id="legend"></div>
+        <div class="graph" id="graph" role="group" aria-label="Interactive daily campaign chart">
+          <svg id="series" role="img" aria-labelledby="chart-title chart-desc"></svg>
+          <div class="tip" id="tip" hidden></div>
+          <input type="range" id="cursor" aria-label="Inspect a date on the chart" min="0" max="83" value="56" aria-describedby="key-help">
+          <span id="key-help" class="sr">Use left and right arrow keys to hear exact values by date. The export menu includes a table of all daily estimates.</span>
+        </div>
+        <div class="totals" id="totals"></div>
+      </section>
+      <section class="card setup" aria-labelledby="setup-title">
+        <div class="row"><h2 id="setup-title">Campaign setup</h2><button id="reset" class="quiet"><i data-i="reset"></i>Reset</button></div>
+        <div class="fields">
+          <label>Test market<span class="field"><i data-i="map"></i><select id="target"></select><i data-i="chev"></i></span></label>
+          <label>Campaign start<span class="field"><input type="date" id="start" required></span></label>
+          <div class="twins">
+            <label>Ad spend<span class="field"><span class="unit">$</span><input id="spend" type="number" min="0" max="100000000" step="any" inputmode="decimal" value="24000"></span></label>
+            <label>Avg. order value<span class="field"><span class="unit">$</span><input id="value" type="number" min="0" max="10000000" step="any" inputmode="decimal" value="58"></span></label>
+          </div>
+        </div>
+        <p class="note" id="setting-note"></p>
+        <p class="bad" id="setup-error" role="alert" hidden></p>
+      </section>
+    </div>
+    <div class="lower">
+      <section class="card"><div class="row"><h2>Market weights</h2><a class="action" href="#diagnostics">View all <i data-i="arrow"></i></a></div>
+        <p class="sub">Top contributors to the no-campaign estimate</p>
+        <div id="topweights"></div>
+      </section>
+      <section class="card">
+        <div class="row"><h2>Evidence check</h2><a class="action" href="#method">How it works <i data-i="arrow"></i></a></div>
+        <div id="summary"></div>
+      </section>
+    </div>
+  </section>
+  <section id="diagnostics" aria-label="Model diagnostics" hidden>
+    <div class="card" id="audit"></div>
+    <div class="lower detail">
+      <section class="card"><h2>Placebo comparison</h2><p class="sub">Post-period error divided by pre-period error for each market. Longer bars indicate a bigger change in fit, in either direction.</p><div id="rank"></div></section>
+      <section class="card"><h2>Control market weights</h2><p class="sub">Share of the normalized control series in the baseline. Each series is scaled to the test market’s historical average.</p><div id="allweights"></div></section>
+    </div>
+    <details class="card log"><summary>Daily order estimates</summary><div class="scroll"><table><thead><tr><th scope="col">Date</th><th scope="col">Actual</th><th scope="col">Baseline</th><th scope="col">Gap</th><th scope="col">Running lift</th></tr></thead><tbody id="daily"></tbody></table></div></details>
+  </section>
+  <section id="method" class="card prose" aria-label="Method and limitations" hidden>
+    <article>
+      <h2>How many orders would have happened anyway?</h2>
+      <p>Comparing orders before and after a campaign mixes advertising with seasonal demand and other changes. LiftScope uses untreated markets to estimate what might have happened in the test market without the campaign.</p>
+      <h3>1. Choose comparable markets</h3>
+      <p>Import one order count per market per day. Use the same definitions and reporting cutoffs throughout. Only one market should receive the campaign, with no spillover into the others. The selected date is the first campaign day. The last row is the end of the measurement window.</p>
+      <h3>2. Fit a synthetic control</h3>
+      <p>Divide each series by its own pre-campaign mean. Fit nonnegative control weights that sum to one using only dates before launch. The objective is the mean squared difference between the normalized test series and the weighted controls, plus 0.0001 times the sum of squared weights. This small penalty discourages extreme weights.</p>
+      <p>Apply the same weights after launch and multiply by the test market’s pre-campaign mean to get expected orders. The chart uses actual counts without smoothing. The shaded period begins at launch.</p>
+      <h3>3. Translate the difference into campaign metrics</h3>
+      <dl>
+        <dt>Incremental orders</dt><dd>Sum of actual minus expected orders from launch through the last date.</dd>
+        <dt>Order lift</dt><dd>Incremental orders divided by expected campaign orders, expressed as a percentage.</dd>
+        <dt>Incremental revenue</dt><dd>Incremental orders times the assumed average order value in USD.</dd>
+        <dt>Incremental ROAS</dt><dd>Incremental revenue divided by ad spend. This is revenue per dollar spent. Costs, margins, refunds and changes in basket size are outside this model.</dd>
+      </dl>
+      <h3>4. Look for reasons the estimate could be wrong</h3>
+      <p>The pre-period root mean squared prediction error (RMSPE) measures the typical fitting error in orders, with extra weight on large misses. The relative error divides it by mean pre-period orders. A good historical match alone cannot validate the post-period baseline.</p>
+      <p>Each placebo uses a control market as a pretend test, excluding the actual test market from its donor pool. Compare its post/pre RMSPE ratio with the real one. A top rank indicates an unusual departure in either direction. The donor sets differ, so the rank is descriptive and cannot establish statistical significance. A perfect pre-fit can make the ratio undefined.</p>
+      <p>The sensitivity check refits the analysis without the largest contributor when at least five markets remain. A large change calls for closer review of that market. A local outage, price change or stock shortage can resemble an ad effect. Compare the three demos to see why the numbers require context.</p>
+      <h3>Reproduce the analysis</h3>
+      <p>All demo counts are simulated. The generator holds the underlying series fixed and applies a positive event, no effect, or a supply disruption to the chosen market from the selected date. Only the demo knows the underlying no-event series. The estimator never uses it.</p>
+      <p>With imported data, changing the date or test market refits the model against the original values. The app reads data in this tab and makes no upload request. Reloading clears the import. Saved reports and CSVs contain results, so share them only with intended recipients.</p>
+      <p>See <a href="https://www.aeaweb.org/articles?id=10.1257/jel.20191450">Abadie’s 2021 review of synthetic controls</a> for design and feasibility guidance. LiftScope implements its own normalized, regularized variant. <a href="https://github.com/AderoVick/AderoVick.github.io/tree/main/liftscope">Read the code and tests</a>.</p>
+    </article>
+  </section>
+  <aside class="contact">
+    <div><h2>Planning a campaign test?</h2><p>I help teams choose comparison markets, check assumptions and measure incremental sales.</p></div>
+    <a class="btn ink" href="mailto:bornfacevictor@gmail.com?subject=Campaign%20measurement%20project">Discuss a project <i data-i="arrUp"></i></a>
+  </aside>
+</main>
+<footer class="frame"><span>LiftScope by <a href="https://aderovick.github.io/portfolio/">Victor Odhiambo</a></span><div><a href="https://aderovick.github.io/research-consulting/">Consulting</a><a href="https://github.com/AderoVick/AderoVick.github.io/tree/main/liftscope">Source code <i data-i="arrUp"></i></a></div></footer>
+<dialog id="load" aria-labelledby="load-heading">
+  <div class="row"><h2 id="load-heading">Import market orders</h2><button class="dismiss" aria-label="Close import"><i data-i="x"></i></button></div>
+  <p>Use daily totals only. Leave out names, email addresses and customer records. Your CSV stays in this browser tab.</p>
+  <div class="outline">
+    <label for="file">Choose a CSV file</label><input type="file" accept=".csv,text/csv" id="file">
+    <small>UTF-8 · Up to 1 MB · 5–20 markets · 35–365 consecutive days</small>
+  </div>
+  <p>Start with <code>date</code> followed by a column for each market. Use YYYY-MM-DD dates and whole, nonnegative order counts. Include at least 28 days before launch and 7 days afterwards.</p>
+  <button class="action" id="sample"><i data-i="download"></i>Download demo CSV</button>
+  <div id="upload-settings" hidden><p id="preview"></p><div class="twins">
+    <label>Test market<span class="field"><select id="load-target"></select><i data-i="chev"></i></span></label>
+    <label>Campaign start<span class="field"><input type="date" id="load-start" required></span></label>
+  </div></div>
+  <p id="file-error" role="alert" class="bad" hidden></p>
+  <button class="btn ink full" id="run" disabled>Analyse CSV <i data-i="arrow"></i></button>
+</dialog>
+<dialog id="save" aria-labelledby="save-heading">
+  <div class="row"><h2 id="save-heading">Export analysis</h2><button class="dismiss" aria-label="Close export"><i data-i="x"></i></button></div>
+  <p id="export-note"></p>
+  <button class="save-row" id="report"><i data-i="doc"></i><span><b>Download report</b><small>Self-contained HTML with chart and model checks</small></span><i data-i="download"></i></button>
+  <button class="save-row" id="print"><i data-i="print"></i><span><b>Print or save as PDF</b><small>Open your browser’s print dialog</small></span><i data-i="arrow"></i></button>
+  <button class="save-row" id="results"><i data-i="table"></i><span><b>Daily estimates</b><small>CSV with baseline, gap and cumulative lift</small></span><i data-i="download"></i></button>
+  <button class="save-row" id="checks"><i data-i="pulse"></i><span><b>Market diagnostics</b><small>CSV with weights and placebo results</small></span><i data-i="download"></i></button>
+</dialog>
+</body>
+</html>

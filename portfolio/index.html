@@ -90,6 +90,43 @@
 <h2 id="work-heading">Selected work</h2>
 <div class="filters" role="group" aria-label="Filter projects"><button aria-pressed="true" data-filter="all">All work</button><button aria-pressed="false" data-filter="data">Data analysis</button><button aria-pressed="false" data-filter="app">Applications</button></div>
 </div>
+<article class="lift-feature" data-kinds="data app" aria-labelledby="lift-title">
+<div class="lift-story">
+<p class="type">Featured project · Marketing analytics</p>
+<h3 id="lift-title">LiftScope</h3>
+<p>How many extra orders did a campaign generate? I built LiftScope to compare daily orders with a synthetic control, a weighted mix of markets where the campaign didn’t run.</p>
+<p>Try the simulated data or import a CSV in your browser. Compare prediction errors across markets, then download a report.</p>
+<div class="actions">
+<a class="btn" href="../liftscope/">Open LiftScope <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+<a class="textlink" href="https://github.com/AderoVick/AderoVick.github.io/tree/main/liftscope">View source</a>
+</div>
+</div>
+<figure class="lift-preview">
+<figcaption><strong>Daily orders</strong><span>Simulated example</span></figcaption>
+<svg viewBox="0 0 480 212" role="img" aria-labelledby="lift-plot-title lift-plot-desc">
+<title id="lift-plot-title">Campaign lift in a simulated market</title>
+<desc id="lift-plot-desc">Before the campaign, daily orders track the modeled baseline closely. After launch, the solid orange line rises above the dashed blue line. The shaded gap illustrates the estimated additional orders.</desc>
+<defs>
+<linearGradient id="lift-gap" x1="0" y1="0" x2="0" y2="1">
+<stop stop-color="#ffad73" stop-opacity=".45"/><stop offset="1" stop-color="#ffad73" stop-opacity=".08"/>
+</linearGradient>
+</defs>
+<g fill="none" stroke="#7895ba" stroke-opacity=".24">
+<path d="M8 40H472M8 80H472M8 120H472M8 160H472M8 200H472"/>
+<path d="M56 40V200M152 40V200M344 40V200M440 40V200" stroke-dasharray="2 5"/>
+</g>
+<path d="M248 134 264 119 280 116 296 93 312 101 328 80 344 85 360 61 376 69 392 58 408 63 424 41 440 50 456 37 472 27V96L456 102 440 111 424 103 408 121 392 117 376 127 360 116 344 129 328 124 312 138 296 126 280 140 264 131Z" fill="url(#lift-gap)"/>
+<path d="M248 33V200" stroke="#c8d8ef" stroke-dasharray="3 5"/>
+<text x="248" y="20" text-anchor="middle" font-size="17" fill="#e4edff">Campaign starts</text>
+<g fill="none" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round">
+<path stroke="#ffad73" d="M8 177 24 166 40 176 56 159 72 164 88 149 104 161 120 153 136 146 152 155 168 135 184 143 200 129 216 135 232 124 248 134 264 119 280 116 296 93 312 101 328 80 344 85 360 61 376 69 392 58 408 63 424 41 440 50 456 37 472 27"/>
+<path stroke="#9bcaff" stroke-dasharray="7 7" d="M8 170 24 171 40 173 56 164 72 159 88 155 104 157 120 157 136 140 152 149 168 141 184 147 200 135 216 132 232 129 248 134 264 131 280 140 296 126 312 138 328 124 344 129 360 116 376 127 392 117 408 121 424 103 440 111 456 102 472 96"/>
+</g>
+<circle cx="472" cy="27" r="5" fill="#ffad73"/><circle cx="472" cy="96" r="5" fill="#9bcaff"/>
+</svg>
+<div class="lift-key"><span>Actual orders</span><span>Modeled baseline</span></div>
+</figure>
+</article>
 <div class="project-grid">
 <article data-kinds="data app">
 <button class="project" type="button" data-project="pulse" aria-haspopup="dialog">
