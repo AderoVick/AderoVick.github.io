@@ -14,3 +14,5 @@ https://aderovick.github.io/city-insights-platform/
 https://aderovick.github.io/urban-analytics-suite/
 https://aderovick.github.io/victor-analytics-portfolio/
 https://aderovick.github.io/victor-analytics-portfolio/powerbi/
+https://aderovick.github.io/panel-linkage-uncertainty/
+https://aderovick.github.io/panel-linkage-uncertainty/paper.html

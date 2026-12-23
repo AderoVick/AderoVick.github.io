@@ -1,5 +1,5 @@
-const CACHE = 'aderovick-hub-v1';
-const ASSETS = ['./','index.html','order.html','portal.html','checkout.html','assets/css/styles.css','assets/js/config.js','assets/js/app.js','data/projects.json','data/services.json','assets/icons/favicon.svg'];
+const CACHE = 'aderovick-hub-v2';
+const ASSETS = ['./','index.html','order.html','portal.html','checkout.html','assets/css/styles.css','assets/js/config.js','assets/js/app.js','data/projects.json','data/services.json','data/posts.json','assets/icons/favicon.svg'];
 self.addEventListener('install', event => event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS))));
 self.addEventListener('activate', event => event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(key => key !== CACHE).map(key => caches.delete(key))))));
 self.addEventListener('fetch', event => {

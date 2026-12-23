@@ -1,5 +1,13 @@
 [
   {
+    "id": "linkage-ambiguity-paper",
+    "title": "New working paper: when the best record link is not unique",
+    "excerpt": "Twins, same-band siblings and rounded ages make panel record linkage ambiguous. The paper counts the ties exactly and shows how a joint model keeps employment flows unbiased.",
+    "date": "2026-12-23",
+    "category": "Research",
+    "url": "https://aderovick.github.io/panel-linkage-uncertainty/"
+  },
+  {
     "id": "textpulse-launch",
     "title": "TextPulse Forecast Lab is live",
     "excerpt": "A practical NLP and forecasting dashboard for measuring topic activity over time and comparing statistical models.",

@@ -112,6 +112,11 @@ def build_catalogue() -> list[dict[str, Any]]:
         website = merged.get("websiteUrl") if "websiteUrl" in merged else inferred_website(repo)
         app_url = merged.get("appUrl", "")
         topics = normalise_topics(merged.get("topics"), repo.get("topics"), repo.get("language"), merged.get("category"))
+        updated = repo.get("pushed_at") or repo.get("updated_at")
+        if name.lower() == f"{GITHUB_USER}.github.io".lower() and previous.get("updatedAt"):
+            # Every catalogue commit pushes to this repository, which would
+            # change its own date and trigger another commit on the next run.
+            updated = previous["updatedAt"]
         projects.append({
             "repo": name,
             "title": title,
@@ -122,7 +127,7 @@ def build_catalogue() -> list[dict[str, Any]]:
             "websiteUrl": website or "",
             "appUrl": app_url or "",
             "repoUrl": repo.get("html_url") or f"https://github.com/{GITHUB_USER}/{name}",
-            "updatedAt": repo.get("pushed_at") or repo.get("updated_at"),
+            "updatedAt": updated,
             "status": merged.get("status") or ("Live" if website or app_url else "Source available"),
             "featured": bool(merged.get("featured", False)),
             "stars": int(repo.get("stargazers_count") or 0),
@@ -143,10 +148,14 @@ def main() -> int:
     rendered = json.dumps(projects, indent=2, ensure_ascii=False) + "\n"
     if output.exists() and output.read_text(encoding="utf-8") == rendered:
         print(f"Project catalogue is already current ({len(projects)} projects).")
-        return 0
-    output.write_text(rendered, encoding="utf-8")
-    print(f"Updated {output.relative_to(ROOT)} with {len(projects)} projects.")
-    return 0
+    else:
+        output.write_text(rendered, encoding="utf-8", newline="\n")
+        print(f"Updated {output.relative_to(ROOT)} with {len(projects)} projects.")
+    # Keep the crawlable copy in index.html and the sitemap in step.
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import prerender
+
+    return prerender.main()
 
 
 if __name__ == "__main__":

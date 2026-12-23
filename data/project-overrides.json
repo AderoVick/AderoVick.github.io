@@ -8,6 +8,16 @@
     "status": "Live",
     "summary": "Central platform for live applications, analytical services, client orders and published work."
   },
+  "panel-linkage-uncertainty": {
+    "title": "Record-Linkage Ambiguity in Panel Surveys",
+    "category": "Research",
+    "websiteUrl": "https://aderovick.github.io/panel-linkage-uncertainty/",
+    "appUrl": "",
+    "featured": true,
+    "status": "Working paper",
+    "summary": "Exact counting of optimal record links across survey waves and a joint Bayesian model that removes linkage bias from labour-force gross flows.",
+    "topics": ["Record Linkage", "Survey Statistics", "Bayesian Inference", "Monte Carlo", "Python"]
+  },
   "stem-arma-lab": {
     "title": "TextPulse Forecast Lab",
     "category": "Data Science",

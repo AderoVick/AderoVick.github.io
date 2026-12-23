@@ -11,6 +11,21 @@
 <meta property="og:url" content="https://aderovick.github.io/portfolio/">
 <meta property="og:title" content="Victor Odhiambo — Statistician &amp; Research Consultant">
 <meta property="og:description" content="Research, forecasting tools and publications by Kenya-based statistician Victor Odhiambo.">
+<meta property="og:site_name" content="AderoVick">
+<meta property="og:image" content="https://aderovick.github.io/assets/img/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Victor Odhiambo, statistician and research consultant">
+<meta property="profile:first_name" content="Victor">
+<meta property="profile:last_name" content="Odhiambo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Victor Odhiambo — Statistician &amp; Research Consultant">
+<meta name="twitter:description" content="Research, forecasting tools and publications by Kenya-based statistician Victor Odhiambo.">
+<meta name="twitter:image" content="https://aderovick.github.io/assets/img/og-card.png">
+<meta name="author" content="Victor Odhiambo">
+<link rel="me" href="https://github.com/AderoVick">
+<link rel="me" href="https://www.linkedin.com/in/victor-odhiambo-b35946183">
+<link rel="me" href="https://www.researchgate.net/profile/Victor-Odhiambo-Adero">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -18,18 +33,47 @@
   "url": "https://aderovick.github.io/portfolio/",
   "name": "Victor Odhiambo — Statistician & Research Consultant",
   "isPartOf": {"@id":"https://aderovick.github.io/#website"},
+  "dateModified": "2026-12-23",
   "mainEntity": {
     "@type": "Person",
     "@id": "https://aderovick.github.io/portfolio/#victor",
     "name": "Victor Odhiambo",
+    "alternateName": ["Victor Odhiambo Adero", "AderoVick"],
+    "givenName": "Victor",
+    "familyName": "Odhiambo",
     "url": "https://aderovick.github.io/portfolio/",
+    "image": "https://aderovick.github.io/assets/img/og-card.png",
     "jobTitle": "Statistician and Research Consultant",
     "homeLocation": {"@type":"Country","name":"Kenya"},
-    "knowsAbout": ["Survey design","Statistical analysis","Forecasting","Data visualisation"],
+    "address": {"@type":"PostalAddress","addressLocality":"Nanyuki","addressRegion":"Laikipia","addressCountry":"KE"},
+    "alumniOf": {"@type":"CollegeOrUniversity","name":"Chuka University","sameAs":"https://www.chuka.ac.ke/"},
+    "knowsAbout": ["Survey design","Sampling","Record linkage","Statistical analysis","Bayesian inference","Forecasting","Data visualisation","R","Python","Stata"],
+    "knowsLanguage": ["English","Swahili","Luo"],
     "sameAs": [
       "https://github.com/AderoVick",
       "https://www.linkedin.com/in/victor-odhiambo-b35946183",
       "https://www.researchgate.net/profile/Victor-Odhiambo-Adero"
+    ],
+    "subjectOf": [
+      {
+        "@type": "ScholarlyArticle",
+        "@id": "https://aderovick.github.io/panel-linkage-uncertainty/#paper",
+        "headline": "When the best match is not unique: record-linkage ambiguity and labour-force gross flows in panel household surveys",
+        "author": {"@id":"https://aderovick.github.io/portfolio/#victor"},
+        "datePublished": "2026-12-23",
+        "url": "https://aderovick.github.io/panel-linkage-uncertainty/",
+        "isBasedOn": "https://github.com/AderoVick/panel-linkage-uncertainty"
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "@id": "https://doi.org/10.58283/fce.v2i2.143",
+        "headline": "The Impact of Free Primary Education in Kenya",
+        "author": [{"@id":"https://aderovick.github.io/portfolio/#victor"}, {"@type":"Person","name":"H. A. Otieno"}],
+        "datePublished": "2023",
+        "isPartOf": {"@type":"Periodical","name":"Fronteras en Ciencias de la Educación"},
+        "identifier": {"@type":"PropertyValue","propertyID":"DOI","value":"10.58283/fce.v2i2.143"},
+        "url": "https://doi.org/10.58283/fce.v2i2.143"
+      }
     ]
   }
 }
@@ -172,6 +216,13 @@
 <div class="bars" aria-live="polite" aria-atomic="true"></div>
 <p class="small">Mean success probability across synthetic rosters. Each strategy uses four reviews, except the baseline.</p>
 </div>
+</div>
+<div class="published" id="record-linkage">
+<div><p class="type">Working paper · 2026 · open code</p>
+<h3>When the best match is not unique: record-linkage ambiguity in panel household surveys</h3>
+<p>Without names, twins, siblings in the same age band and rounded ages can make several links equally good. The paper counts these ties exactly. It then shows that a joint Bayesian model of links and labour-force transitions removes the bias that ordinary linkage leaves in employment flows.</p>
+<p class="small">Python package, tests, Monte Carlo study and an interactive demo</p></div>
+<a class="btn outline" href="../panel-linkage-uncertainty/"><svg class="icon" aria-hidden="true"><use href="#doc"/></svg>Read paper</a>
 </div>
 <div class="published">
 <div><p class="type">Peer-reviewed article · 2023</p>
