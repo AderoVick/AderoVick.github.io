@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Survey Response Rates and Weighting | Worked Example</title>
+<meta name="description" content="Calculate survey response rates, see how uneven participation changes an estimate and test a simple weighting adjustment with 1,000 simulated participants.">
+<link rel="canonical" href="https://aderovick.github.io/guides/survey-response-rates/">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://aderovick.github.io/guides/survey-response-rates/">
+<meta property="og:title" content="How survey response rates affect your results">
+<meta property="og:description" content="Try an interactive survey weighting example and see why it matters who responds.">
+<link rel="icon" href="../../portfolio/mark.svg">
+<link rel="stylesheet" href="../../portfolio/style.css">
+<link rel="stylesheet" href="../../assets/css/research.css">
+<script src="example.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How survey response rates affect your results",
+  "url": "https://aderovick.github.io/guides/survey-response-rates/",
+  "mainEntityOfPage": "https://aderovick.github.io/guides/survey-response-rates/",
+  "inLanguage": "en",
+  "description": "A worked example of unequal survey response rates and post-stratification using simulated training programme data.",
+  "author": {
+    "@type": "Person",
+    "@id": "https://aderovick.github.io/portfolio/#victor",
+    "name": "Victor Odhiambo",
+    "url": "https://aderovick.github.io/portfolio/"
+  }
+}
+</script>
+</head>
+<body class="editorial">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+  <div class="wrap nav">
+    <a class="brand" href="../../portfolio/"><img width="41" height="35" src="../../portfolio/mark.svg" alt="">Victor Odhiambo</a>
+    <nav class="page-nav" aria-label="Main navigation">
+      <a href="../../">Digital Hub</a><a href="../../portfolio/#research">Research</a><a class="contactbtn" href="../../research-consulting/">Consulting</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<article>
+  <header class="lead">
+    <div class="reading">
+      <p class="kicker">Survey methods · Field guide</p>
+      <h1>How survey response rates <span>affect your results</span></h1>
+      <p class="dek">Six hundred people answer a survey. Of those, 65% say they used a new skill at work. Can the training team report that figure for all 1,000 participants?</p>
+      <p class="byline">By <a class="read" rel="author" href="../../portfolio/">Victor Odhiambo</a> · Statistician and research consultant</p>
+    </div>
+  </header>
+  <div class="reading prose guide">
+    <p>The figure is accurate for the people who replied. To estimate the share for the whole programme, first check whether the people who answered look like the people you invited.</p>
+    <h2>Calculate the response rate by group</h2>
+    <p>In this simulated programme, everyone on the roster is eligible and invited once. Each person either completes the survey or gives no response. Here the response rate is the number of completed surveys divided by the number invited.</p>
+    <table>
+      <caption>Starting example · Simulated programme data</caption>
+      <thead><tr><th scope="col">Session</th><th scope="col">Invited</th><th scope="col">Replied</th><th scope="col">Reply rate</th><th scope="col">Said yes</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Morning</th><td>600</td><td>480</td><td>80%</td><td>360</td></tr>
+        <tr><th scope="row">Evening</th><td>400</td><td>120</td><td>30%</td><td>30</td></tr>
+      </tbody>
+      <tfoot><tr><th scope="row">Total</th><td>1,000</td><td>600</td><td>60%</td><td>390</td></tr></tfoot>
+    </table>
+    <p>The overall response rate is 600 ÷ 1,000 = <strong>60%</strong>. Morning participants account for 60% of the roster but 80% of replies. They also report using the skill more often. Among respondents, 75% of the morning group said yes, compared with 25% of the evening group.</p>
+    <h2>Compare raw and weighted estimates</h2>
+    <p>Counting each reply equally gives 390 ÷ 600 = <strong>65%</strong>. An alternative called <strong>post-stratification</strong> gives each session its known share of the roster. Multiply the two observed yes rates by those shares and add them together.</p>
+    <p class="formula">(0.60 × 75%) + (0.40 × 25%) = <strong>55%</strong></p>
+    <p>The ten-point gap shows how much the estimate changes when we account for the mix of sessions. We still don’t know what the people who skipped the survey would have said.</p>
+    <figure class="lab" aria-labelledby="experiment-title">
+      <p class="type">Interactive example</p>
+      <h3 id="experiment-title">What if more evening participants replied?</h3>
+      <p>Keep the morning reply rate at 80% and both groups’ yes rates fixed. Try setting the evening rate to 80% so the groups respond equally often.</p>
+      <div class="controls" hidden>
+        <label for="evening">Evening response rate <output id="rate" for="evening">30%</output></label>
+        <input type="range" id="evening" min="10" max="100" step="5" value="30">
+      </div>
+      <div role="status" aria-atomic="true">
+        <p class="numbers" id="counts">120 evening replies · 600 total replies · 60% overall response</p>
+        <div class="measure">Raw estimate <strong id="raw">65%</strong></div>
+        <div class="track" aria-hidden="true"><div id="raw-bar" style="width:65%"></div></div>
+        <div class="measure">Weighted estimate <strong>55%</strong></div>
+        <div class="track" aria-hidden="true"><div class="weighted" style="width:55%"></div></div>
+        <p id="gap">The raw estimate is 10 percentage points higher.</p>
+      </div>
+      <button type="button" id="reset-example" hidden>Reset example</button>
+      <figcaption>Both bars use a 0–100% scale. The weighted estimate stays fixed because the roster shares and the two within-group yes rates stay fixed.</figcaption>
+    </figure>
+    <h2>When is weighting credible?</h2>
+    <p>The 55% estimate assumes that respondents represent nonrespondents <em>within each session</em>. Suppose evening participants who used the skill were particularly keen to reply. Rebalancing the sessions would still leave that difference unresolved.</p>
+    <p>Try a sensitivity check on the starting example. Suppose 15% of the 280 evening nonrespondents used the skill and 75% of the 120 morning nonrespondents did. Under those assumptions, the programme total would be 390 + 42 + 90 = 522, or <strong>52.2%</strong>.</p>
+    <h2>What to report</h2>
+    <ul>
+      <li>Show invitations, completed interviews and response rates for each group. Explain how you handled partial responses and unknown eligibility if they occurred.</li>
+      <li>Identify the roster or benchmark used for weighting and present the unweighted result alongside the adjusted estimate.</li>
+      <li>State which assumptions matter. If a group is missing entirely, its yes rate cannot be estimated from these replies alone.</li>
+    </ul>
+    <p>For more complex surveys, use the <a class="read" href="https://aapor.org/standards-and-ethics/standard-definitions/">AAPOR Standard Definitions</a> to choose the appropriate denominator. Pew Research Center explains the <a class="read" href="https://www.pewresearch.org/short-reads/2021/04/08/qa-after-misses-in-2016-and-2020-does-polling-need-to-be-fixed-again-what-our-survey-experts-say/">assumptions behind weighting</a> in a polling context.</p>
+    <div class="guide-end">
+      <h2>Planning your next survey?</h2>
+      <p>I help teams check sampling plans and compare responses across sites. You can also explore my <a class="read" href="../../portfolio/#research">working paper on survey callbacks</a>.</p>
+      <a class="btn primary" href="../../research-consulting/">Survey design and analysis services</a>
+    </div>
+  </div>
+</article>
+</main>
+<footer class="foot"><div class="wrap"><span>© Victor Odhiambo</span><a href="../../">Digital Hub</a><a href="../../portfolio/">Portfolio</a><a href="../../research-consulting/#brief">Contact Victor</a></div></footer>
+</body>
+</html>

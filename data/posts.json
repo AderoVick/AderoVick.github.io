@@ -13,14 +13,14 @@
     "excerpt": "A reliable workflow should make every cleaning decision, model choice and reporting step traceable.",
     "date": "2026-07-10",
     "category": "Analytics",
-    "url": "#services"
+    "url": "research-consulting/#analysis"
   },
   {
     "id": "project-intake",
     "title": "What to prepare before requesting analysis",
-    "excerpt": "A clear research question, sample dataset, expected output and deadline make quotations faster and more accurate.",
+    "excerpt": "Describe your research question, the available data, the output you need and your deadline before sharing any records.",
     "date": "2026-07-01",
     "category": "Client guide",
-    "url": "order.html"
+    "url": "research-consulting/#brief"
   }
 ]

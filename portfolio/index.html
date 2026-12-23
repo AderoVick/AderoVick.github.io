@@ -5,7 +5,35 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#ffffff">
 <title>Victor Odhiambo — Statistician &amp; Research Consultant</title>
-<meta name="description" content="Statistical consulting, survey design and reproducible data analysis by Victor Odhiambo in Kenya. Explore applied projects, publications and research tools.">
+<meta name="description" content="Explore Victor Odhiambo’s survey research, forecasting tools and publications. A Kenya-based statistician collaborating with international research teams.">
+<link rel="canonical" href="https://aderovick.github.io/portfolio/">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://aderovick.github.io/portfolio/">
+<meta property="og:title" content="Victor Odhiambo — Statistician &amp; Research Consultant">
+<meta property="og:description" content="Research, forecasting tools and publications by Kenya-based statistician Victor Odhiambo.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": "https://aderovick.github.io/portfolio/",
+  "name": "Victor Odhiambo — Statistician & Research Consultant",
+  "isPartOf": {"@id":"https://aderovick.github.io/#website"},
+  "mainEntity": {
+    "@type": "Person",
+    "@id": "https://aderovick.github.io/portfolio/#victor",
+    "name": "Victor Odhiambo",
+    "url": "https://aderovick.github.io/portfolio/",
+    "jobTitle": "Statistician and Research Consultant",
+    "homeLocation": {"@type":"Country","name":"Kenya"},
+    "knowsAbout": ["Survey design","Statistical analysis","Forecasting","Data visualisation"],
+    "sameAs": [
+      "https://github.com/AderoVick",
+      "https://www.linkedin.com/in/victor-odhiambo-b35946183",
+      "https://www.researchgate.net/profile/Victor-Odhiambo-Adero"
+    ]
+  }
+}
+</script>
 <link rel="icon" href="mark.svg">
 <link rel="preload" as="font" type="font/woff2" href="fonts/manrope.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="fonts/inter.woff2" crossorigin>
@@ -28,7 +56,7 @@
 <div class="wrap nav">
 <a href="#top" class="brand" aria-label="Victor Odhiambo, home"><img width="41" height="35" src="mark.svg" alt="">Victor Odhiambo</a>
 <nav id="menu" aria-label="Main navigation">
-<a href="#work">Work</a><a href="#research">Research</a><a href="#experience">Experience</a>
+<a href="#work">Work</a><a href="#research">Research</a><a href="#experience">Experience</a><a href="../research-consulting/">Consulting</a>
 <a class="contactbtn" href="#contact"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>Get in touch</a>
 </nav>
 <button class="hamburger" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
@@ -37,10 +65,10 @@
 <main id="main">
 <section class="hero" aria-labelledby="headline">
 <div class="wrap hero-grid">
-<div class="intro">
+<div class="intro" id="victor">
 <p class="kicker">Statistician &amp; research consultant</p>
 <h1 id="headline">Victor<br>Odhiambo<span>.</span></h1>
-<p class="summary">I design surveys, build forecasting tools and help research teams make sense of complex data.</p>
+<p class="summary">I work with international research teams on survey design, statistical analysis and forecasting from my base in Kenya.</p>
 <div class="actions">
 <a class="btn primary" href="#work">Explore my work</a>
 <a class="btn outline" href="Victor-Odhiambo-CV.pdf" download><svg class="icon" aria-hidden="true"><use href="#download"/></svg>Download CV</a>
@@ -66,20 +94,23 @@
 <article data-kinds="data app">
 <button class="project" type="button" data-project="pulse" aria-haspopup="dialog">
 <span class="cover pulse" aria-hidden="true"><svg viewBox="0 0 480 275" preserveAspectRatio="xMidYMid slice" id="wave"></svg></span>
-<span class="project-info"><span class="type">Time series &amp; NLP</span><strong>TextPulse Forecast Lab</strong><span class="description">Tracking when topics gain momentum in dated text and testing how well the trend can be forecast.</span></span>
+<span class="project-info"><span class="type">Time series &amp; NLP</span><strong>TextPulse Forecast Lab</strong><span class="description">Testing whether ARIMA forecasts of topic mentions in dated text beat a simple baseline.</span></span>
 <span class="peek" aria-hidden="true"><svg class="icon"><use href="#plus"/></svg></span></button>
+<a class="textlink" href="https://aderovick.github.io/stem-arma-lab/">Explore TextPulse</a>
 </article>
 <article data-kinds="data">
 <button class="project" type="button" data-project="city" aria-haspopup="dialog">
 <span class="cover city" aria-hidden="true"><svg viewBox="0 0 480 275" preserveAspectRatio="xMidYMid slice" id="streets"></svg></span>
-<span class="project-info"><span class="type">Urban data analysis</span><strong>City Insights Platform</strong><span class="description">Comparing mobility patterns with fine particulate pollution using simulated urban data.</span></span>
+<span class="project-info"><span class="type">Urban data analysis</span><strong>City Insights Platform</strong><span class="description">Estimating next-hour PM2.5 levels from simulated traffic, air quality and weather records.</span></span>
 <span class="peek" aria-hidden="true"><svg class="icon"><use href="#plus"/></svg></span></button>
+<a class="textlink" href="https://github.com/AderoVick/city-insights-platform">City Insights source code</a>
 </article>
 <article data-kinds="app">
 <button class="project" type="button" data-project="suite" aria-haspopup="dialog">
 <span class="cover suite" aria-hidden="true"><svg viewBox="0 0 480 275" preserveAspectRatio="xMidYMid slice" id="layers"></svg></span>
 <span class="project-info"><span class="type">Data engineering</span><strong>Urban Analytics Suite</strong><span class="description">Connecting a Python analysis pipeline to an API and an interactive dashboard.</span></span>
 <span class="peek" aria-hidden="true"><svg class="icon"><use href="#plus"/></svg></span></button>
+<a class="textlink" href="https://github.com/AderoVick/urban-analytics-suite">Urban Analytics source code</a>
 </article>
 </div>
 <div id="filter-status" class="sr" role="status"></div>
@@ -93,7 +124,7 @@
 <h3>Which record links should a survey team verify before callbacks?</h3>
 <p>With twelve calls and four chances to check uncertain records, which checks give a survey team the best chance of reaching its interview target?</p>
 <p>In 2,000 simulated rosters, choosing checks by expected interview gains came close to searching all 495 possible lists. The gap grew in a separate case with two very different groups.</p>
-<!-- paper-links -->
+<p>Related guide · <a class="textlink" href="../guides/survey-response-rates/">How survey response rates affect estimates</a></p>
 </div>
 <div class="experiment">
 <h4>Chance of reaching the target</h4>
@@ -132,7 +163,7 @@
 <div class="wrap">
 <p class="kicker">Contact</p>
 <h2>Let’s work together.</h2>
-<p>For survey design, statistical analysis or research collaborations, tell me about your project and timeline.</p>
+<p>Explore my <a href="../research-consulting/"><u>research consulting services</u></a> or tell me about your project and timeline.</p>
 <div class="mailrow"><a href="mailto:bornfacevictor@gmail.com">bornfacevictor@gmail.com</a><button id="copy" type="button" aria-label="Copy email address" title="Copy email address"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg></button><span role="status" id="copied"></span></div>
 <div class="bottom"><span>© Victor Odhiambo</span><div class="social"><a href="https://github.com/AderoVick" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/victor-odhiambo-b35946183" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.researchgate.net/profile/Victor-Odhiambo-Adero" target="_blank" rel="noopener">ResearchGate</a></div><a href="#top">Back to top</a></div>
 </div>

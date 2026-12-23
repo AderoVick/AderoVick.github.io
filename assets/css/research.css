@@ -1,0 +1,99 @@
+/* Shared editorial pages use the portfolio typography and colour palette. */
+.editorial { overflow-wrap: break-word; }
+.editorial .wrap { max-width: 1140px; }
+.page-nav, .foot .wrap { display:flex; align-items:center; gap:clamp(1.2rem,3vw,2.6rem); font-size:.95rem; font-weight:550; }
+.page-nav a:hover, .read:hover { color:#0c37ad; }
+.lead { background:linear-gradient(115deg,#fff 20%,#f1f6ff 100%); border-bottom:1px solid var(--line); padding-block:clamp(3rem,6vw,6rem); }
+.split { display:grid; grid-template-columns:minmax(0,1.18fr) minmax(0,1fr); align-items:start; gap:clamp(2.5rem,7vw,7rem); }
+.lead .split { align-items:center; }
+.editorial h1 { font-size:clamp(2.6rem,4.45vw,4.45rem); line-height:1.07; letter-spacing:-.056em; margin:1.2rem 0 1.5rem; }
+.editorial h2 { font-size:clamp(2rem,3.25vw,3rem); margin:.85rem 0 1.4rem; }
+.editorial h3 { font-size:clamp(1.45rem,2.15vw,1.9rem); }
+.dek, .aside-copy, .editorial .prose, .spotlight p:not(.type) { color:var(--gray); letter-spacing:-.013em; font-size:1.08rem; line-height:1.75; }
+.dek { font-size:clamp(1.12rem,1.55vw,1.3rem); line-height:1.6; max-width:40em; }
+.spotlight, .lab { padding:clamp(1.5rem,3vw,2.65rem); border-radius:20px; border:1px solid var(--line); background:white; box-shadow:0 14px 48px #203e7810; }
+.spotlight h2 { font-size:clamp(1.5rem,2.25vw,2rem); margin:.65rem 0 1.25rem; }
+.spotlight svg { display:block; width:100%; }
+.spotlight figure { margin-bottom:1.2rem; padding-bottom:1.15rem; border-bottom:1px solid var(--line); }
+.editorial figcaption, .byline { color:var(--gray); font-size:.9rem; line-height:1.55; margin-top:1rem; }
+.spotlight p:not(.type) { font-size:1rem; line-height:1.6; margin-bottom:.85rem; }
+.read { font-weight:600; color:#1346d5; text-decoration:underline; text-underline-offset:.2em; text-decoration-color:#97afea; }
+.read:hover { text-decoration-color:currentColor; }
+.editorial .section { padding-block:clamp(3.2rem,6vw,6rem); }
+.service-row { display:grid; grid-template-columns:1fr 1.76fr; gap:8%; padding-block:2.3rem; border-top:1px solid var(--line); }
+.service-row:last-child { padding-bottom:0; }
+.service-row p { font-size:1.075rem; color:var(--gray); line-height:1.75; }
+.service-row p+p { margin-top:.8rem; }
+.service-row h3 { max-width:17ch; }
+.editorial strong, .prose h2, .prose h3, .prose th { color:var(--ink); }
+.wash, .guide-end { background:var(--pale); }
+.editorial .section.split { grid-template-columns:1fr 1.55fr; }
+.prose p+p, .prose p+.read { margin-top:1.05rem; }
+.prose p+.read { display:inline-block; }
+.prose ol, .prose ul { padding-left:1.25rem; margin:0 0 1.5rem; }
+.prose li+li { margin-top:.8rem; }
+.prose li::marker { color:var(--blue); font-weight:650; }
+.example { border-left:3px solid #97b6ff; padding-left:1.2rem; margin:1.7rem 0; }
+.email { margin-top:.75rem; font-size:1rem; overflow-wrap:anywhere; }
+.foot { padding:2rem 0; }
+.foot .wrap { flex-wrap:wrap; font-size:.93rem; }
+.foot span { margin-right:auto; color:#b7c7df; }
+.reading { width:min(87%,740px); margin-inline:auto; }
+.reading h1 { font-size:clamp(2.6rem,5.1vw,4.65rem); }
+.byline { margin-top:1.6rem; }
+.editorial .guide { padding-block:clamp(2.75rem,5vw,5rem); font-size:clamp(1.05rem,1.45vw,1.16rem); }
+.guide h2 { font-size:clamp(1.75rem,2.8vw,2.35rem); margin-top:2.6rem; }
+.guide table { width:100%; border-collapse:collapse; text-align:right; font-variant-numeric:tabular-nums; margin:1.7rem 0; font-size:1rem; }
+.guide caption { text-align:left; font-size:.88rem; padding-bottom:.65rem; }
+.guide th, .guide td { padding:.8rem .55rem; border-bottom:1px solid var(--line); }
+.guide th:first-child { text-align:left; }
+.guide tfoot { background:var(--pale); font-weight:670; color:var(--ink); }
+.formula { text-align:center; font-size:1.15em; font-variant-numeric:tabular-nums; background:var(--pale); padding:1rem; border-radius:10px; }
+.formula strong { color:var(--blue); }
+.lab { margin:2.5rem 0; font-size:1rem; }
+.lab h3 { margin:.55rem 0 .95rem; }
+.controls { margin-top:1.5rem; }
+.lab label, .measure { display:flex; align-items:center; justify-content:space-between; font-weight:600; color:var(--ink); gap:.5rem; }
+.lab output, .measure strong, .numbers { font-variant-numeric:tabular-nums; }
+.lab output { color:var(--blue); font-size:1.2rem; }
+#evening { width:100%; margin:.4rem 0 0; min-height:32px; accent-color:var(--blue); }
+.lab .numbers { font-size:.92rem; margin:1rem 0 1.4rem; }
+.track { height:15px; overflow:hidden; border-radius:5px; background:#e9edf5; margin:.4rem 0 1.15rem; }
+.track div { height:100%; background:var(--blue); }
+.track .weighted { background:#02766f; }
+#gap { color:var(--ink); font-weight:560; }
+#reset-example { margin-top:.55rem; padding:.45rem 0; color:var(--blue); font-size:.94rem; font-weight:600; text-decoration:underline; text-underline-offset:.2em; }
+.lab figcaption { padding-top:1.2rem; border-top:1px solid var(--line); }
+.guide-end { padding:clamp(1.4rem,3vw,2.4rem); border-radius:18px; margin-top:3rem; }
+.guide-end h2 { margin-top:0; }
+.guide-end .btn { margin-top:1.4rem; }
+@media(max-width:900px){
+  .split, .editorial .section.split { grid-template-columns:1fr; gap:1.6rem; }
+  .lead .split { gap:2.75rem; }
+  .lead h1 { font-size:clamp(2.45rem,7.3vw,4rem); }
+  .spotlight svg { max-width:420px; }
+  .service-row { gap:5%; }
+  .split h2 { margin-bottom:.9rem; }
+}
+@media(max-width:700px){
+  .page-nav a:not(.contactbtn) { display:none; }
+  .page-nav .contactbtn { font-size:.86rem; padding:.48rem .75rem; }
+  .service-row { grid-template-columns:1fr; gap:.9rem; padding-block:1.8rem; }
+  .service-row h3 { max-width:none; }
+  .service-row p, .editorial .prose { font-size:1rem; }
+  .foot span { width:100%; }
+  .foot .wrap { gap:1rem; font-size:.85rem; }
+  .guide table { font-size:clamp(.75rem,3.1vw,.93rem); line-height:1.35; }
+  .guide th, .guide td { padding:.7rem .2rem; }
+  .formula { padding:.85rem .55rem; font-size:1rem; }
+  .lab { padding:1.2rem; }
+  .editorial .kicker { font-size:.7rem; }
+}
+@media(max-width:390px){
+  .editorial .brand { font-size:1rem; gap:.3rem; }
+  .editorial .brand img { width:28px; }
+  .page-nav .contactbtn { font-size:.8rem; padding:.4rem .6rem; }
+  .lead h1 { font-size:10vw; }
+  .reading { width:89%; }
+  .guide table { font-size:.72rem; }
+}

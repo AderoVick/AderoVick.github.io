@@ -93,7 +93,7 @@ function renderServices() {
       <ul class="service-list">${service.deliverables.map(item => `<li>${escapeHtml(item)}</li>`).join('')}</ul>
       <div class="service-price">
         <span><small>Starting from</small><strong>${currency(service.baseUsd)}</strong></span>
-        <a class="btn btn-primary btn-sm" href="order.html?service=${encodeURIComponent(service.id)}">Order service</a>
+        <a class="btn btn-primary btn-sm" href="${config.demoMode ? 'mailto:' + config.email + '?subject=' + encodeURIComponent(service.name + ' inquiry') : 'order.html?service=' + encodeURIComponent(service.id)}">${config.demoMode ? 'Email Victor' : 'Order service'}</a>
       </div>
     </article>
   `).join('');
@@ -114,7 +114,10 @@ function renderPosts() {
 
 function commandItems() {
   const staticItems = [
-    { title: 'Place a new order', subtitle: 'Submit a project request and receive a tracking code', url: 'order.html', icon: '01' },
+    { title: 'Research consulting', subtitle: 'Survey design, statistical analysis and dashboards', url: 'research-consulting/', icon: 'RC' },
+    { title: 'Victor Odhiambo', subtitle: 'Portfolio and research', url: 'portfolio/', icon: 'VO' },
+    { title: 'Survey response rates', subtitle: 'Interactive guide to weighting', url: 'guides/survey-response-rates/', icon: '01' },
+    { title: config.demoMode ? 'Preview an order' : 'Place a new order', subtitle: config.demoMode ? 'Demo requests stay in this browser' : 'Submit a project request and receive a tracking code', url: 'order.html', icon: '02' },
     { title: 'Track an order', subtitle: 'Open the client portal', url: 'portal.html', icon: 'CP' },
     { title: 'Open checkout', subtitle: 'M-Pesa, PayPal, Stripe or crypto invoice', url: 'checkout.html', icon: '$' },
     { title: 'Contact Victor', subtitle: config.email, url: `mailto:${config.email}`, icon: '@' }
@@ -124,7 +127,7 @@ function commandItems() {
     if (!target) return [];
     return [{ title: project.title, subtitle: project.appUrl ? 'Launch live application' : project.websiteUrl ? 'Open project website' : 'Open source repository', url: target, icon: 'AP', external: true }];
   });
-  const serviceItems = state.services.map(service => ({ title: service.name, subtitle: service.summary, url: `order.html?service=${encodeURIComponent(service.id)}`, icon: 'SV' }));
+  const serviceItems = state.services.map(service => ({ title: service.name, subtitle: service.summary, url: config.demoMode ? 'research-consulting/#brief' : `order.html?service=${encodeURIComponent(service.id)}`, icon: 'SV' }));
   return [...staticItems, ...projectItems, ...serviceItems];
 }
 
