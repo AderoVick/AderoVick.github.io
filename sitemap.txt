@@ -22,3 +22,7 @@ https://aderovick.github.io/reasoning-reliability/
 https://aderovick.github.io/reasoning-reliability/paper.html
 https://aderovick.github.io/reasoning-reliability/paper.pdf
 https://aderovick.github.io/reasoning-reliability/brief.html
+https://aderovick.github.io/mule-network-detection/
+https://aderovick.github.io/mule-network-detection/paper.html
+https://aderovick.github.io/mule-network-detection/paper.pdf
+https://aderovick.github.io/mule-network-detection/brief.html

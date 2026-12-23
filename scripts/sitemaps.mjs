@@ -23,7 +23,9 @@ const projects = [
   'panel-linkage-uncertainty/', 'panel-linkage-uncertainty/paper.html',
   'panel-linkage-uncertainty/paper.pdf',
   'reasoning-reliability/', 'reasoning-reliability/paper.html', 'reasoning-reliability/paper.pdf',
-  'reasoning-reliability/brief.html'
+  'reasoning-reliability/brief.html',
+  'mule-network-detection/', 'mule-network-detection/paper.html', 'mule-network-detection/paper.pdf',
+  'mule-network-detection/brief.html'
 ];
 const home = read('index.html');
 const urls = [...pages, ...projects].map(route => base + route);
