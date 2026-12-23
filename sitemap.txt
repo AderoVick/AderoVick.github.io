@@ -18,3 +18,7 @@ https://aderovick.github.io/victor-analytics-portfolio/powerbi/
 https://aderovick.github.io/panel-linkage-uncertainty/
 https://aderovick.github.io/panel-linkage-uncertainty/paper.html
 https://aderovick.github.io/panel-linkage-uncertainty/paper.pdf
+https://aderovick.github.io/reasoning-reliability/
+https://aderovick.github.io/reasoning-reliability/paper.html
+https://aderovick.github.io/reasoning-reliability/paper.pdf
+https://aderovick.github.io/reasoning-reliability/brief.html

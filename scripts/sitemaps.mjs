@@ -21,7 +21,9 @@ const projects = [
   'stem-arma-lab/UPGRADE_SUMMARY.html', 'city-insights-platform/', 'urban-analytics-suite/',
   'victor-analytics-portfolio/', 'victor-analytics-portfolio/powerbi/',
   'panel-linkage-uncertainty/', 'panel-linkage-uncertainty/paper.html',
-  'panel-linkage-uncertainty/paper.pdf'
+  'panel-linkage-uncertainty/paper.pdf',
+  'reasoning-reliability/', 'reasoning-reliability/paper.html', 'reasoning-reliability/paper.pdf',
+  'reasoning-reliability/brief.html'
 ];
 const home = read('index.html');
 const urls = [...pages, ...projects].map(route => base + route);
