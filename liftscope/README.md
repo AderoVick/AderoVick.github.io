@@ -1,6 +1,6 @@
 # LiftScope
 
-[Open the dashboard](https://aderovick.github.io/liftscope/) · [Download the sample CSV](https://aderovick.github.io/liftscope/sample.csv) · [Victor Odhiambo’s portfolio](https://aderovick.github.io/portfolio/#work)
+[Open the dashboard](https://aderovick.github.io/liftscope/) · [Download the sample CSV](https://aderovick.github.io/liftscope/sample.csv) · [Victor Odhiambo Adero’s portfolio](https://aderovick.github.io/portfolio/#work)
 
 A campaign market records 9,799 orders over four weeks. How many would have happened without the campaign? LiftScope uses daily order counts from comparison markets to estimate that baseline. The interactive demo, data generator and analysis run in a browser.
 

@@ -1,7 +1,7 @@
 window.ADEROVICK_CONFIG = Object.freeze({
   brandName: "AderoVick",
   productName: "Digital Hub",
-  ownerName: "Victor Odhiambo",
+  ownerName: "Victor Odhiambo Adero",
   githubUser: "AderoVick",
   githubUrl: "https://github.com/AderoVick",
   linkedInUrl: "https://www.linkedin.com/in/victor-odhiambo-b35946183",

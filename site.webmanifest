@@ -1,12 +1,12 @@
 {
-  "name": "AderoVick | Victor Odhiambo",
+  "name": "AderoVick | Victor Odhiambo Adero",
   "short_name": "AderoVick",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#07111f",
   "theme_color": "#07111f",
-  "description": "Statistics, research and analytical applications by Victor Odhiambo, statistician and data analyst in Kenya.",
+  "description": "Statistics, research and analytical applications by Victor Odhiambo Adero, statistician and data analyst in Kenya.",
   "icons": [
     {"src": "assets/icons/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"},
     {"src": "assets/img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},

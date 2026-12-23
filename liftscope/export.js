@@ -190,7 +190,7 @@
   const top = (s, page) => `<header>
     <div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect width="40" height="40" rx="12" fill="#ff682e"/><path d="M10 29V21M20 29V15M30 29V9" stroke="white" stroke-width="4" stroke-linecap="round"/></svg>LiftScope</div>
     <span class="report-id">${source(s)} &nbsp; / &nbsp; ${page}</span></header>`;
-  const foot = `<footer><span>Built by <a href="https://aderovick.github.io/portfolio/">Victor Odhiambo</a></span>
+  const foot = `<footer><span>Built by <a href="https://aderovick.github.io/portfolio/">Victor Odhiambo Adero</a></span>
     <a href="https://aderovick.github.io/liftscope/">Open LiftScope</a>
     <a href="https://aderovick.github.io/research-consulting/">Discuss a campaign test</a></footer>`;
   const metric = (label, value) => `<div class="kpi"><span>${label}</span><strong class="${value.length > 10 ? 'tight' : ''}">${value}</strong></div>`;

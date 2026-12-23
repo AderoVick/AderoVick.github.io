@@ -166,7 +166,7 @@ def projects_ld(projects: list[dict[str, Any]]) -> str:
     data = {
         "@context": "https://schema.org",
         "@type": "ItemList",
-        "name": "Projects and applications by Victor Odhiambo",
+        "name": "Projects and applications by Victor Odhiambo Adero",
         "itemListElement": items,
     }
     body = json.dumps(data, indent=2, ensure_ascii=False).replace("</", "<\\/")
