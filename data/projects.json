@@ -1,5 +1,27 @@
 [
   {
+    "repo": "reasoning-reliability",
+    "title": "Right Answer, Wrong Reasoning",
+    "summary": "How often do AI models reach correct answers through invalid reasoning? An exact step checker, imperfect verifiers and a small two-phase expert audit that estimates the share without bias.",
+    "category": "Research",
+    "language": "Python",
+    "topics": [
+      "AI Evaluation",
+      "Reasoning Reliability",
+      "Latent Class Models",
+      "Survey Sampling",
+      "Python",
+      "Research"
+    ],
+    "websiteUrl": "https://aderovick.github.io/reasoning-reliability/",
+    "appUrl": "",
+    "repoUrl": "https://github.com/AderoVick/reasoning-reliability",
+    "updatedAt": "2026-12-23T18:50:16Z",
+    "status": "Working paper",
+    "featured": true,
+    "stars": 0
+  },
+  {
     "repo": "panel-linkage-uncertainty",
     "title": "Record-Linkage Ambiguity in Panel Surveys",
     "summary": "Exact counting of optimal record links across survey waves and a joint Bayesian model that removes linkage bias from labour-force gross flows.",
