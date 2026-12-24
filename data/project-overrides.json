@@ -50,5 +50,15 @@
     "appUrl": "",
     "featured": false,
     "status": "Live"
+  },
+  "synthetic-microdata-privacy": {
+    "title": "Safe to Share, Still True",
+    "category": "Research",
+    "websiteUrl": "https://aderovick.github.io/synthetic-microdata-privacy/",
+    "appUrl": "",
+    "featured": true,
+    "status": "Working paper",
+    "summary": "Differentially private synthetic survey microdata with honest error bars: noise-aware Bayesian synthesis of multiple files, analyst-nominated tables and combining rules, tested against record swapping and tree synthesis on a simulated population where every true value is known, and attacked to measure what each release gives away.",
+    "topics": ["Differential Privacy", "Synthetic Data", "Bayesian Inference", "Survey Sampling", "Disclosure Control", "Python"]
   }
 }

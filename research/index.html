@@ -62,6 +62,21 @@
           "position": 1,
           "item": {
             "@type": "ScholarlyArticle",
+            "@id": "https://aderovick.github.io/synthetic-microdata-privacy/#paper",
+            "headline": "Safe to share, still true: differentially private synthetic survey microdata with noise-aware multiple synthesis",
+            "author": {"@type": "Person", "@id": "https://aderovick.github.io/portfolio/#victor", "name": "Victor Odhiambo Adero"},
+            "datePublished": "2026-12-24",
+            "url": "https://aderovick.github.io/synthetic-microdata-privacy/",
+            "encoding": {"@type": "MediaObject", "contentUrl": "https://aderovick.github.io/synthetic-microdata-privacy/paper.pdf", "encodingFormat": "application/pdf"},
+            "isBasedOn": "https://github.com/AderoVick/synthetic-microdata-privacy",
+            "license": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "ScholarlyArticle",
             "@id": "https://aderovick.github.io/index-insurance-basis-risk/#paper",
             "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.5281/zenodo.25587439"},
             "sameAs": "https://zenodo.org/records/25587439",
@@ -76,7 +91,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 2,
+          "position": 3,
           "item": {
             "@type": "ScholarlyArticle",
             "@id": "https://aderovick.github.io/mule-network-detection/#paper",
@@ -93,7 +108,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 3,
+          "position": 4,
           "item": {
             "@type": "ScholarlyArticle",
             "@id": "https://aderovick.github.io/reasoning-reliability/#paper",
@@ -110,7 +125,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 4,
+          "position": 5,
           "item": {
             "@type": "ScholarlyArticle",
             "@id": "https://aderovick.github.io/panel-linkage-uncertainty/#paper",
@@ -127,7 +142,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 5,
+          "position": 6,
           "item": {
             "@type": "ScholarlyArticle",
             "@id": "https://doi.org/10.58283/fce.v2i2.143",
@@ -143,7 +158,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 6,
+          "position": 7,
           "item": {
             "@type": "Article",
             "@id": "https://aderovick.github.io/guides/survey-response-rates/#article",
@@ -201,6 +216,32 @@
       <p class="aside-copy">Not yet peer reviewed. The code, data-generating process and results are public.</p>
     </div>
     <div class="pub-list">
+      <article class="pub" aria-labelledby="pub-privacy">
+        <p class="type">Working paper · 24 December 2026 · Open code</p>
+        <h3 id="pub-privacy"><a href="../synthetic-microdata-privacy/">Safe to share, still true: differentially private synthetic survey microdata with noise-aware multiple synthesis</a></h3>
+        <p class="pub-meta">Victor Odhiambo Adero</p>
+        <p class="pub-abstract">Differentially private synthetic data let a statistics office share survey microdata under a guarantee that holds whatever an intruder knows, but the noise is invisible to users and their confidence intervals ignore it. In 200 simulated surveys of 20,000 people from a known population, one private synthetic file at ε = 1 gave 95% intervals that contained the population value of 22 published indicators 43.6% of the time. A release that models the noise in a hierarchical Bayesian posterior, draws ten files from it and measures tables nominated from the tabulation plan covered 95.9%, with intervals 8.2× as long as the survey's. A membership attack stayed at an AUC of 0.495, under the guarantee's bound of 0.566. Synthesis without formal privacy was accurate or safe, not both: sequential trees covered 97.1% but the attack on them reached 0.858; the same network fitted without noise held the attack to 0.509 but covered 71.8%.</p>
+        <div class="pub-links">
+          <a href="../synthetic-microdata-privacy/paper.html">Read online</a>
+          <a href="../synthetic-microdata-privacy/paper.pdf">PDF</a>
+          <a href="../synthetic-microdata-privacy/#demo">Release a private survey</a>
+          <a href="../synthetic-microdata-privacy/brief.html">Brief for statistics offices and funders</a>
+          <a href="https://github.com/AderoVick/synthetic-microdata-privacy">Code on GitHub</a>
+        </div>
+        <details>
+          <summary>Cite this paper</summary>
+<pre><code>@techreport{adero2026safesynth,
+  author      = {Adero, Victor Odhiambo},
+  title       = {Safe to share, still true: differentially private
+                 synthetic survey microdata with noise-aware
+                 multiple synthesis},
+  institution = {AderoVick working papers},
+  year        = {2026},
+  url         = {https://aderovick.github.io/synthetic-microdata-privacy/}
+}</code></pre>
+        </details>
+      </article>
+
       <article class="pub" aria-labelledby="pub-insurance">
         <p class="type">Working paper · 24 December 2026 · Open code</p>
         <h3 id="pub-insurance"><a href="../index-insurance-basis-risk/">Paying when it hurts: reducing basis risk in agricultural index insurance with Bayesian data fusion and farmer-triggered audits</a></h3>
@@ -382,6 +423,7 @@
         <p class="aside-copy">These tools run in your browser or install from GitHub.</p>
       </div>
       <ul class="code-list">
+        <li><a href="https://github.com/AderoVick/synthetic-microdata-privacy"><strong>safesynth</strong></a><span>Python toolkit for private synthetic survey microdata: Gaussian differential privacy accounting, noisy table measurement, Bayesian-network structure learning, a noise-aware hierarchical posterior, multiple synthesis with combining rules, membership and attribute attacks, and a JavaScript port that runs the whole release in a browser, with the study behind the working paper.</span></li>
         <li><a href="https://github.com/AderoVick/index-insurance-basis-risk"><strong>basisrisk</strong></a><span>Python toolkit for designing crop index insurance: a smallholder region simulator with a crop water balance and the signals an insurer sees, classic index contracts, a hierarchical Bayesian fusion index with a Gibbs sampler, farmer-triggered audits and welfare-based evaluation, with the study behind the working paper.</span></li>
         <li><a href="https://github.com/AderoVick/mule-network-detection"><strong>mulenet</strong></a><span>Python toolkit for finding money-mule networks: a payment-network simulator, Markov random field detection with belief propagation, PageRank and logistic baselines, and capture–recapture and audit estimators, with the study behind the working paper.</span></li>
         <li><a href="https://github.com/AderoVick/reasoning-reliability"><strong>stepaudit</strong></a><span>Python toolkit for auditing AI reasoning: an exact step checker, latent class models of verifiers and two-phase audit designs, with the study behind the working paper.</span></li>

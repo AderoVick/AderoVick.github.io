@@ -1,5 +1,27 @@
 [
   {
+    "repo": "synthetic-microdata-privacy",
+    "title": "Safe to Share, Still True",
+    "summary": "Differentially private synthetic survey microdata with honest error bars: noise-aware Bayesian synthesis of multiple files, analyst-nominated tables and combining rules, tested against record swapping and tree synthesis on a simulated population where every true value is known, and attacked to measure what each release gives away.",
+    "category": "Research",
+    "language": "Python",
+    "topics": [
+      "Differential Privacy",
+      "Synthetic Data",
+      "Bayesian Inference",
+      "Survey Sampling",
+      "Disclosure Control",
+      "Python"
+    ],
+    "websiteUrl": "https://aderovick.github.io/synthetic-microdata-privacy/",
+    "appUrl": "",
+    "repoUrl": "https://github.com/AderoVick/synthetic-microdata-privacy",
+    "updatedAt": "2026-12-24T19:34:51Z",
+    "status": "Working paper",
+    "featured": true,
+    "stars": 0
+  },
+  {
     "repo": "mule-network-detection",
     "title": "Following the Money",
     "summary": "Test six ways to spot money-mule networks in simulated mobile payments. Compare rankings with and without handset links and revisit the same 400 accounts after 30 and 60 days.",
