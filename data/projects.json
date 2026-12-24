@@ -1,5 +1,27 @@
 [
   {
+    "repo": "mule-network-detection",
+    "title": "Following the Money",
+    "summary": "Test six ways to spot money-mule networks in simulated mobile payments. Compare rankings with and without handset links and revisit the same 400 accounts after 30 and 60 days.",
+    "category": "Research",
+    "language": "Python",
+    "topics": [
+      "Fraud Detection",
+      "Graph Models",
+      "Bayesian Inference",
+      "Survey Sampling",
+      "Python",
+      "Research"
+    ],
+    "websiteUrl": "https://aderovick.github.io/mule-network-detection/",
+    "appUrl": "https://aderovick.github.io/mule-network-detection/#followup",
+    "repoUrl": "https://github.com/AderoVick/mule-network-detection",
+    "updatedAt": "2026-12-24T07:40:50Z",
+    "status": "Working paper",
+    "featured": true,
+    "stars": 0
+  },
+  {
     "repo": "index-insurance-basis-risk",
     "title": "Paying When It Hurts",
     "summary": "Reducing basis risk in agricultural index insurance: a hierarchical Bayesian model that fuses weather-station, satellite rainfall, water-stress and greenness signals with crop cuts, plus audits farmers can trigger, compared with classic index contracts on a simulated region where every farm's loss is known.",
@@ -85,28 +107,6 @@
     "status": "Live",
     "featured": true,
     "stars": 1
-  },
-  {
-    "repo": "mule-network-detection",
-    "title": "Following the Money",
-    "summary": "Finding money-mule networks in mobile-money payments from a few victim reports: a collective Markov random field model over the payment graph, compared with rules, account scoring and PageRank, and a random-audit design that measures how many mules detection misses.",
-    "category": "Research",
-    "language": "Python",
-    "topics": [
-      "Fraud Detection",
-      "Graph Models",
-      "Bayesian Inference",
-      "Survey Sampling",
-      "Python",
-      "Research"
-    ],
-    "websiteUrl": "https://aderovick.github.io/mule-network-detection/",
-    "appUrl": "",
-    "repoUrl": "https://github.com/AderoVick/mule-network-detection",
-    "updatedAt": "2026-12-24T00:31:07Z",
-    "status": "Working paper",
-    "featured": true,
-    "stars": 0
   },
   {
     "repo": "reasoning-reliability",
