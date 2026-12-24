@@ -64,7 +64,8 @@ function renderProjects() {
     const matchesSearch = !term || text.includes(term);
     const filter = state.projectFilter;
     const matchesFilter = filter === 'all'
-      || (filter === 'live' && (project.appUrl || project.websiteUrl))
+      || (filter === 'live' && project.appUrl)
+      || (filter === 'research' && project.category === 'Research')
       || (filter === 'analytics' && /analytics|data|forecast|statistics/i.test(text));
     return matchesSearch && matchesFilter;
   });
@@ -95,17 +96,17 @@ function renderServices() {
   const grid = $('#serviceGrid');
   if (!grid) return;
   grid.innerHTML = state.services.map((service) => `
-    <article class="service-card ${service.popular ? 'popular' : ''}">
-      <div class="service-icon">${escapeHtml(service.name.split(/\s+/).slice(0, 2).map(word => word[0]).join(''))}</div>
-      <span class="eyebrow" style="margin-top:1rem">${escapeHtml(service.category)}</span>
-      <h3>${escapeHtml(service.name)}</h3>
+    <details class="service-row">
+      <summary>${escapeHtml(service.name)}<span class="plus"></span></summary>
+      <div class="service-card">
       <p>${escapeHtml(service.summary)}</p>
       <ul class="service-list">${service.deliverables.map(item => `<li>${escapeHtml(item)}</li>`).join('')}</ul>
       <div class="service-price">
         <span><small>Starting from</small><strong>${currency(service.baseUsd)}</strong></span>
         <a class="btn btn-primary btn-sm" href="${config.demoMode ? 'mailto:' + config.email + '?subject=' + encodeURIComponent(service.name + ' inquiry') : 'order.html?service=' + encodeURIComponent(service.id)}">${config.demoMode ? 'Email Victor' : 'Order service'}</a>
       </div>
-    </article>
+      </div>
+    </details>
   `).join('');
 }
 
@@ -124,6 +125,8 @@ function renderPosts() {
 
 function commandItems() {
   const staticItems = [
+    { title: 'Selected work', subtitle: 'Research and interactive tools', url: '#work', icon: '01' },
+    { title: 'All projects', subtitle: 'Browse the project directory', url: '#apps', icon: '02' },
     { title: 'Research consulting', subtitle: 'Survey design, statistical analysis and dashboards', url: 'research-consulting/', icon: 'RC' },
     { title: 'Victor Odhiambo Adero', subtitle: 'Portfolio and CV', url: 'portfolio/', icon: 'VO' },
     { title: 'Research and publications', subtitle: 'Working papers, a journal article and guides', url: 'research/', icon: 'RP' },
@@ -136,7 +139,7 @@ function commandItems() {
   const projectItems = state.projects.flatMap(project => {
     const target = project.appUrl || project.websiteUrl || project.repoUrl;
     if (!target) return [];
-    return [{ title: project.title, subtitle: project.appUrl ? 'Launch live application' : project.websiteUrl ? 'Open project website' : 'Open source repository', url: target, icon: 'AP', external: true }];
+    return [{ title: project.title, subtitle: project.category || 'Project', keywords: [project.summary, ...(project.topics || [])].join(' '), url: target, icon: 'AP', external: true }];
   });
   const serviceItems = state.services.map(service => ({ title: service.name, subtitle: service.summary, url: config.demoMode ? 'research-consulting/#brief' : `order.html?service=${encodeURIComponent(service.id)}`, icon: 'SV' }));
   return [...staticItems, ...projectItems, ...serviceItems];
@@ -146,7 +149,7 @@ function renderCommands(term = '') {
   const results = $('#commandResults');
   if (!results) return;
   const query = term.toLowerCase().trim();
-  const items = commandItems().filter(item => !query || `${item.title} ${item.subtitle}`.toLowerCase().includes(query)).slice(0, 9);
+  const items = commandItems().filter(item => !query || `${item.title} ${item.subtitle} ${item.keywords || ''}`.toLowerCase().includes(query)).slice(0, 9);
   results.innerHTML = items.length ? items.map(item => `
     <a class="command-result" href="${escapeHtml(item.url)}" ${item.external ? 'target="_blank" rel="noopener"' : ''}>
       <span class="command-row-icon">${escapeHtml(item.icon)}</span>
@@ -157,48 +160,92 @@ function renderCommands(term = '') {
 }
 
 function initializeNavigation() {
-  const menuButton = $('#menuButton');
+  const menu = $('#menuButton');
   const nav = $('#mainNav');
-  menuButton?.addEventListener('click', () => {
-    const open = nav.classList.toggle('open');
-    menuButton.setAttribute('aria-expanded', String(open));
+  function setMenu(open) {
+    nav.classList.toggle('open', open);
+    menu.setAttribute('aria-expanded', String(open));
+    menu.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
+  }
+  menu.addEventListener('click', () => setMenu(!nav.classList.contains('open')));
+  document.addEventListener('click', e => {
+    if (!menu.contains(e.target)) setMenu(false);
   });
-  $$('#mainNav a').forEach(link => link.addEventListener('click', () => nav?.classList.remove('open')));
-
-  const themeButton = $('#themeButton');
-  const saved = localStorage.getItem('aderovick-theme');
-  const initial = saved || (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
-  document.documentElement.dataset.theme = initial;
-  themeButton?.addEventListener('click', () => {
-    const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
-    document.documentElement.dataset.theme = next;
-    localStorage.setItem('aderovick-theme', next);
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && nav.classList.contains('open')) { setMenu(false); menu.focus(); }
+  });
+  $('.mast').addEventListener('focusout', e => {
+    if (e.relatedTarget && !$('.mast').contains(e.relatedTarget)) setMenu(false);
+  });
+  matchMedia('(max-width: 940px)').addEventListener('change', () => setMenu(false));
+  const library = $('#apps');
+  const reveal = () => {
+    library.open = true;
+    library.scrollIntoView({block:'start'});
+  };
+  document.querySelectorAll('a[href="#apps"]').forEach(link => link.addEventListener('click', () => {
+    reveal();
+    library.querySelector('summary').focus({ preventScroll: true });
+  }));
+  if (location.hash === '#apps') reveal();
+  window.addEventListener('hashchange', () => { if (location.hash === '#apps') reveal(); });
+  const theme = $('#themeButton');
+  function applyTheme(name) {
+    document.documentElement.dataset.theme = name;
+    document.querySelector('meta[name="theme-color"]').content = name === 'dark' ? '#102c2a' : '#faf8f1';
+    theme.textContent = name === 'dark' ? 'Light mode' : 'Dark mode';
+  }
+  applyTheme(document.documentElement.dataset.theme);
+  theme.addEventListener('click', () => {
+    const name = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+    applyTheme(name);
+    try { localStorage.setItem('aderovick-theme',name); } catch {}
   });
 }
 
 function initializeCommandPalette() {
   const modal = $('#commandModal');
   const input = $('#commandInput');
-  const open = () => {
-    modal?.classList.add('open');
-    renderCommands(input?.value || '');
-    setTimeout(() => input?.focus(), 50);
-  };
-  const close = () => modal?.classList.remove('open');
-  $('#commandButton')?.addEventListener('click', open);
-  modal?.addEventListener('click', event => { if (event.target === modal) close(); });
-  input?.addEventListener('input', event => renderCommands(event.target.value));
-  document.addEventListener('keydown', event => {
-    if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'k') { event.preventDefault(); open(); }
-    if (event.key === 'Escape') close();
+  function open() {
+    if (modal.open) return;
+    input.value = '';
+    renderCommands($('#commandInput')?.value || '');
+    modal.showModal();
+    input.focus();
+  }
+  $('#commandButton').addEventListener('click', open);
+  $('#closeSearch').addEventListener('click', () => modal.close());
+  modal.addEventListener('click', e => {
+    if (e.target.closest('a')) modal.close();
+    if (e.target === modal) {
+      const r = modal.getBoundingClientRect();
+      if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) modal.close();
+    }
+  });
+  input.addEventListener('input', () => renderCommands(input.value));
+  input.addEventListener('keydown', e => {
+    if (e.key === 'ArrowDown') { e.preventDefault(); $('#commandResults a')?.focus(); }
+    if (e.key === 'Enter' && input.value.trim()) $('#commandResults a')?.click();
+  });
+  modal.addEventListener('keydown', e => {
+    if (!e.target.matches('.command-result')) return;
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+      e.preventDefault();
+      const sibling = e.key === 'ArrowDown' ? e.target.nextElementSibling : e.target.previousElementSibling;
+      (sibling || input).focus();
+    }
+  });
+  document.addEventListener('keydown', e => {
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); open(); }
   });
 }
 
 function initializeFilters() {
   $('#projectSearch')?.addEventListener('input', event => { state.search = event.target.value; renderProjects(); });
   $$('[data-project-filter]').forEach(button => button.addEventListener('click', () => {
-    $$('[data-project-filter]').forEach(item => item.classList.remove('active'));
+    $$('[data-project-filter]').forEach(item => { item.classList.remove('active'); item.setAttribute('aria-pressed', 'false'); });
     button.classList.add('active');
+    button.setAttribute('aria-pressed', 'true');
     state.projectFilter = button.dataset.projectFilter;
     renderProjects();
   }));
@@ -213,7 +260,7 @@ async function initializeData() {
     renderProjects();
     renderServices();
     renderPosts();
-    renderCommands();
+    renderCommands($('#commandInput')?.value || '');
     const count = $('#projectCount');
     if (count) count.textContent = String(state.projects.length);
     const sync = $('#syncStatus');
@@ -223,8 +270,7 @@ async function initializeData() {
     }
   } catch (error) {
     console.error(error);
-    $('#projectGrid').innerHTML = '<div class="empty-state">Project catalogue could not be loaded. Open the GitHub profile to view repositories.</div>';
-    toast('Some platform data could not be loaded.', 'error');
+    toast('Showing the saved catalogue. Live search is unavailable.', 'error');
   }
 }
 

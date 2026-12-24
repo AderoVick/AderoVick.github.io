@@ -111,7 +111,6 @@ def project_card(p: dict[str, Any]) -> str:
 
 
 def service_card(s: dict[str, Any], config: dict[str, Any]) -> str:
-    popular = " popular" if s.get("popular") else ""
     items = "".join(f"<li>{esc(d)}</li>" for d in s.get("deliverables", []))
     # Mirror app.js renderServices: in demo mode the button opens an email.
     if config["demoMode"]:
@@ -121,17 +120,17 @@ def service_card(s: dict[str, Any], config: dict[str, Any]) -> str:
         href = f'order.html?service={encode_uri_component(s["id"])}'
         label = "Order service"
     return "\n".join([
-        f'        <article class="service-card{popular}">',
-        f'          <div class="service-icon">{esc("".join(w[0] for w in s["name"].split()[:2]))}</div>',
-        f'          <span class="eyebrow" style="margin-top:1rem">{esc(s["category"])}</span>',
-        f'          <h3>{esc(s["name"])}</h3>',
+        '        <details class="service-row">',
+        f'          <summary>{esc(s["name"])}<span class="plus"></span></summary>',
+        '          <div class="service-card">',
         f'          <p>{esc(s["summary"])}</p>',
         f'          <ul class="service-list">{items}</ul>',
         '          <div class="service-price">',
         f'            <span><small>Starting from</small><strong>${s["baseUsd"]:,.0f}</strong></span>',
         f'            <a class="btn btn-primary btn-sm" href="{esc(href)}">{label}</a>',
         "          </div>",
-        "        </article>",
+        "          </div>",
+        "        </details>",
     ])
 
 

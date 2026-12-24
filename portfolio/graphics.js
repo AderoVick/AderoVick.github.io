@@ -50,8 +50,8 @@ function randomStream(seed) {
     // Receding grid and projected points make the scale of the surface legible.
     for(let k=0;k<=10;k++){
       let t=k/10;
-      path([project(t,-.06),project(t,1.06)],'#d9e4fa',.9);
-      path([project(-.06,t),project(1.06,t)],'#d9e4fa',.9);
+      path([project(t,-.06),project(t,1.06)],'#d9e4dc',.9);
+      path([project(-.06,t),project(1.06,t)],'#d9e4dc',.9);
     }
     const halo=pen.createRadialGradient(398,290,15,398,290,305);
     halo.addColorStop(0,'rgba(83,145,255,.18)');halo.addColorStop(1,'rgba(76,129,255,0)');
@@ -66,14 +66,14 @@ function randomStream(seed) {
     for(let j=0;j<=N;j++){
       const row=Array.from({length:stride},(_,i)=>vertex(i,j));
       const gradient=pen.createLinearGradient(0,17,0,450);
-      gradient.addColorStop(0,'#104aff');gradient.addColorStop(.38,'#4578ff');
-      gradient.addColorStop(.64,'#8cb5ff');gradient.addColorStop(.98,'#edf4ff');
+      gradient.addColorStop(0,'#0b4944');gradient.addColorStop(.38,'#218272');
+      gradient.addColorStop(.64,'#91bdad');gradient.addColorStop(.98,'#f0f3e9');
       const base=row.concat([project(1,j/N),project(0,j/N)]);
       path(base,null,0,gradient);
       if(j<N){
         for(let i=0;i<=N;i++){
           const a=heights[j*stride+i]/max;
-          let color=a>.62?'#163fdd':a>.32?'#2e61f9':'#699dff';
+          let color=a>.62?'#12483f':a>.32?'#166a5f':'#64a499';
           pen.globalAlpha=.38+.56*Math.sqrt(a);
           path([row[i],vertex(i,j+1)],color,.72);
           if(!(i%2 || j%2)){
@@ -99,7 +99,7 @@ function randomStream(seed) {
       const end=vertex(i,j);
       pen.setLineDash([3,4]);
       path([project(i/N,j/N),end],'#3264de77',1.1);pen.setLineDash([]);
-      dot(...end,8,'rgba(31,82,245,.17)');dot(...end,5.4,'white');dot(...end,3.5,'#174df0');
+      dot(...end,8,'rgba(31,82,245,.17)');dot(...end,5.4,'white');dot(...end,3.5,'#12483f');
     }
   }
   function normalFixed(r){return Math.sqrt(-2*Math.log(1-r()))*Math.cos(2*Math.PI*r())}

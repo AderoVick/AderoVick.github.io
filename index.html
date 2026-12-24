@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="google-site-verification" content="VgEz1pgxfU2VM0IxtGmMgfwzkc9rHGKo73ASqRoHZOg">
@@ -8,8 +8,8 @@
   <meta name="description" content="Work with statistician Victor Odhiambo Adero on survey design, data analysis and dashboards. Explore research projects and analytics tools for teams worldwide.">
   <meta name="author" content="Victor Odhiambo Adero">
   <meta name="robots" content="index, follow, max-image-preview:large">
-  <meta name="theme-color" content="#07111f">
-  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#faf8f1">
+  <meta name="color-scheme" content="light dark">
   <meta property="og:site_name" content="AderoVick">
   <meta property="og:title" content="International Research &amp; Analytics Consulting | AderoVick">
   <meta property="og:description" content="Survey design, reproducible statistical analysis and dashboards by Victor Odhiambo Adero. Based in Kenya and working remotely worldwide.">
@@ -31,9 +31,12 @@
   <link rel="me" href="https://scholar.google.com/citations?user=EAvuqPQAAAAJ&amp;hl=en">
   <link rel="me" href="https://orcid.org/0009-0004-9707-9954">
   <link rel="manifest" href="site.webmanifest">
-  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/icons/ridge.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/img/icon-192.png">
-  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="preload" as="font" href="assets/fonts/newsreader-normal-400.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="font" href="portfolio/fonts/inter.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/home.css">
+  <script>try {if (localStorage.getItem('aderovick-theme') === 'dark') document.documentElement.dataset.theme = 'dark'} catch {}</script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -241,116 +244,98 @@
   <!-- prerender:projects-ld:end -->
 </head>
 <body>
-<a class="skip-link" href="#main">Skip to main content</a>
-<header class="site-header">
-  <div class="container navbar">
-    <a class="brand" href="./" aria-label="AderoVick Digital Hub home">
-      <span class="brand-mark" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none"><path d="M5 18V9m5 9V5m5 13v-7m4 7V3" stroke="white" stroke-width="2.3" stroke-linecap="round"/><path d="M3 21h18" stroke="white" stroke-width="2" stroke-linecap="round"/></svg>
-      </span>
-      <span class="brand-text">AderoVick <small>Digital Hub</small></span>
-    </a>
-    <nav class="nav-links" id="mainNav" aria-label="Primary navigation">
-      <a href="#apps">Apps</a>
+<a class="skip-link" href="#main">Skip to content</a>
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true" width="0" height="0">
+  <defs>
+    <symbol id="ridge" viewBox="0 0 50 40"><path d="M1 36 20 3l19 33h-7L20 15 8 36zm11 0 8-14 8 14h-6l-2-3.6L18 36zm31 0L31 15.2l3.5-6L50 36z" fill="currentColor"/><circle cx="41.7" cy="6.4" r="4.3" fill="#df6028"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5.5 5H19v13.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="lens" viewBox="0 0 24 24"><circle cx="10.3" cy="10.3" r="7.3"/><path d="m16 16 5.1 5.1"/></symbol>
+  </defs>
+</svg>
+<header class="mast">
+  <div class="wrap bar">
+    <a class="brand" href="./" aria-label="AderoVick home"><svg viewBox="0 0 50 40" width="46" height="37" aria-hidden="true"><use href="#ridge"/></svg>AderoVick</a>
+    <nav id="mainNav" aria-label="Primary navigation">
+      <a href="#work">Work</a>
       <a href="#services">Services</a>
-      <a href="portfolio/">Portfolio</a>
       <a href="research/">Research</a>
-      <a href="portal.html">Client portal</a>
+      <a href="portfolio/">Portfolio</a>
       <a href="#insights">Insights</a>
-      <a href="#contact">Contact</a>
     </nav>
-    <div class="nav-actions">
-      <button class="icon-btn" id="commandButton" aria-label="Search platform" title="Search (Ctrl+K)">
-        <svg width="19" height="19" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.6-3.6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-      </button>
-      <button class="icon-btn" id="themeButton" aria-label="Toggle theme">
-        <svg width="19" height="19" viewBox="0 0 24 24" fill="none"><path d="M20.2 15.2A8.5 8.5 0 0 1 8.8 3.8 8.5 8.5 0 1 0 20.2 15.2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
-      </button>
-      <a class="btn btn-primary desktop-only" href="research-consulting/#brief">Start a project</a>
-      <button class="menu-btn" id="menuButton" aria-controls="mainNav" aria-expanded="false" aria-label="Open navigation">
-        <svg width="21" height="21" viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-      </button>
+    <div class="tools">
+      <button class="icon" id="commandButton" aria-label="Search site" title="Search (Ctrl+K)" aria-haspopup="dialog"><svg class="lens" width="21" height="21" aria-hidden="true"><use href="#lens"/></svg></button>
+      <a class="btn solid" href="#contact">Get in touch <svg class="arrow ne" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a>
+      <button class="icon" id="menuButton" aria-controls="mainNav" aria-expanded="false" aria-label="Open navigation"><span></span><span></span></button>
     </div>
   </div>
 </header>
-
 <main id="main">
-  <section class="hero">
-    <div class="container hero-grid">
-      <div>
-        <div class="hero-badge"><span class="status-dot"></span> Based in Kenya · Working worldwide</div>
-        <h1>Research &amp; <span class="gradient-text">analytics consulting</span></h1>
-        <p>I’m <a class="inline-link" href="portfolio/">Victor Odhiambo Adero</a>, a statistician working remotely with international teams. I design surveys, analyse data and build dashboards that help teams track results across sites and over time.</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="research-consulting/">Explore consulting services
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <section class="hero" aria-labelledby="intro">
+    <picture class="land" aria-hidden="true">
+      <source media="(max-width: 740px)" srcset="assets/img/highlands-sm.webp">
+      <img src="assets/img/highlands.webp" width="1774" height="887" alt="" fetchpriority="high">
+    </picture>
+    <div class="wrap">
+      <div class="intro">
+        <p class="kicker">Victor Odhiambo Adero</p>
+        <h1 id="intro">Research &amp; analytics<br><em>consulting</em><span>.</span></h1>
+        <p class="deck">I’m a statistician based in Kenya. I help teams worldwide design surveys, evaluate models and measure the impact of their work.</p>
+        <div class="actions">
+          <a class="btn solid" href="#work">Explore my work <svg class="arrow down" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a class="text-link" href="research-consulting/">Consulting services <svg class="arrow right" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="work" class="wrap band">
+    <div class="section-head">
+      <h2>Selected work</h2>
+      <a href="#apps" class="text-link directory-link">All projects <span>(<strong id="projectCount">9</strong>)</span> <svg class="arrow down" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a>
+    </div>
+    <div class="feature-grid">
+        <article class="feature">
+          <a href="mule-network-detection/paper.html" class="feature-body">
+            <div class="cover"><img src="assets/img/money.webp" alt="" width="1000" height="563" decoding="async"></div>
+            <div class="feature-type">Financial crime</div>
+            <h3>Following the Money<svg class="arrow ne" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></h3>
+            <p>Which accounts should a fraud team investigate first? Test six approaches on a simulated mobile money network.</p>
           </a>
-          <a class="btn btn-secondary" href="mailto:bornfacevictor@gmail.com?subject=Research%20project%20inquiry">Email Victor</a>
-          <a class="btn btn-ghost" href="#apps">Explore apps</a>
-        </div>
-        <div class="hero-trust">
-          <span>✓ Sampling plans</span>
-          <span>✓ Reproducible analysis</span>
-          <span>✓ Interactive reports</span>
-        </div>
-      </div>
-      <div class="command-card" aria-label="Platform preview">
-        <div class="command-window">
-          <div class="window-top"><span>AderoVick command centre</span><span class="window-dots"><i></i><i></i><i></i></span></div>
-          <div class="command-search">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.6-3.6" stroke="currentColor" stroke-width="2"/></svg>
-            Search apps, services or actions… <span class="kbd">Ctrl K</span>
-          </div>
-          <div class="command-list">
-            <a class="command-row active" href="liftscope/">
-              <span class="command-row-icon">LS</span><span><strong>Open LiftScope</strong><small>Estimate how many orders a campaign added</small></span><span>→</span>
-            </a>
-            <a class="command-row" href="https://textpulse-forecast-lab.streamlit.app/" target="_blank" rel="noopener">
-              <span class="command-row-icon">TP</span><span><strong>Launch TextPulse</strong><small>NLP and forecasting dashboard</small></span><span>↗</span>
-            </a>
-            <a class="command-row" href="guides/survey-response-rates/">
-              <span class="command-row-icon">01</span><span><strong>Survey response rates</strong><small>Try an interactive weighting example</small></span><span>→</span>
-            </a>
-            <a class="command-row" href="portal.html">
-              <span class="command-row-icon">CP</span><span><strong>Client portal</strong><small>Preview project tracking in demo mode</small></span><span>→</span>
-            </a>
-            <a class="command-row" href="research/">
-              <span class="command-row-icon">VO</span><span><strong>Research and publications</strong><small>Working papers, a journal article and guides</small></span><span>→</span>
-            </a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+          <div class="feature-links"><a href="mule-network-detection/paper.html">Read paper</a><a href="mule-network-detection/paper.pdf">PDF</a><a href="mule-network-detection/#demo">Try demo</a></div>
+        </article>
 
-  <section class="section-sm">
-    <div class="container stats-strip">
-      <div class="stat"><strong id="projectCount">9</strong><span>Projects and applications</span></div>
-      <div class="stat"><strong>7</strong><span>Professional services</span></div>
-      <div class="stat"><strong>4</strong><span>Portfolio case studies</span></div>
-      <div class="stat"><strong>2019</strong><span>Kenya census fieldwork</span></div>
-    </div>
-  </section>
+        <article class="feature">
+          <a href="reasoning-reliability/paper.html" class="feature-body">
+            <div class="cover"><img src="assets/img/reasoning.webp" alt="" width="1000" height="563" decoding="async"></div>
+            <div class="feature-type">AI evaluation</div>
+            <h3>Right Answer, Wrong Reasoning<svg class="arrow ne" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></h3>
+            <p>How often does a correct answer hide a faulty argument? Explore how a small expert audit can reveal the gap.</p>
+          </a>
+          <div class="feature-links"><a href="reasoning-reliability/paper.html">Read paper</a><a href="reasoning-reliability/paper.pdf">PDF</a><a href="reasoning-reliability/#demo">Try demo</a></div>
+        </article>
 
-  <section class="section" id="apps">
-    <div class="container">
-      <div class="section-head">
-        <div>
-          <span class="eyebrow">Applications directory</span>
-          <h2 class="section-title">Data analysis and forecasting tools</h2>
-          <p class="section-copy">Compare forecasts in <a class="inline-link" href="stem-arma-lab/">TextPulse Forecast Lab</a>, explore simulated data in <a class="inline-link" href="city-insights-platform/">City Insights</a> or follow the data pipeline in <a class="inline-link" href="urban-analytics-suite/">Urban Analytics Suite</a>. For reporting examples, see the <a class="inline-link" href="victor-analytics-portfolio/">analytics portfolio</a> and its <a class="inline-link" href="victor-analytics-portfolio/powerbi/">Power BI guide</a>. For survey methods, read the <a class="inline-link" href="panel-linkage-uncertainty/">record-linkage working paper</a> (<a class="inline-link" href="panel-linkage-uncertainty/paper.html">full text</a>, <a class="inline-link" href="panel-linkage-uncertainty/paper.pdf">PDF</a>) and try its linkage demo. For AI evaluation, read <a class="inline-link" href="reasoning-reliability/">Right answer, wrong reasoning</a> (<a class="inline-link" href="reasoning-reliability/paper.html">full text</a>, <a class="inline-link" href="reasoning-reliability/paper.pdf">PDF</a>, <a class="inline-link" href="reasoning-reliability/brief.html">brief for evaluation teams</a>) and check a model's working step by step in its demo. For payment fraud, read <a class="inline-link" href="mule-network-detection/">Following the money</a> (<a class="inline-link" href="mule-network-detection/paper.html">full text</a>, <a class="inline-link" href="mule-network-detection/paper.pdf">PDF</a>, <a class="inline-link" href="mule-network-detection/brief.html">brief for banks and regulators</a>) and report accounts on a simulated payment network in its demo. All papers and guides are on the <a class="inline-link" href="research/">research page</a>.</p>
-        </div>
-        <div class="filter-bar" aria-label="Project filters">
-          <div class="search-field">
-            <svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.6-3.6" stroke="currentColor" stroke-width="2"/></svg>
-            <input id="projectSearch" type="search" placeholder="Search projects" aria-label="Search projects">
+        <article class="feature">
+          <a href="liftscope/" class="feature-body">
+            <div class="cover"><img src="assets/img/lift.webp" alt="" width="1000" height="563" decoding="async"></div>
+            <div class="feature-type">Marketing analytics</div>
+            <h3>LiftScope<svg class="arrow ne" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></h3>
+            <p>How many orders did a campaign add? Compare actual sales with an estimate of what would have happened without it.</p>
+          </a>
+          <div class="feature-links"><a href="liftscope/">Open interactive tool <svg class="arrow ne" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+        </article>
+    </div>
+    <details id="apps" class="library">
+      <summary>Project directory <span class="plus"></span></summary>
+      <div class="catalogue">
+        <div class="filter-bar">
+          <label class="search-field"><svg class="lens" width="19" height="19" aria-hidden="true"><use href="#lens"/></svg><input id="projectSearch" type="search" placeholder="Search projects" aria-label="Search projects"></label>
+          <div role="group" aria-label="Project filters">
+            <button class="chip active" data-project-filter="all" aria-pressed="true">All</button>
+            <button class="chip" data-project-filter="live" aria-pressed="false">Live apps</button>
+            <button class="chip" data-project-filter="research" aria-pressed="false">Research</button>
+            <button class="chip" data-project-filter="analytics" aria-pressed="false">Analytics</button>
           </div>
-          <button class="chip active" data-project-filter="all">All</button>
-          <button class="chip" data-project-filter="live">Live apps</button>
-          <button class="chip" data-project-filter="analytics">Analytics</button>
         </div>
-      </div>
-      <div class="project-grid" id="projectGrid" aria-live="polite">
+        <div class="project-grid" id="projectGrid" aria-live="polite">
         <!-- prerender:projects:start -->
         <article class="project-card">
           <div class="project-top">
@@ -452,143 +437,115 @@
           <div class="project-meta">Updated Nov 5, 2025 · 2 stars</div>
         </article>
         <!-- prerender:projects:end -->
-      </div>
-      <p class="section-copy">TextPulse documentation &nbsp;·&nbsp; <a class="inline-link" href="stem-arma-lab/DEPLOYMENT.html">Deployment guide</a> &nbsp;·&nbsp; <a class="inline-link" href="stem-arma-lab/CHANGELOG.html">Changelog</a> &nbsp;·&nbsp; <a class="inline-link" href="stem-arma-lab/UPGRADE_SUMMARY.html">Version 2 overview</a></p>
-    </div>
-  </section>
-
-  <section class="section" id="services">
-    <div class="container">
-      <div class="section-head">
-        <div>
-          <span class="eyebrow">Services and pricing</span>
-          <h2 class="section-title">Survey design, statistical analysis and reporting</h2>
-          <p class="section-copy">Request a sampling plan, a review of missing data, regression tables or a dashboard. Prices below are starting estimates in US dollars. <a class="inline-link" href="research-consulting/#brief">Send a project brief</a> for a quote based on your data and deadline.</p>
         </div>
-        <a class="btn btn-secondary" href="research-consulting/">Compare services</a>
       </div>
-      <div class="service-grid" id="serviceGrid" aria-live="polite">
+    </details>
+  </section>
+  <section class="services" id="services">
+    <div class="wrap band split">
+      <div class="service-intro">
+        <p class="kicker">Working together</p>
+        <h2>Consulting services</h2>
+        <p>Bring a research question, a dataset or a model you need to test. We’ll agree on the scope, fee and deliverables before work begins.</p>
+        <a class="text-link" href="research-consulting/">How consulting works <svg class="arrow ne" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+      <div class="service-grid" id="serviceGrid">
         <!-- prerender:services:start -->
-        <article class="service-card popular">
-          <div class="service-icon">R&amp;</div>
-          <span class="eyebrow" style="margin-top:1rem">Research</span>
-          <h3>Research &amp; Survey Support</h3>
+        <details class="service-row">
+          <summary>Research &amp; Survey Support<span class="plus"></span></summary>
+          <div class="service-card">
           <p>Questionnaires, sampling support, codebooks, data-management plans and fieldwork quality checks.</p>
           <ul class="service-list"><li>Research-ready instrument</li><li>Codebook or data plan</li><li>Quality checklist</li></ul>
           <div class="service-price">
             <span><small>Starting from</small><strong>$120</strong></span>
             <a class="btn btn-primary btn-sm" href="mailto:bornfacevictor@gmail.com?subject=Research%20%26%20Survey%20Support%20inquiry">Email Victor</a>
           </div>
-        </article>
-        <article class="service-card popular">
-          <div class="service-icon">DC</div>
-          <span class="eyebrow" style="margin-top:1rem">Data</span>
-          <h3>Data Cleaning &amp; Validation</h3>
+          </div>
+        </details>
+        <details class="service-row">
+          <summary>Data Cleaning &amp; Validation<span class="plus"></span></summary>
+          <div class="service-card">
           <p>Reproducible cleaning, missing-data review, recoding, anomaly checks and validation reporting.</p>
           <ul class="service-list"><li>Clean dataset</li><li>Cleaning log</li><li>Validation summary</li></ul>
           <div class="service-price">
             <span><small>Starting from</small><strong>$90</strong></span>
             <a class="btn btn-primary btn-sm" href="mailto:bornfacevictor@gmail.com?subject=Data%20Cleaning%20%26%20Validation%20inquiry">Email Victor</a>
           </div>
-        </article>
-        <article class="service-card popular">
-          <div class="service-icon">SA</div>
-          <span class="eyebrow" style="margin-top:1rem">Analytics</span>
-          <h3>Statistical Analysis</h3>
+          </div>
+        </details>
+        <details class="service-row">
+          <summary>Statistical Analysis<span class="plus"></span></summary>
+          <div class="service-card">
           <p>Descriptive, inferential, regression and time-series analysis aligned to the research question.</p>
           <ul class="service-list"><li>Analysis output</li><li>Interpretation</li><li>Tables and figures</li></ul>
           <div class="service-price">
             <span><small>Starting from</small><strong>$180</strong></span>
             <a class="btn btn-primary btn-sm" href="mailto:bornfacevictor@gmail.com?subject=Statistical%20Analysis%20inquiry">Email Victor</a>
           </div>
-        </article>
-        <article class="service-card">
-          <div class="service-icon">D&amp;</div>
-          <span class="eyebrow" style="margin-top:1rem">Analytics</span>
-          <h3>Dashboards &amp; Reporting</h3>
+          </div>
+        </details>
+        <details class="service-row">
+          <summary>Dashboards &amp; Reporting<span class="plus"></span></summary>
+          <div class="service-card">
           <p>Interactive dashboards, clear visualisations and decision-focused reports for stakeholders.</p>
           <ul class="service-list"><li>Interactive dashboard</li><li>Documentation</li><li>Export-ready report</li></ul>
           <div class="service-price">
             <span><small>Starting from</small><strong>$250</strong></span>
             <a class="btn btn-primary btn-sm" href="mailto:bornfacevictor@gmail.com?subject=Dashboards%20%26%20Reporting%20inquiry">Email Victor</a>
           </div>
-        </article>
-        <article class="service-card">
-          <div class="service-icon">AM</div>
-          <span class="eyebrow" style="margin-top:1rem">AI</span>
-          <h3>AI Model Evaluation</h3>
+          </div>
+        </details>
+        <details class="service-row">
+          <summary>AI Model Evaluation<span class="plus"></span></summary>
+          <div class="service-card">
           <p>Rubric-based model-output review, dataset auditing, factuality checks and quality assurance.</p>
           <ul class="service-list"><li>Evaluation rubric</li><li>Scored outputs</li><li>Findings and recommendations</li></ul>
           <div class="service-price">
             <span><small>Starting from</small><strong>$140</strong></span>
             <a class="btn btn-primary btn-sm" href="mailto:bornfacevictor@gmail.com?subject=AI%20Model%20Evaluation%20inquiry">Email Victor</a>
           </div>
-        </article>
-        <article class="service-card">
-          <div class="service-icon">AW</div>
-          <span class="eyebrow" style="margin-top:1rem">Development</span>
-          <h3>Analytical Web Tool</h3>
+          </div>
+        </details>
+        <details class="service-row">
+          <summary>Analytical Web Tool<span class="plus"></span></summary>
+          <div class="service-card">
           <p>A lightweight Streamlit, Python or JavaScript application for a focused analytical workflow.</p>
           <ul class="service-list"><li>Working application</li><li>Source code</li><li>Deployment guide</li></ul>
           <div class="service-price">
             <span><small>Starting from</small><strong>$450</strong></span>
             <a class="btn btn-primary btn-sm" href="mailto:bornfacevictor@gmail.com?subject=Analytical%20Web%20Tool%20inquiry">Email Victor</a>
           </div>
-        </article>
-        <article class="service-card">
-          <div class="service-icon">PC</div>
-          <span class="eyebrow" style="margin-top:1rem">Consulting</span>
-          <h3>Project Consultation</h3>
+          </div>
+        </details>
+        <details class="service-row">
+          <summary>Project Consultation<span class="plus"></span></summary>
+          <div class="service-card">
           <p>A structured session to clarify your question, data, method, risks, timeline and next steps.</p>
           <ul class="service-list"><li>45-minute session</li><li>Action plan</li><li>Follow-up notes</li></ul>
           <div class="service-price">
             <span><small>Starting from</small><strong>$35</strong></span>
             <a class="btn btn-primary btn-sm" href="mailto:bornfacevictor@gmail.com?subject=Project%20Consultation%20inquiry">Email Victor</a>
           </div>
-        </article>
+          </div>
+        </details>
         <!-- prerender:services:end -->
       </div>
     </div>
   </section>
-
-  <section class="section" id="platform">
-    <div class="container platform-grid">
-      <article class="platform-card">
-        <span class="eyebrow">Working together</span>
-        <h2 class="section-title" style="font-size:clamp(2rem,4vw,3rem)">How a project works</h2>
-        <div class="workflow">
-          <div class="workflow-step"><b>1</b><span><strong>Email a brief</strong><small>Share your question, deadline and expected output. Leave out personal records.</small></span><span>Request</span></div>
-          <div class="workflow-step"><b>2</b><span><strong>Receive a quotation</strong><small>Confirmed scope, milestones, price and payment schedule.</small></span><span>Quote</span></div>
-          <div class="workflow-step"><b>3</b><span><strong>Review early findings</strong><small>Check the assumptions and flag missing context before the final report.</small></span><span>Review</span></div>
-          <div class="workflow-step"><b>4</b><span><strong>Review the output</strong><small>Receive files, documentation and agreed revisions.</small></span><span>Delivery</span></div>
-        </div>
-      </article>
-      <article class="platform-card">
-        <span class="eyebrow">Platform demo</span>
-        <h2 class="section-title" style="font-size:clamp(2rem,4vw,3rem)">Preview the client tools</h2>
-        <p class="section-copy">The <a class="inline-link" href="order.html">order form</a> saves demo requests in this browser. Checkout shows sample payment options and takes no payments. For a real project, <a class="inline-link" href="mailto:bornfacevictor@gmail.com">email Victor</a>.</p>
-        <div class="payment-grid">
-          <div class="payment-method"><strong>M-Pesa</strong><span>Kenyan clients · STK Push</span></div>
-          <div class="payment-method"><strong>PayPal</strong><span>International checkout</span></div>
-          <div class="payment-method"><strong>Stripe</strong><span>Cards and supported wallets</span></div>
-          <div class="payment-method"><strong>Crypto invoice</strong><span>Optional provider link</span></div>
-        </div>
-        <a class="btn btn-primary btn-block mt-2" href="checkout.html">Preview checkout</a>
-      </article>
+  <section id="insights" class="wrap band">
+    <div class="section-head">
+      <h2>Research &amp; insights</h2>
+      <a class="text-link" href="research/">All publications <svg class="arrow ne" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a>
     </div>
-  </section>
-
-  <section class="section" id="insights">
-    <div class="container">
-      <div class="section-head">
-        <div>
-          <span class="eyebrow">Research insights</span>
-          <h2 class="section-title">How survey response rates affect results</h2>
-          <p class="section-copy">A training programme gets 600 replies from 1,000 participants. How much does it matter who replied? Change one group’s response rate and compare the raw and weighted results.</p>
-        </div>
-        <div class="section-actions"><a class="btn btn-secondary" href="guides/survey-response-rates/">Read the survey guide</a> <a class="btn btn-ghost" href="research/">All research</a></div>
-      </div>
-      <div class="post-grid" id="postGrid">
+    <div class="reading">
+      <article class="guide">
+        <p class="kicker">Interactive guide</p>
+        <h3>Who’s missing from your survey?</h3>
+        <p>600 out of 1,000 people replied. Change the response rate for one group and see how weighting changes the result.</p>
+        <a class="text-link" href="guides/survey-response-rates/">Try the survey guide <svg class="arrow ne" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a>
+        <svg viewBox="0 0 500 155" width="500" height="155" aria-hidden="true"><defs><pattern id="responses" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="5.8" fill="currentColor"/></pattern></defs><rect width="500" height="155" fill="url(#responses)" color="#ffffff28"/><path fill="url(#responses)" color="#95cabe" d="M0 45H65V0h45v22h44v44h44v22h44v22h88v-44h65v-22h45v-44h60v155H0z"/><path fill="url(#responses)" color="#ff8553" d="M0 88h66v-44h44v44h44v22h44v22h155v-22h44v-22h44v-22h60v90H0z"/></svg>
+      </article>
+      <div id="postGrid">
         <!-- prerender:posts:start -->
         <article class="post-card">
           <div><span class="category">Research</span> · <time datetime="2026-12-23">Dec 23, 2026</time></div>
@@ -617,48 +574,51 @@
         <!-- prerender:posts:end -->
       </div>
     </div>
+    <details id="resources">
+      <summary>Research downloads, briefs &amp; tools <span class="plus"></span></summary>
+      <ul class="resource-list">
+        <li><a href="stem-arma-lab/">TextPulse Forecast Lab</a> <a href="stem-arma-lab/DEPLOYMENT.html">Deployment</a> <a href="stem-arma-lab/CHANGELOG.html">Changelog</a> <a href="stem-arma-lab/UPGRADE_SUMMARY.html">Upgrades</a></li>
+        <li><a href="city-insights-platform/">City Insights</a> <a href="urban-analytics-suite/">Urban Analytics Suite</a> <a href="victor-analytics-portfolio/">Analytics portfolio</a></li>
+        <li><a href="mule-network-detection/">Money mule networks</a> <a href="mule-network-detection/paper.pdf">PDF</a> <a href="mule-network-detection/brief.html">Brief for banks</a></li>
+        <li><a href="reasoning-reliability/">AI reasoning</a> <a href="reasoning-reliability/paper.pdf">PDF</a> <a href="reasoning-reliability/brief.html">Brief for evaluation teams</a></li>
+        <li><a href="panel-linkage-uncertainty/">Survey record linkage</a> <a href="panel-linkage-uncertainty/paper.pdf">PDF</a> <a href="panel-linkage-uncertainty/paper.html">Full text</a></li>
+        <li><a href="victor-analytics-portfolio/powerbi/">Power BI guide</a> <a href="https://odhiambo-publications.lush-bear-8096.chatgpt.site/">Publication library</a></li>
+      </ul>
+    </details>
   </section>
-
-  <section class="section" id="contact">
-    <div class="container cta-panel">
+  <section id="contact">
+    <div class="wrap band contact-grid">
       <div>
-        <span class="eyebrow">Start a conversation</span>
-        <h2>Have a research, data or digital-product challenge?</h2>
-        <p class="section-copy">Describe the question, the data you have, your expected output and deadline. You will receive a clear next step.</p>
+        <p class="kicker">Get in touch</p>
+        <h2>What are you trying<br>to <em>find out?</em></h2>
       </div>
-      <div class="cta-actions">
-        <a class="btn btn-primary btn-block" href="mailto:bornfacevictor@gmail.com">Email Victor</a>
-        <a class="btn btn-secondary btn-block" href="research-consulting/#brief">What to include in a brief</a>
-        <a class="btn btn-ghost btn-block" href="portal.html">Preview client portal</a>
+      <div id="platform">
+        <p>Tell me about your question, timeline and the decision you need to make. Please leave personal records out of your first message.</p>
+        <a class="email" href="mailto:bornfacevictor@gmail.com">bornfacevictor@gmail.com <svg class="arrow ne" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a class="text-link" href="research-consulting/#brief">What to include in a brief <svg class="arrow right" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a>
       </div>
     </div>
   </section>
 </main>
-
-<footer class="site-footer">
-  <div class="container">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <a class="brand" href="./"><span class="brand-mark">AV</span><span class="brand-text">AderoVick <small>Digital Hub</small></span></a>
-        <p>Live applications, reliable analytics and client services by Victor Odhiambo Adero. Based in Kenya and working remotely worldwide.</p>
-      </div>
-      <div class="footer-column"><h4>Platform</h4><a href="#apps">Applications</a><a href="#services">Services</a><a href="order.html">Order</a><a href="portal.html">Client portal</a></div>
-      <div class="footer-column"><h4>Connect</h4><a href="portfolio/">Portfolio</a><a href="research/">Research</a><a href="https://github.com/AderoVick" target="_blank" rel="noopener me">GitHub</a><a href="https://www.linkedin.com/in/victor-odhiambo-b35946183" target="_blank" rel="noopener me">LinkedIn</a><a href="https://www.researchgate.net/profile/Victor-Odhiambo-Adero" target="_blank" rel="noopener me">ResearchGate</a><a href="https://scholar.google.com/citations?user=EAvuqPQAAAAJ&amp;hl=en" target="_blank" rel="noopener me">Google Scholar</a><a href="https://orcid.org/0009-0004-9707-9954" target="_blank" rel="noopener me">ORCID</a><a href="mailto:bornfacevictor@gmail.com">Email</a><a href="tel:+254768624915">Phone</a></div>
-      <div class="footer-column"><h4>Legal</h4><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="security.html">Security</a><a href="README.md">Documentation</a></div>
-    </div>
-    <div class="footer-bottom"><span>© <span id="year"></span> Victor Odhiambo Adero. All rights reserved.</span><span id="syncStatus">Project catalogue ready.</span></div>
+<footer class="wrap">
+  <div class="foot-grid">
+    <div><a class="brand" href="./" aria-label="AderoVick home"><svg viewBox="0 0 50 40" width="46" height="37" aria-hidden="true"><use href="#ridge"/></svg>AderoVick</a><p>Victor Odhiambo Adero<br>Statistician &amp; research consultant<br>Nanyuki, Kenya</p></div>
+    <div><h3>Explore</h3><a href="#work">Selected work</a><a href="#apps">All projects</a><a href="#services">Services</a><a href="portfolio/">Portfolio &amp; CV</a><a href="research/">Publications</a></div>
+    <div><h3>Connect</h3><a href="https://github.com/AderoVick" target="_blank" rel="noopener me">GitHub</a><a href="https://www.linkedin.com/in/victor-odhiambo-b35946183" target="_blank" rel="noopener me">LinkedIn</a><a href="https://www.researchgate.net/profile/Victor-Odhiambo-Adero" target="_blank" rel="noopener me">ResearchGate</a><a href="https://scholar.google.com/citations?user=EAvuqPQAAAAJ&amp;hl=en" target="_blank" rel="noopener me">Google Scholar</a><a href="https://orcid.org/0009-0004-9707-9954" target="_blank" rel="noopener me">ORCID</a><a href="tel:+254768624915">Phone</a></div>
+    <div><h3>Client tools · Demo</h3><a href="portal.html">Client portal</a><a href="order.html">Order preview</a><a href="checkout.html">Checkout preview</a><p>Demo only. No payments or orders are processed.</p></div>
   </div>
+  <div class="fine"><span>© <span id="year">2026</span> Victor Odhiambo Adero</span><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="security.html">Security</a><button id="themeButton" type="button">Dark mode</button></div>
 </footer>
-
-<div class="modal command-modal" id="commandModal" role="dialog" aria-modal="true" aria-labelledby="commandTitle">
-  <div class="modal-card">
-    <h2 id="commandTitle" class="sr-only">Search platform</h2>
-    <input id="commandInput" type="search" placeholder="Search apps, services and actions…" autocomplete="off">
-    <div class="command-results" id="commandResults"></div>
+<dialog id="commandModal" aria-labelledby="commandTitle">
+  <div class="search-bar">
+    <h2 id="commandTitle" class="sr-only">Search this site</h2>
+    <svg class="lens" width="21" height="21" aria-hidden="true"><use href="#lens"/></svg>
+    <input id="commandInput" aria-label="Search this site" type="search" placeholder="Search projects, services and research" autocomplete="off" autofocus>
+    <button id="closeSearch" aria-label="Close search">Esc</button>
   </div>
-</div>
+  <div id="commandResults"></div>
+</dialog>
 <div class="toast-stack" id="toastStack" aria-live="polite"></div>
-
 <script src="assets/js/config.js"></script>
 <script type="module" src="assets/js/app.js"></script>
 </body>
