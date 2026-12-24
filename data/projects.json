@@ -16,10 +16,75 @@
     "websiteUrl": "https://aderovick.github.io/index-insurance-basis-risk/",
     "appUrl": "",
     "repoUrl": "https://github.com/AderoVick/index-insurance-basis-risk",
-    "updatedAt": "2026-12-24T02:30:00Z",
+    "updatedAt": "2026-12-24T03:36:07Z",
     "status": "Working paper",
     "featured": true,
     "stars": 0
+  },
+  {
+    "repo": "stem-arma-lab",
+    "title": "TextPulse Forecast Lab",
+    "summary": "NLP and time-series forecasting platform for tracking topic activity and comparing models.",
+    "category": "Data Science",
+    "language": "Python",
+    "topics": [
+      "NLP",
+      "Forecasting",
+      "Streamlit",
+      "ARIMA",
+      "arma",
+      "data-analysis"
+    ],
+    "websiteUrl": "https://aderovick.github.io/stem-arma-lab/",
+    "appUrl": "https://textpulse-forecast-lab.streamlit.app/",
+    "repoUrl": "https://github.com/AderoVick/stem-arma-lab",
+    "updatedAt": "2026-12-24T03:13:34Z",
+    "status": "Live",
+    "featured": true,
+    "stars": 2
+  },
+  {
+    "repo": "urban-analytics-suite",
+    "title": "Urban Analytics Suite",
+    "summary": "A complete analytics stack combining a FastAPI backend, Streamlit dashboard and reusable time-series utilities.",
+    "category": "Full-stack Analytics",
+    "language": "Python",
+    "topics": [
+      "FastAPI",
+      "Streamlit",
+      "APIs",
+      "Time Series",
+      "Python",
+      "Full-stack Analytics"
+    ],
+    "websiteUrl": "https://aderovick.github.io/urban-analytics-suite/",
+    "appUrl": "",
+    "repoUrl": "https://github.com/AderoVick/urban-analytics-suite",
+    "updatedAt": "2026-12-24T03:02:18Z",
+    "status": "Live",
+    "featured": true,
+    "stars": 1
+  },
+  {
+    "repo": "city-insights-platform",
+    "title": "City Insights Platform",
+    "summary": "Urban mobility and air-quality analytics with data processing, machine learning and an interactive interface.",
+    "category": "Urban Analytics",
+    "language": "Python",
+    "topics": [
+      "FastAPI",
+      "Machine Learning",
+      "Analytics",
+      "Urban Analytics",
+      "Python"
+    ],
+    "websiteUrl": "https://aderovick.github.io/city-insights-platform/",
+    "appUrl": "",
+    "repoUrl": "https://github.com/AderoVick/city-insights-platform",
+    "updatedAt": "2026-12-24T02:57:48Z",
+    "status": "Live",
+    "featured": true,
+    "stars": 1
   },
   {
     "repo": "mule-network-detection",
@@ -107,75 +172,11 @@
     "stars": 1
   },
   {
-    "repo": "stem-arma-lab",
-    "title": "TextPulse Forecast Lab",
-    "summary": "NLP and time-series forecasting platform for tracking topic activity and comparing models.",
-    "category": "Data Science",
-    "language": "Python",
-    "topics": [
-      "NLP",
-      "Forecasting",
-      "Streamlit",
-      "ARIMA",
-      "arma",
-      "data-analysis"
-    ],
-    "websiteUrl": "https://aderovick.github.io/stem-arma-lab/",
-    "appUrl": "https://textpulse-forecast-lab.streamlit.app/",
-    "repoUrl": "https://github.com/AderoVick/stem-arma-lab",
-    "updatedAt": "2026-07-20T16:21:18Z",
-    "status": "Live",
-    "featured": true,
-    "stars": 2
-  },
-  {
-    "repo": "city-insights-platform",
-    "title": "City Insights Platform",
-    "summary": "Urban mobility and air-quality analytics with data processing, machine learning and an interactive interface.",
-    "category": "Urban Analytics",
-    "language": "Python",
-    "topics": [
-      "FastAPI",
-      "Machine Learning",
-      "Analytics",
-      "Urban Analytics"
-    ],
-    "websiteUrl": "https://aderovick.github.io/city-insights-platform/",
-    "appUrl": "",
-    "repoUrl": "https://github.com/AderoVick/city-insights-platform",
-    "updatedAt": "2025-11-16T19:50:48Z",
-    "status": "Live",
-    "featured": true,
-    "stars": 1
-  },
-  {
-    "repo": "urban-analytics-suite",
-    "title": "Urban Analytics Suite",
-    "summary": "A complete analytics stack combining a FastAPI backend, Streamlit dashboard and reusable time-series utilities.",
-    "category": "Full-stack Analytics",
-    "language": "Python",
-    "topics": [
-      "FastAPI",
-      "Streamlit",
-      "APIs",
-      "Time Series",
-      "Python",
-      "Full-stack Analytics"
-    ],
-    "websiteUrl": "https://aderovick.github.io/urban-analytics-suite/",
-    "appUrl": "",
-    "repoUrl": "https://github.com/AderoVick/urban-analytics-suite",
-    "updatedAt": "2025-11-05T07:48:00Z",
-    "status": "Live",
-    "featured": true,
-    "stars": 0
-  },
-  {
     "repo": "victor-analytics-portfolio",
     "title": "Analytics Portfolio",
     "summary": "Exploratory analysis, ETL workflows, SQL examples and reporting-ready datasets.",
     "category": "Data Portfolio",
-    "language": "Jupyter Notebook",
+    "language": "Python",
     "topics": [
       "Python",
       "SQL",
@@ -187,7 +188,7 @@
     "websiteUrl": "https://aderovick.github.io/victor-analytics-portfolio/",
     "appUrl": "",
     "repoUrl": "https://github.com/AderoVick/victor-analytics-portfolio",
-    "updatedAt": "2025-11-05T07:56:41Z",
+    "updatedAt": "2026-12-24T03:07:07Z",
     "status": "Live",
     "featured": false,
     "stars": 2
