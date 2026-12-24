@@ -1,0 +1,59 @@
+.sheet{--accent:#13574b;--type:Newsreader,Georgia,serif;color:#202d32;font:11pt/1.48 Inter,Arial,sans-serif;overflow-wrap:anywhere;text-align:left;overflow:visible;background:white}
+#sheet{width:794px;min-height:1122px;transform-origin:top left;padding:65px 65px 76px;position:absolute;inset:0 auto auto 0}
+.sheet header{border-bottom:2px solid var(--accent);padding-bottom:23px;margin-bottom:27px}
+.sheet h1{font:400 35pt/1.05 var(--type);letter-spacing:-.045em;color:var(--accent);margin:0 0 6px}
+.sheet .job-title{font-size:12.5pt;font-weight:550;letter-spacing:.013em;line-height:1.28;margin-top:7px}
+.sheet .contact{display:flex;flex-wrap:wrap;gap:4px 0;margin-top:16px;color:#34464c;font-size:9.8pt}
+.sheet .contact span{max-width:100%}.sheet .contact span:not(:last-child):after{content:"·";padding:0 10px;font-weight:bold;color:var(--accent)}
+.sheet section+section{margin-top:26px}.sheet h2{font:700 10.4pt/1.3 Inter,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);display:flex;align-items:center;gap:16px;margin:0 0 12px;break-after:avoid}
+.sheet h2:after{content:"";flex:1;border-top:1px solid #ccd7d3}
+.sheet p{color:inherit;line-height:inherit;white-space:pre-line;orphans:2;widows:2}
+.sheet h3{font:600 12pt/1.35 Inter,Arial,sans-serif;letter-spacing:-.01em;margin:0;flex:1}
+.sheet .record+.record{margin-top:20px}.sheet .record-head{break-inside:avoid;break-after:avoid;margin-bottom:7px}.sheet .record-line{display:flex;gap:12px;align-items:baseline;justify-content:space-between}.sheet time{font-size:9.5pt;color:#455258;max-width:42%}.sheet .org{font-size:10.3pt;font-weight:520;color:var(--accent);margin-top:3px}
+.sheet ul{margin:4px 0;padding:0 0 0 20px}.sheet li+li{margin-top:4px}.sheet li::marker{color:var(--accent)}
+.sheet.modern{--type:Inter,Arial,sans-serif}.modern h1{font-weight:740;font-size:31pt}.modern header{border-top:6px solid var(--accent);border-bottom-width:1px;padding-top:22px}.modern h2{font-size:12pt;text-transform:none;letter-spacing:-.02em}
+.sheet.classic{--accent:#171717!important;--type:Georgia,'Times New Roman',serif;color:#171717;font:12pt/1.42 var(--type)}.classic header{text-align:center;border-bottom-width:1px}.classic .contact{justify-content:center}.classic h1{font-size:28pt;letter-spacing:-.03em}.classic h2{font:700 11pt var(--type);letter-spacing:.05em;border-bottom:1px solid;padding-bottom:4px}.classic h2:after{display:none}.classic h3{font:700 12pt var(--type)}.classic time,.classic .contact{color:inherit}
+#print-copy{display:none}
+@page{size:A4;margin:17mm}
+@media print{
+  html,body{background:white!important;overflow:visible!important;height:auto!important;display:block!important;padding:0!important;margin:0!important}
+  body>:not(#print-copy),dialog,dialog::backdrop{display:none!important}
+  #print-copy{display:block;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+}
+
+.executive{--type:Georgia,serif}.executive header{border-top:5px double var(--accent);padding-top:22px;text-align:center;border-bottom-width:1px}
+.executive .contact,.graduate .contact{justify-content:center}.executive h1{font-size:28pt;font-weight:520}.executive h2{font:600 12pt Georgia;letter-spacing:.09em}
+.executive .record-line h3{font-family:Georgia;font-size:12.7pt}
+.sheet.scholar{--type:Georgia,serif;font:12pt/1.46 var(--type)}.scholar h1{font-size:28pt;color:#172829}
+.scholar header{border-bottom:4px double var(--accent);padding-bottom:14px}.scholar h2{font:400 16pt Georgia;letter-spacing:-.015em;text-transform:none;gap:13px}.scholar h3{font-family:Georgia}
+.sheet.graduate{--type:Inter,Arial,sans-serif}.graduate h1{font-size:27pt;font-weight:690}.graduate header{text-align:center;border:0;padding:0}
+.graduate h2{background:color-mix(in srgb,var(--accent) 8%,white);text-transform:none;font-size:12pt;letter-spacing:-.02em;padding:7px 12px;border-left:3px solid var(--accent)}
+.graduate h2:after,.compact h2:after,.portrait h2:after,.studio h2:after{display:none}
+.sheet.technical{--type:Inter,Arial,sans-serif}.technical header{border:0;padding:18px 0 0;border-top:6px solid var(--accent)}
+.technical h1{font-size:28pt;font-weight:740;color:#122529}.technical h2,.technical .job-title{font:700 12pt/1.4 Consolas,'Courier New',monospace;letter-spacing:.04em;color:var(--accent)}
+.technical h2:before{content:"//";color:var(--accent);letter-spacing:-.1em}
+.sheet.studio{--type:Inter,Arial,sans-serif}.studio header{background:var(--accent);color:white;padding:24px 28px;border:0}
+.studio h1{font-weight:710;font-size:28pt}.studio .contact span:after,.studio .contact,.studio h1{color:white!important}
+.studio h2{font-size:14pt;text-transform:none;letter-spacing:-.04em;border-bottom:2px solid;padding-bottom:7px}
+.sheet.compact{font-size:9.8pt;line-height:1.35;--type:Inter,Arial,sans-serif}#sheet.compact{padding:46px 50px}
+.compact h1{font-size:22pt;font-weight:730}.compact .job-title{font-size:11pt}.compact header{padding-bottom:12px;margin-bottom:18px}.compact .contact{margin-top:9px}
+.compact section+section{margin-top:16px}.compact .record+.record{margin-top:13px}.compact h2{font-size:9.4pt;margin-bottom:7px;border-bottom:1px solid;padding-bottom:4px}
+.compact h3{font-size:10.8pt}.compact .record-head{margin-bottom:4px}
+#sheet.portrait{padding:0}
+.sheet.portrait{display:grid;grid-template-columns:32% minmax(0,1fr);font:10.6pt/1.48 Inter,Arial,sans-serif}
+.portrait .side-rail{background:color-mix(in srgb,var(--accent) 7%,white);min-width:0}
+.portrait-top{padding:42px 19px 30px;color:white;background:var(--accent);text-align:center;break-inside:avoid}
+.portrait-top img{display:block;margin:0 auto 23px;border:5px solid white;border-radius:50%;object-fit:cover;max-width:95%;height:auto}
+.portrait-top h1{font:660 18pt/1.2 Inter,Arial,sans-serif;letter-spacing:-.035em;color:white}.portrait-top .job-title{font-size:10.3pt;font-weight:460;line-height:1.45}
+.rail-text{padding:24px}.rail-text p{font-size:10.1pt;line-height:1.45;margin-top:9px;overflow-wrap:anywhere}
+.rail-text p+h2{margin-top:28px}.portrait-body{padding:51px 34px;min-width:0}
+.portrait h2{text-transform:none;font:620 13pt/1.34 Inter,Arial,sans-serif;letter-spacing:-.025em;border-bottom:1px solid #bfcbc6;padding-bottom:8px}
+.portrait .record-line{display:block}.portrait time{font-size:9.4pt;display:block;margin-top:3px;max-width:100%}
+@media print{#print-copy.portrait{display:grid;grid-template-columns:32% minmax(0,1fr)}.portrait-body{padding:10px 0 15px 24px}.portrait-top{padding:20px 12px}.rail-text{padding:18px}.portrait .record,.sheet header{break-inside:avoid}}
+
+.face-sans,.sheet.face-sans :is(h1,h2,h3,.job-title){font-family:Arial,sans-serif!important}
+.face-serif,.sheet.face-serif :is(h1,h2,h3,.job-title){font-family:Georgia,serif!important}
+.face-mono,.sheet.face-mono :is(h1,h2,h3,.job-title){font-family:Consolas,'Courier New',monospace!important}
+.sheet.spaced-tight{line-height:1.17}.sheet.spaced-relaxed{line-height:1.62}
+.sheet.spaced-tight section+section{margin-top:16px}.sheet.spaced-relaxed section+section{margin-top:30px}
+.sheet.spaced-tight .record+.record{margin-top:12px}.sheet.spaced-relaxed .record+.record{margin-top:24px}

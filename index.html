@@ -57,7 +57,7 @@
         "name": "International Research & Analytics Consulting | AderoVick",
         "isPartOf": {"@id": "https://aderovick.github.io/#website"},
         "about": {"@id": "https://aderovick.github.io/#service"},
-        "dateModified": "2026-12-23"
+        "dateModified": "2026-12-24"
       },
       {
         "@type": "Person",
@@ -101,6 +101,20 @@
       "position": 1,
       "item": {
         "@type": "SoftwareSourceCode",
+        "name": "Résumé builder",
+        "description": "Start with a LinkedIn PDF or Facebook profile export. Write with an optional on-device AI assistant and save your résumé as a Word document or PDF.",
+        "codeRepository": "https://github.com/AderoVick/AderoVick.github.io/tree/main/resume-builder",
+        "url": "https://aderovick.github.io/resume-builder/",
+        "author": {
+          "@id": "https://aderovick.github.io/portfolio/#victor"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "item": {
+        "@type": "SoftwareSourceCode",
         "name": "LiftScope",
         "description": "Estimate incremental orders with a synthetic control. Try simulated data or import a CSV, compare placebo results and download a report.",
         "codeRepository": "https://github.com/AderoVick/AderoVick.github.io/tree/main/liftscope",
@@ -112,7 +126,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 2,
+      "position": 3,
       "item": {
         "@type": "SoftwareSourceCode",
         "name": "Following the Money",
@@ -128,7 +142,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 3,
+      "position": 4,
       "item": {
         "@type": "SoftwareSourceCode",
         "name": "Right Answer, Wrong Reasoning",
@@ -144,7 +158,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 4,
+      "position": 5,
       "item": {
         "@type": "SoftwareSourceCode",
         "name": "Record-Linkage Ambiguity in Panel Surveys",
@@ -160,7 +174,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 5,
+      "position": 6,
       "item": {
         "@type": "SoftwareSourceCode",
         "name": "AderoVick Digital Hub",
@@ -176,7 +190,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 6,
+      "position": 7,
       "item": {
         "@type": "SoftwareSourceCode",
         "name": "TextPulse Forecast Lab",
@@ -192,7 +206,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 7,
+      "position": 8,
       "item": {
         "@type": "SoftwareSourceCode",
         "name": "City Insights Platform",
@@ -208,7 +222,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 8,
+      "position": 9,
       "item": {
         "@type": "SoftwareSourceCode",
         "name": "Urban Analytics Suite",
@@ -224,7 +238,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 9,
+      "position": 10,
       "item": {
         "@type": "SoftwareSourceCode",
         "name": "Analytics Portfolio",
@@ -261,6 +275,7 @@
       <a href="research/">Research</a>
       <a href="portfolio/">Portfolio</a>
       <a href="#insights">Insights</a>
+      <a href="resume-builder/">Résumé builder</a>
     </nav>
     <div class="tools">
       <button class="icon" id="commandButton" aria-label="Search site" title="Search (Ctrl+K)" aria-haspopup="dialog"><svg class="lens" width="21" height="21" aria-hidden="true"><use href="#lens"/></svg></button>
@@ -290,7 +305,7 @@
   <section id="work" class="wrap band">
     <div class="section-head">
       <h2>Selected work</h2>
-      <a href="#apps" class="text-link directory-link">All projects <span>(<strong id="projectCount">9</strong>)</span> <svg class="arrow down" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a>
+      <a href="#apps" class="text-link directory-link">All projects <span>(<strong id="projectCount">10</strong>)</span> <svg class="arrow down" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a>
     </div>
     <div class="feature-grid">
         <article class="feature">
@@ -337,6 +352,17 @@
         </div>
         <div class="project-grid" id="projectGrid" aria-live="polite">
         <!-- prerender:projects:start -->
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-icon">RB</span>
+            <span class="status-pill live">Live</span>
+          </div>
+          <h3>Résumé builder</h3>
+          <p>Start with a LinkedIn PDF or Facebook profile export. Write with an optional on-device AI assistant and save your résumé as a Word document or PDF.</p>
+          <div class="tag-row"><span class="tag">AI résumé builder</span><span class="tag">CV builder</span><span class="tag">Writing assistant</span><span class="tag">Job applications</span><span class="tag">DOCX</span></div>
+          <div class="project-actions"><a class="btn btn-secondary btn-sm" href="resume-builder/" target="_blank" rel="noopener">Launch app ↗</a><a class="btn btn-ghost btn-sm" href="https://github.com/AderoVick/AderoVick.github.io/tree/main/resume-builder" target="_blank" rel="noopener">Source code</a></div>
+          <div class="project-meta">Runs in your browser</div>
+        </article>
         <article class="project-card">
           <div class="project-top">
             <span class="project-icon">L</span>
@@ -603,7 +629,7 @@
 <footer class="wrap">
   <div class="foot-grid">
     <div><a class="brand" href="./" aria-label="AderoVick home"><svg viewBox="0 0 50 40" width="46" height="37" aria-hidden="true"><use href="#ridge"/></svg>AderoVick</a><p>Victor Odhiambo Adero<br>Statistician &amp; research consultant<br>Nanyuki, Kenya</p></div>
-    <div><h3>Explore</h3><a href="#work">Selected work</a><a href="#apps">All projects</a><a href="#services">Services</a><a href="portfolio/">Portfolio &amp; CV</a><a href="research/">Publications</a></div>
+    <div><h3>Explore</h3><a href="#work">Selected work</a><a href="#apps">All projects</a><a href="resume-builder/">Résumé builder</a><a href="#services">Services</a><a href="portfolio/">Portfolio &amp; CV</a><a href="research/">Publications</a></div>
     <div><h3>Connect</h3><a href="https://github.com/AderoVick" target="_blank" rel="noopener me">GitHub</a><a href="https://www.linkedin.com/in/victor-odhiambo-b35946183" target="_blank" rel="noopener me">LinkedIn</a><a href="https://www.researchgate.net/profile/Victor-Odhiambo-Adero" target="_blank" rel="noopener me">ResearchGate</a><a href="https://scholar.google.com/citations?user=EAvuqPQAAAAJ&amp;hl=en" target="_blank" rel="noopener me">Google Scholar</a><a href="https://orcid.org/0009-0004-9707-9954" target="_blank" rel="noopener me">ORCID</a><a href="tel:+254768624915">Phone</a></div>
     <div><h3>Client tools · Demo</h3><a href="portal.html">Client portal</a><a href="order.html">Order preview</a><a href="checkout.html">Checkout preview</a><p>Demo only. No payments or orders are processed.</p></div>
   </div>
@@ -619,6 +645,42 @@
   <div id="commandResults"></div>
 </dialog>
 <div class="toast-stack" id="toastStack" aria-live="polite"></div>
+<!-- prerender:hub-apps:start -->
+<script id="hubApps" type="application/json">
+[
+  {
+    "title": "Résumé builder",
+    "category": "Free career tool",
+    "summary": "Start with a LinkedIn PDF or Facebook profile export. Write with an optional on-device AI assistant and save your résumé as a Word document or PDF.",
+    "topics": [
+      "AI résumé builder",
+      "CV builder",
+      "Writing assistant",
+      "Job applications",
+      "DOCX"
+    ],
+    "status": "Live",
+    "appUrl": "resume-builder/",
+    "repoUrl": "https://github.com/AderoVick/AderoVick.github.io/tree/main/resume-builder",
+    "inHub": true
+  },
+  {
+    "title": "LiftScope",
+    "category": "Marketing analytics",
+    "summary": "Estimate incremental orders with a synthetic control. Try simulated data or import a CSV, compare placebo results and download a report.",
+    "topics": [
+      "Marketing analytics",
+      "Synthetic control",
+      "JavaScript"
+    ],
+    "status": "Live",
+    "appUrl": "liftscope/",
+    "repoUrl": "https://github.com/AderoVick/AderoVick.github.io/tree/main/liftscope",
+    "inHub": true
+  }
+]
+</script>
+<!-- prerender:hub-apps:end -->
 <script src="assets/js/config.js"></script>
 <script type="module" src="assets/js/app.js"></script>
 </body>

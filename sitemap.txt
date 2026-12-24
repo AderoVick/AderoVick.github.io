@@ -7,6 +7,7 @@ https://aderovick.github.io/privacy.html
 https://aderovick.github.io/terms.html
 https://aderovick.github.io/security.html
 https://aderovick.github.io/liftscope/
+https://aderovick.github.io/resume-builder/
 https://aderovick.github.io/stem-arma-lab/
 https://aderovick.github.io/stem-arma-lab/DEPLOYMENT.html
 https://aderovick.github.io/stem-arma-lab/CHANGELOG.html

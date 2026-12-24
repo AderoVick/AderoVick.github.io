@@ -28,9 +28,20 @@ DATA_DIR = ROOT / "data"
 SITE = "https://aderovick.github.io/"
 PERSON_ID = SITE + "portfolio/#victor"
 
-# Mirror of the `liftScope` object in assets/js/app.js: an app that lives in
-# the hub itself, outside the generated repository catalogue.  app.js puts it
-# first in the project list.  Keep the two in step.
+# These apps share this repository, so GitHub's repository list omits them.
+# Embed the same records for the interactive catalog and the static HTML.
+RESUME_BUILDER = {
+    "title": "Résumé builder",
+    "category": "Free career tool",
+    "summary": "Start with a LinkedIn PDF or Facebook profile export. Write with an optional "
+               "on-device AI assistant and save your résumé as a Word document or PDF.",
+    "topics": ["AI résumé builder", "CV builder", "Writing assistant", "Job applications", "DOCX"],
+    "status": "Live",
+    "appUrl": "resume-builder/",
+    "repoUrl": "https://github.com/AderoVick/AderoVick.github.io/tree/main/resume-builder",
+    "inHub": True,
+}
+
 LIFTSCOPE = {
     "title": "LiftScope",
     "category": "Marketing analytics",
@@ -42,6 +53,8 @@ LIFTSCOPE = {
     "repoUrl": "https://github.com/AderoVick/AderoVick.github.io/tree/main/liftscope",
     "inHub": True,
 }
+
+HUB_APPS = [RESUME_BUILDER, LIFTSCOPE]
 
 
 def site_config() -> dict[str, Any]:
@@ -184,7 +197,8 @@ def replace_block(text: str, name: str, content: str) -> str:
 def render_index(projects, services, posts) -> bool:
     path = ROOT / "index.html"
     before = path.read_text(encoding="utf-8")
-    text = before
+    apps = json.dumps(HUB_APPS, ensure_ascii=False, indent=2).replace("<", "\\u003c")
+    text = replace_block(before, "hub-apps", f'<script id="hubApps" type="application/json">\n{apps}\n</script>')
     text = replace_block(text, "projects", "\n".join(project_card(p) for p in projects))
     config = site_config()
     text = replace_block(text, "services", "\n".join(service_card(s, config) for s in services))
@@ -199,7 +213,7 @@ def render_index(projects, services, posts) -> bool:
 
 def main() -> int:
     projects, services, posts = load("projects.json"), load("services.json"), load("posts.json")
-    projects = [LIFTSCOPE, *projects]  # app.js: state.projects.unshift(liftScope)
+    projects = [*HUB_APPS, *projects]
     changed = render_index(projects, services, posts)
     print(f"index.html {'updated' if changed else 'unchanged'}")
     return 0

@@ -130,7 +130,7 @@ h1 span{color:var(--blue)}
 .paper-copy>p+p,.published p+p{margin-top:1rem}
 .published{padding-top:2.8rem;border-top:1px solid #cfdbed;gap:1.5rem}
 .published .btn{flex:none}
-.published+.published{margin-top:2.8rem}
+.published+.published,.project-grid+.published{margin-top:2.8rem}
 .all-research{line-height:2.05;margin-top:2.6rem;padding-top:1.6rem;border-top:1px solid #cfdbed}
 .small{font-size:.85rem;color:#516280;line-height:1.55}
 .experiment{padding:clamp(22px,2.4vw,38px);border-radius:16px;border:1px solid var(--line);background:#fff}

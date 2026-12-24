@@ -1,15 +1,7 @@
 const config = window.ADEROVICK_CONFIG;
-const state = { projects: [], services: [], posts: [], projectFilter: 'all', search: '' };
-// This app lives in the hub itself, outside the generated repository catalogue.
-const liftScope = {
-  title: 'LiftScope',
-  category: 'Marketing analytics',
-  summary: 'Estimate incremental orders with a synthetic control. Try simulated data or import a CSV, compare placebo results and download a report.',
-  topics: ['Marketing analytics', 'Synthetic control', 'JavaScript'],
-  status: 'Live',
-  appUrl: 'liftscope/',
-  repoUrl: 'https://github.com/AderoVick/AderoVick.github.io/tree/main/liftscope'
-};
+// scripts/prerender.py embeds local apps so search works before the catalogue loads.
+const hubApps = JSON.parse(document.getElementById('hubApps')?.textContent || '[]');
+const state = { projects: hubApps, services: [], posts: [], projectFilter: 'all', search: '' };
 
 const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
@@ -55,12 +47,16 @@ function projectButtons(project) {
   return buttons.join('');
 }
 
+function searchText(value) {
+  return value.trim().toLowerCase().normalize('NFD').replace(/\p{M}/gu, '');
+}
+
 function renderProjects() {
   const grid = $('#projectGrid');
   if (!grid) return;
-  const term = state.search.toLowerCase().trim();
+  const term = searchText(state.search);
   const filtered = state.projects.filter((project) => {
-    const text = [project.title, project.summary, project.category, project.language, ...(project.topics || [])].join(' ').toLowerCase();
+    const text = searchText([project.title, project.summary, project.category, project.language, ...(project.topics || [])].join(' '));
     const matchesSearch = !term || text.includes(term);
     const filter = state.projectFilter;
     const matchesFilter = filter === 'all'
@@ -87,7 +83,7 @@ function renderProjects() {
         ${(project.topics || [project.language, project.category]).filter(Boolean).slice(0, 5).map(tag => `<span class="tag">${escapeHtml(tag)}</span>`).join('')}
       </div>
       <div class="project-actions">${projectButtons(project)}</div>
-      <div class="project-meta">${project === liftScope ? 'Runs in your browser' : `Updated ${formatDate(project.updatedAt)}`}${Number.isFinite(project.stars) ? ` · ${project.stars} stars` : ''}</div>
+      <div class="project-meta">${project.inHub ? 'Runs in your browser' : `Updated ${formatDate(project.updatedAt)}`}${Number.isFinite(project.stars) ? ` · ${project.stars} stars` : ''}</div>
     </article>
   `).join('');
 }
@@ -131,12 +127,14 @@ function commandItems() {
     { title: 'Victor Odhiambo Adero', subtitle: 'Portfolio and CV', url: 'portfolio/', icon: 'VO' },
     { title: 'Research and publications', subtitle: 'Working papers, a journal article and guides', url: 'research/', icon: 'RP' },
     { title: 'Survey response rates', subtitle: 'Interactive guide to weighting', url: 'guides/survey-response-rates/', icon: '01' },
+    ...hubApps.map(app => ({ title: app.title, subtitle: app.category, keywords: [app.summary, ...app.topics].join(' '), url: app.appUrl, icon: 'AP' })),
     { title: config.demoMode ? 'Preview an order' : 'Place a new order', subtitle: config.demoMode ? 'Demo requests stay in this browser' : 'Submit a project request and receive a tracking code', url: 'order.html', icon: '02' },
     { title: 'Track an order', subtitle: 'Open the client portal', url: 'portal.html', icon: 'CP' },
     { title: 'Open checkout', subtitle: 'M-Pesa, PayPal, Stripe or crypto invoice', url: 'checkout.html', icon: '$' },
     { title: 'Contact Victor', subtitle: config.email, url: `mailto:${config.email}`, icon: '@' }
   ];
   const projectItems = state.projects.flatMap(project => {
+    if (project.inHub) return [];
     const target = project.appUrl || project.websiteUrl || project.repoUrl;
     if (!target) return [];
     return [{ title: project.title, subtitle: project.category || 'Project', keywords: [project.summary, ...(project.topics || [])].join(' '), url: target, icon: 'AP', external: true }];
@@ -148,8 +146,8 @@ function commandItems() {
 function renderCommands(term = '') {
   const results = $('#commandResults');
   if (!results) return;
-  const query = term.toLowerCase().trim();
-  const items = commandItems().filter(item => !query || `${item.title} ${item.subtitle} ${item.keywords || ''}`.toLowerCase().includes(query)).slice(0, 9);
+  const query = searchText(term);
+  const items = commandItems().filter(item => !query || searchText(`${item.title} ${item.subtitle} ${item.keywords || ''}`).includes(query)).slice(0, 9);
   results.innerHTML = items.length ? items.map(item => `
     <a class="command-result" href="${escapeHtml(item.url)}" ${item.external ? 'target="_blank" rel="noopener"' : ''}>
       <span class="command-row-icon">${escapeHtml(item.icon)}</span>
@@ -256,7 +254,7 @@ async function initializeData() {
     [state.projects, state.services, state.posts] = await Promise.all([
       getJson('data/projects.json'), getJson('data/services.json'), getJson('data/posts.json')
     ]);
-    state.projects.unshift(liftScope);
+    state.projects.unshift(...hubApps);
     renderProjects();
     renderServices();
     renderPosts();

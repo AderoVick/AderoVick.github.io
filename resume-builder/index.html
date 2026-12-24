@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; connect-src 'self' https:">
+<title>Free Résumé Builder &amp; AI Writing Assistant | AderoVick</title>
+<meta name="description" content="Build your résumé with a live preview and on-device writing assistant. Import a LinkedIn PDF, Facebook profile export or Word document. Save as Word or PDF.">
+<link rel="canonical" href="https://aderovick.github.io/resume-builder/">
+<link rel="icon" href="../assets/icons/ridge.svg" type="image/svg+xml">
+<link rel="stylesheet" href="studio.css">
+<link rel="stylesheet" href="paper.css">
+<script type="module" src="studio.js"></script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../" title="AderoVick home"><img src="../assets/icons/ridge.svg" alt="" width="35" height="35">AderoVick</a>
+  <span class="product">Résumé builder</span>
+  <div class="top-tools">
+    <button id="undo" class="icon" aria-label="Undo" title="Undo" disabled data-icon="undo"></button>
+    <button id="redo" class="icon" aria-label="Redo" title="Redo" disabled data-icon="redo"></button>
+    <button id="storage" class="plain" data-icon="shield">Save options</button>
+    <button id="export" class="primary" data-icon="download">Download</button>
+  </div>
+</header>
+<noscript>This local résumé editor requires JavaScript. Your files stay in the browser.</noscript>
+<main id="workspace">
+  <section class="controls" aria-label="Résumé editor">
+    <nav class="tabs" aria-label="Workspace">
+      <button data-panel="details" aria-pressed="true" data-icon="edit">Content</button>
+      <button data-panel="design" aria-pressed="false" data-icon="layout">Design</button>
+      <button data-panel="coach" aria-pressed="false" data-icon="stars">AI assistant</button>
+      <button data-panel="preview" aria-pressed="false" data-icon="eye">Preview</button>
+    </nav>
+    <div class="scroller" id="details">
+      <div class="welcome">
+        <h1>Build your résumé<span>.</span></h1>
+        <p>Start typing below or bring in an existing profile.</p>
+        <div class="sources">
+          <button data-source="file" data-icon="upload">File or URL</button>
+          <button data-source="linkedin" data-icon="linkedin">LinkedIn</button>
+          <button data-source="facebook" data-icon="facebook">Facebook</button>
+        </div>
+      </div>
+      <div id="fields"></div>
+      <div class="bottom"><button id="reset" class="link" data-icon="refresh">Start over</button><button class="link" id="sample" data-icon="file">Try an example</button></div>
+    </div>
+    <div class="scroller" id="design" hidden>
+      <h2>Choose a style<span>.</span></h2>
+      <p>Choose a layout to preview it with your details. Portrait is the only template that includes a photo.</p>
+      <div id="templates"></div>
+      <h3>Accent colour</h3>
+      <div class="swatches" id="colours"></div>
+      <p class="note">Classic always prints in black. Pick Editorial or Modern to use a colour.</p>
+      <h3>Page layout</h3>
+      <p>A4 with automatic page breaks. Print to PDF at 100% scale with browser headers and footers off.</p>
+    </div>
+    <div id="coach" hidden>
+      <div class="scroller" id="conversation">
+        <div class="coach-intro"><h2>Writing assistant<span>.</span></h2><p>Get suggestions based on your experience. Check the facts before applying any edits.</p></div>
+        <div class="model"><p id="model-label">Local writing tools</p><button id="enable" class="link" data-icon="stars">Enable generative AI</button><button id="cancel-model" class="link" hidden>Stop</button></div>
+        <div id="thread" aria-live="polite"></div>
+        <div id="ideas">
+          <button data-task="summary" data-icon="edit">Draft my summary</button>
+          <button data-task="bullets" data-icon="list">Improve job bullets</button>
+          <button data-task="review" data-icon="check">Review my résumé</button>
+          <button data-task="match" data-icon="target">Compare with a job</button>
+        </div>
+      </div>
+      <div class="composer">
+        <label>Focus <select id="focus" aria-label="Assistant focus"></select></label>
+        <form id="ask"><textarea id="question" rows="2" maxlength="5000" placeholder="Ask a question or paste a job description…" aria-label="Ask the writing assistant"></textarea><button id="send" class="primary icon" data-icon="send" aria-label="Send message"></button></form>
+        <div class="fine"><span>Processed on this device</span><button id="clear-chat" class="link">Clear chat</button></div>
+      </div>
+    </div>
+  </section>
+  <section class="stage" id="preview" aria-label="Document preview">
+    <div class="canvas-tools">
+      <span class="preview-label">Live preview</span>
+      <button class="link" id="preview-design" data-icon="layout">Editorial</button>
+      <div class="zoom"><button id="out" class="icon" data-icon="minus" aria-label="Zoom out"></button><button id="fit" title="Fit page width">100%</button><button id="in" class="icon" data-icon="plus" aria-label="Zoom in"></button><button class="icon" id="expand" data-icon="expand" aria-label="Enlarge preview" title="Enlarge preview"></button></div>
+    </div>
+    <div class="canvas" tabindex="0" aria-label="Scrollable résumé preview">
+      <div id="example-label" hidden>Example résumé <button class="link" id="use-example">Use this example</button></div>
+      <div id="sheet-box"><article class="sheet" id="sheet"></article></div>
+    </div>
+    <div class="dock">
+      <div id="picker" hidden></div>
+      <div class="dock-controls" aria-label="Document design">
+        <button data-pick="layouts" data-icon="layout" aria-expanded="false" aria-controls="picker">Templates</button>
+        <button data-pick="font" aria-expanded="false" aria-controls="picker"><b>Aa</b> Font</button>
+        <button data-pick="spacing" data-icon="list" aria-expanded="false" aria-controls="picker">Spacing</button>
+        <button data-pick="accent" aria-expanded="false" aria-controls="picker"><i></i> Colour</button>
+      </div>
+    </div>
+  </section>
+</main>
+<dialog id="modal" aria-labelledby="dlg-heading">
+  <div class="dialog-bar"><h2 id="dlg-heading"></h2><button class="icon" id="close" aria-label="Close" data-icon="x"></button></div>
+  <div id="modal-body"></div>
+</dialog>
+<div id="notice" role="status" hidden></div>
+<div id="print-copy" class="sheet"></div>
+</body>
+</html>

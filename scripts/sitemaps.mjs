@@ -13,7 +13,7 @@ const write = process.argv[1] && resolve(process.argv[1]) === fileURLToPath(impo
 // Only public content belongs here. Keep demo flows, errors and admin out.
 const pages = [
   '', 'portfolio/', 'research/', 'research-consulting/', 'guides/survey-response-rates/',
-  'privacy.html', 'terms.html', 'security.html', 'liftscope/'
+  'privacy.html', 'terms.html', 'security.html', 'liftscope/', 'resume-builder/'
 ];
 // These pages live in separate public GitHub Pages repositories on this host.
 const projects = [
