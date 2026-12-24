@@ -1,5 +1,27 @@
 [
   {
+    "repo": "mule-network-detection",
+    "title": "Following the Money",
+    "summary": "Finding money-mule networks in mobile-money payments from a few victim reports: a collective Markov random field model over the payment graph, compared with rules, account scoring and PageRank, and a random-audit design that measures how many mules detection misses.",
+    "category": "Research",
+    "language": "Python",
+    "topics": [
+      "Fraud Detection",
+      "Graph Models",
+      "Bayesian Inference",
+      "Survey Sampling",
+      "Python",
+      "Research"
+    ],
+    "websiteUrl": "https://aderovick.github.io/mule-network-detection/",
+    "appUrl": "",
+    "repoUrl": "https://github.com/AderoVick/mule-network-detection",
+    "updatedAt": "2026-12-24T00:26:27Z",
+    "status": "Working paper",
+    "featured": true,
+    "stars": 0
+  },
+  {
     "repo": "reasoning-reliability",
     "title": "Right Answer, Wrong Reasoning",
     "summary": "How often do AI models reach correct answers through invalid reasoning? An exact step checker, imperfect verifiers and a small two-phase expert audit that estimates the share without bias.",
