@@ -62,6 +62,21 @@
           "position": 1,
           "item": {
             "@type": "ScholarlyArticle",
+            "@id": "https://aderovick.github.io/index-insurance-basis-risk/#paper",
+            "headline": "Paying when it hurts: reducing basis risk in agricultural index insurance with Bayesian data fusion and farmer-triggered audits",
+            "author": {"@type": "Person", "@id": "https://aderovick.github.io/portfolio/#victor", "name": "Victor Odhiambo Adero"},
+            "datePublished": "2026-12-24",
+            "url": "https://aderovick.github.io/index-insurance-basis-risk/",
+            "encoding": {"@type": "MediaObject", "contentUrl": "https://aderovick.github.io/index-insurance-basis-risk/paper.pdf", "encodingFormat": "application/pdf"},
+            "isBasedOn": "https://github.com/AderoVick/index-insurance-basis-risk",
+            "license": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "ScholarlyArticle",
             "@id": "https://aderovick.github.io/mule-network-detection/#paper",
             "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.5281/zenodo.25584795"},
             "sameAs": "https://zenodo.org/records/25584795",
@@ -76,7 +91,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 2,
+          "position": 3,
           "item": {
             "@type": "ScholarlyArticle",
             "@id": "https://aderovick.github.io/reasoning-reliability/#paper",
@@ -93,7 +108,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 3,
+          "position": 4,
           "item": {
             "@type": "ScholarlyArticle",
             "@id": "https://aderovick.github.io/panel-linkage-uncertainty/#paper",
@@ -110,7 +125,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 4,
+          "position": 5,
           "item": {
             "@type": "ScholarlyArticle",
             "@id": "https://doi.org/10.58283/fce.v2i2.143",
@@ -126,7 +141,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 5,
+          "position": 6,
           "item": {
             "@type": "Article",
             "@id": "https://aderovick.github.io/guides/survey-response-rates/#article",
@@ -184,6 +199,32 @@
       <p class="aside-copy">Not yet peer reviewed. The code, data-generating process and results are public.</p>
     </div>
     <div class="pub-list">
+      <article class="pub" aria-labelledby="pub-insurance">
+        <p class="type">Working paper · 24 December 2026 · Open code</p>
+        <h3 id="pub-insurance"><a href="../index-insurance-basis-risk/">Paying when it hurts: reducing basis risk in agricultural index insurance with Bayesian data fusion and farmer-triggered audits</a></h3>
+        <p class="pub-meta">Victor Odhiambo Adero</p>
+        <p class="pub-abstract">Index insurance pays farmers when an index says the season was bad, not when their own harvest fails. On a simulated smallholder region in which every farm's loss is known, a weather-station rainfall index left 20.9% of severe area-wide losses unpaid and single satellite indices 9.2% to 13.9%. A hierarchical Bayesian index that fuses four signals, calibrated on crop cuts and paying its posterior expected payout, left 6.8%. Audits that farmers trigger when the index pays little brought this to 0.1%, at a survey cost of 0.08% of harvest value against 0.55% for crop cuts every season. The study also measures where the design fails: unfounded audit requests and a drying climate that every product priced from the past underestimates.</p>
+        <div class="pub-links">
+          <a href="../index-insurance-basis-risk/paper.html">Read online</a>
+          <a href="../index-insurance-basis-risk/paper.pdf">PDF</a>
+          <a href="../index-insurance-basis-risk/#demo">Contract designer</a>
+          <a href="../index-insurance-basis-risk/brief.html">Brief for insurers and governments</a>
+          <a href="https://github.com/AderoVick/index-insurance-basis-risk">Code on GitHub</a>
+        </div>
+        <details>
+          <summary>Cite this paper</summary>
+<pre><code>@techreport{adero2026basisrisk,
+  author      = {Adero, Victor Odhiambo},
+  title       = {Paying when it hurts: reducing basis risk in
+                 agricultural index insurance with {Bayesian} data
+                 fusion and farmer-triggered audits},
+  institution = {AderoVick working papers},
+  year        = {2026},
+  url         = {https://aderovick.github.io/index-insurance-basis-risk/}
+}</code></pre>
+        </details>
+      </article>
+
       <article class="pub" aria-labelledby="pub-mules">
         <p class="type">Working paper · 23 December 2026 · Open code</p>
         <h3 id="pub-mules"><a href="../mule-network-detection/">Following the money: collective detection of money-mule networks in mobile-money payments, and how to measure what detection misses</a></h3>
@@ -336,6 +377,7 @@
         <p class="aside-copy">These tools run in your browser or install from GitHub.</p>
       </div>
       <ul class="code-list">
+        <li><a href="https://github.com/AderoVick/index-insurance-basis-risk"><strong>basisrisk</strong></a><span>Python toolkit for designing crop index insurance: a smallholder region simulator with a crop water balance and the signals an insurer sees, classic index contracts, a hierarchical Bayesian fusion index with a Gibbs sampler, farmer-triggered audits and welfare-based evaluation, with the study behind the working paper.</span></li>
         <li><a href="https://github.com/AderoVick/mule-network-detection"><strong>mulenet</strong></a><span>Python toolkit for finding money-mule networks: a payment-network simulator, Markov random field detection with belief propagation, PageRank and logistic baselines, and capture–recapture and audit estimators, with the study behind the working paper.</span></li>
         <li><a href="https://github.com/AderoVick/reasoning-reliability"><strong>stepaudit</strong></a><span>Python toolkit for auditing AI reasoning: an exact step checker, latent class models of verifiers and two-phase audit designs, with the study behind the working paper.</span></li>
         <li><a href="https://github.com/AderoVick/panel-linkage-uncertainty"><strong>linkflow</strong></a><span>Python package for exact ambiguity analysis in within-household record linkage, with the Monte Carlo study behind the working paper.</span></li>

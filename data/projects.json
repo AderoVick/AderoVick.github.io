@@ -1,5 +1,27 @@
 [
   {
+    "repo": "index-insurance-basis-risk",
+    "title": "Paying When It Hurts",
+    "summary": "Reducing basis risk in agricultural index insurance: a hierarchical Bayesian model that fuses weather-station, satellite rainfall, water-stress and greenness signals with crop cuts, plus audits farmers can trigger, compared with classic index contracts on a simulated region where every farm's loss is known.",
+    "category": "Research",
+    "language": "Python",
+    "topics": [
+      "Index Insurance",
+      "Climate Risk",
+      "Bayesian Inference",
+      "Remote Sensing",
+      "Survey Sampling",
+      "Python"
+    ],
+    "websiteUrl": "https://aderovick.github.io/index-insurance-basis-risk/",
+    "appUrl": "",
+    "repoUrl": "https://github.com/AderoVick/index-insurance-basis-risk",
+    "updatedAt": "2026-12-24T02:30:00Z",
+    "status": "Working paper",
+    "featured": true,
+    "stars": 0
+  },
+  {
     "repo": "mule-network-detection",
     "title": "Following the Money",
     "summary": "Finding money-mule networks in mobile-money payments from a few victim reports: a collective Markov random field model over the payment graph, compared with rules, account scoring and PageRank, and a random-audit design that measures how many mules detection misses.",

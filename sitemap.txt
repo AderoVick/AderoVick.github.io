@@ -27,3 +27,7 @@ https://aderovick.github.io/mule-network-detection/
 https://aderovick.github.io/mule-network-detection/paper.html
 https://aderovick.github.io/mule-network-detection/paper.pdf
 https://aderovick.github.io/mule-network-detection/brief.html
+https://aderovick.github.io/index-insurance-basis-risk/
+https://aderovick.github.io/index-insurance-basis-risk/paper.html
+https://aderovick.github.io/index-insurance-basis-risk/paper.pdf
+https://aderovick.github.io/index-insurance-basis-risk/brief.html

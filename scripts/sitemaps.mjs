@@ -25,7 +25,9 @@ const projects = [
   'reasoning-reliability/', 'reasoning-reliability/paper.html', 'reasoning-reliability/paper.pdf',
   'reasoning-reliability/brief.html',
   'mule-network-detection/', 'mule-network-detection/paper.html', 'mule-network-detection/paper.pdf',
-  'mule-network-detection/brief.html'
+  'mule-network-detection/brief.html',
+  'index-insurance-basis-risk/', 'index-insurance-basis-risk/paper.html',
+  'index-insurance-basis-risk/paper.pdf', 'index-insurance-basis-risk/brief.html'
 ];
 const home = read('index.html');
 const urls = [...pages, ...projects].map(route => base + route);
