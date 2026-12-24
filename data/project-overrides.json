@@ -50,5 +50,15 @@
     "appUrl": "",
     "featured": false,
     "status": "Live"
+  },
+  "synthetic-microdata-privacy": {
+    "title": "Safe to Share, Still True",
+    "category": "Research",
+    "websiteUrl": "https://aderovick.github.io/synthetic-microdata-privacy/",
+    "appUrl": "https://aderovick.github.io/synthetic-microdata-privacy/#demo",
+    "featured": true,
+    "status": "Working paper",
+    "summary": "Explore how differential privacy affects survey estimates. Compare interval coverage, precision and disclosure risk across synthetic data methods.",
+    "topics": ["Differential Privacy", "Synthetic Data", "Bayesian Inference", "Survey Sampling", "Disclosure Control", "Python"]
   }
 }
