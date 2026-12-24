@@ -89,6 +89,34 @@
     ]
   }
   </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://aderovick.github.io/synthetic-microdata-privacy/#paper",
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.5281/zenodo.25612445"
+  },
+  "sameAs": "https://zenodo.org/records/25612445",
+  "headline": "Safe to share, still true: differentially private synthetic survey microdata with noise-aware multiple synthesis",
+  "author": {
+    "@type": "Person",
+    "@id": "https://aderovick.github.io/portfolio/#victor",
+    "name": "Victor Odhiambo Adero"
+  },
+  "datePublished": "2026-12-24",
+  "url": "https://aderovick.github.io/synthetic-microdata-privacy/paper.html",
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://aderovick.github.io/synthetic-microdata-privacy/paper.pdf",
+    "encodingFormat": "application/pdf"
+  },
+  "isBasedOn": "https://github.com/AderoVick/synthetic-microdata-privacy",
+  "license": "https://creativecommons.org/licenses/by/4.0/"
+}
+  </script>
   <!-- prerender:projects-ld:start -->
   <script type="application/ld+json">
 {
@@ -130,14 +158,14 @@
       "item": {
         "@type": "SoftwareSourceCode",
         "name": "Safe to Share, Still True",
-        "description": "Differentially private synthetic survey microdata with honest error bars: noise-aware Bayesian synthesis of multiple files, analyst-nominated tables and combining rules, tested against record swapping and tree synthesis on a simulated population where every true value is known, and attacked to measure what each release gives away.",
+        "description": "Explore how differential privacy affects survey estimates. Compare interval coverage, precision and disclosure risk across synthetic data methods.",
         "codeRepository": "https://github.com/AderoVick/synthetic-microdata-privacy",
         "url": "https://aderovick.github.io/synthetic-microdata-privacy/",
         "author": {
           "@id": "https://aderovick.github.io/portfolio/#victor"
         },
         "programmingLanguage": "Python",
-        "dateModified": "2026-12-24T19:34:51Z"
+        "dateModified": "2026-12-24T19:26:28Z"
       }
     },
     {
@@ -341,13 +369,13 @@
     </div>
     <div class="feature-grid">
         <article class="feature">
-          <a href="synthetic-microdata-privacy/paper.html" class="feature-body">
-            <div class="cover"><img src="assets/img/privacy.webp" alt="" width="1000" height="563" decoding="async"></div>
+          <a href="synthetic-microdata-privacy/" class="feature-body">
+            <div class="cover"><img src="assets/img/privacy.webp" alt="Paired 95% confidence intervals for one synthetic file and ten files. The vertical lines mark the true values." width="1000" height="563" decoding="async"></div>
             <div class="feature-type">Data privacy</div>
             <h3>Safe to Share, Still True<svg class="arrow ne" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></h3>
-            <p>Can private synthetic survey data give honest error bars? Release a private survey in your browser and check.</p>
+            <p>Can a statistics office protect survey respondents and still publish reliable estimates? Compare results from 400 simulated surveys.</p>
           </a>
-          <div class="feature-links"><a href="synthetic-microdata-privacy/paper.html">Read paper</a><a href="synthetic-microdata-privacy/paper.pdf">PDF</a><a href="synthetic-microdata-privacy/#demo">Try demo</a></div>
+          <div class="feature-links"><a href="synthetic-microdata-privacy/paper.html">Read paper</a><a href="synthetic-microdata-privacy/paper.pdf">PDF</a><a href="synthetic-microdata-privacy/#demo">Try demo</a><a href="https://doi.org/10.5281/zenodo.25612445" aria-label="DOI for Safe to Share, Still True on Zenodo" rel="noopener">DOI</a></div>
         </article>
 
         <article class="feature">
@@ -368,6 +396,16 @@
             <p>Which accounts should a fraud team investigate first? Test six approaches on a simulated mobile money network.</p>
           </a>
           <div class="feature-links"><a href="mule-network-detection/paper.html">Read paper</a><a href="mule-network-detection/paper.pdf">PDF</a><a href="mule-network-detection/#demo">Try demo</a></div>
+        </article>
+
+        <article class="feature">
+          <a href="reasoning-reliability/paper.html" class="feature-body">
+            <div class="cover"><img src="assets/img/reasoning.webp" alt="" width="1000" height="563" decoding="async"></div>
+            <div class="feature-type">AI evaluation</div>
+            <h3>Right Answer, Wrong Reasoning<svg class="arrow ne" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></h3>
+            <p>How often does a correct answer hide a faulty argument? Explore how a small expert audit can reveal the gap.</p>
+          </a>
+          <div class="feature-links"><a href="reasoning-reliability/paper.html">Read paper</a><a href="reasoning-reliability/paper.pdf">PDF</a><a href="reasoning-reliability/#demo">Try demo</a></div>
         </article>
     </div>
     <details id="apps" class="library">
@@ -412,9 +450,9 @@
             <span class="status-pill live">Working paper</span>
           </div>
           <h3>Safe to Share, Still True</h3>
-          <p>Differentially private synthetic survey microdata with honest error bars: noise-aware Bayesian synthesis of multiple files, analyst-nominated tables and combining rules, tested against record swapping and tree synthesis on a simulated population where every true value is known, and attacked to measure what each release gives away.</p>
+          <p>Explore how differential privacy affects survey estimates. Compare interval coverage, precision and disclosure risk across synthetic data methods.</p>
           <div class="tag-row"><span class="tag">Differential Privacy</span><span class="tag">Synthetic Data</span><span class="tag">Bayesian Inference</span><span class="tag">Survey Sampling</span><span class="tag">Disclosure Control</span></div>
-          <div class="project-actions"><a class="btn btn-primary btn-sm" href="https://aderovick.github.io/synthetic-microdata-privacy/" target="_blank" rel="noopener">Open website ↗</a><a class="btn btn-ghost btn-sm" href="https://github.com/AderoVick/synthetic-microdata-privacy" target="_blank" rel="noopener">Source code</a></div>
+          <div class="project-actions"><a class="btn btn-primary btn-sm" href="https://aderovick.github.io/synthetic-microdata-privacy/" target="_blank" rel="noopener">Open website ↗</a><a class="btn btn-secondary btn-sm" href="https://aderovick.github.io/synthetic-microdata-privacy/#demo" target="_blank" rel="noopener">Launch app ↗</a><a class="btn btn-ghost btn-sm" href="https://github.com/AderoVick/synthetic-microdata-privacy" target="_blank" rel="noopener">Source code</a></div>
           <div class="project-meta">Updated Dec 24, 2026 · 0 stars</div>
         </article>
         <article class="project-card">
@@ -659,7 +697,7 @@
       <ul class="resource-list">
         <li><a href="stem-arma-lab/">TextPulse Forecast Lab</a> <a href="stem-arma-lab/DEPLOYMENT.html">Deployment</a> <a href="stem-arma-lab/CHANGELOG.html">Changelog</a> <a href="stem-arma-lab/UPGRADE_SUMMARY.html">Upgrades</a></li>
         <li><a href="city-insights-platform/">City Insights</a> <a href="urban-analytics-suite/">Urban Analytics Suite</a> <a href="victor-analytics-portfolio/">Analytics portfolio</a></li>
-        <li><a href="synthetic-microdata-privacy/">Private synthetic survey data</a> <a href="synthetic-microdata-privacy/paper.pdf">PDF</a> <a href="synthetic-microdata-privacy/brief.html">Brief for statistics offices</a></li>
+        <li><a href="synthetic-microdata-privacy/">Private synthetic survey data</a> <a href="synthetic-microdata-privacy/paper.pdf">PDF</a> <a href="synthetic-microdata-privacy/brief.html">Brief for statistics offices</a> <a href="https://zenodo.org/records/25612445" rel="noopener">Zenodo</a></li>
         <li><a href="index-insurance-basis-risk/">Crop index insurance</a> <a href="index-insurance-basis-risk/paper.pdf">PDF</a> <a href="index-insurance-basis-risk/brief.html">Brief for insurers and governments</a></li>
         <li><a href="mule-network-detection/">Money mule networks</a> <a href="mule-network-detection/paper.pdf">PDF</a> <a href="mule-network-detection/brief.html">Brief for banks</a></li>
         <li><a href="reasoning-reliability/">AI reasoning</a> <a href="reasoning-reliability/paper.pdf">PDF</a> <a href="reasoning-reliability/brief.html">Brief for evaluation teams</a></li>

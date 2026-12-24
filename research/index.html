@@ -63,10 +63,12 @@
           "item": {
             "@type": "ScholarlyArticle",
             "@id": "https://aderovick.github.io/synthetic-microdata-privacy/#paper",
+            "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.5281/zenodo.25612445"},
+            "sameAs": "https://zenodo.org/records/25612445",
             "headline": "Safe to share, still true: differentially private synthetic survey microdata with noise-aware multiple synthesis",
             "author": {"@type": "Person", "@id": "https://aderovick.github.io/portfolio/#victor", "name": "Victor Odhiambo Adero"},
             "datePublished": "2026-12-24",
-            "url": "https://aderovick.github.io/synthetic-microdata-privacy/",
+            "url": "https://aderovick.github.io/synthetic-microdata-privacy/paper.html",
             "encoding": {"@type": "MediaObject", "contentUrl": "https://aderovick.github.io/synthetic-microdata-privacy/paper.pdf", "encodingFormat": "application/pdf"},
             "isBasedOn": "https://github.com/AderoVick/synthetic-microdata-privacy",
             "license": "https://creativecommons.org/licenses/by/4.0/"
@@ -220,13 +222,15 @@
         <p class="type">Working paper · 24 December 2026 · Open code</p>
         <h3 id="pub-privacy"><a href="../synthetic-microdata-privacy/">Safe to share, still true: differentially private synthetic survey microdata with noise-aware multiple synthesis</a></h3>
         <p class="pub-meta">Victor Odhiambo Adero</p>
-        <p class="pub-abstract">Differentially private synthetic data let a statistics office share survey microdata under a guarantee that holds whatever an intruder knows, but the noise is invisible to users and their confidence intervals ignore it. In 200 simulated surveys of 20,000 people from a known population, one private synthetic file at ε = 1 gave 95% intervals that contained the population value of 22 published indicators 43.6% of the time. A release that models the noise in a hierarchical Bayesian posterior, draws ten files from it and measures tables nominated from the tabulation plan covered 95.9%, with intervals 8.2× as long as the survey's. A membership attack stayed at an AUC of 0.495, under the guarantee's bound of 0.566. Synthesis without formal privacy was accurate or safe, not both: sequential trees covered 97.1% but the attack on them reached 0.858; the same network fitted without noise held the attack to 0.509 but covered 71.8%.</p>
+        <p class="pub-abstract">How much precision do statistics offices lose when they add noise to protect survey participants? In 200 simulated surveys of 20,000 people, I tested whether 95% confidence intervals covered the true values of 22 indicators. At ε = 1, coverage averaged 43.6% for one synthetic file analysed as an ordinary survey and 95.9% for ten files generated from analyst-selected tables with a model of the noise. The median interval for the ten-file approach was 8.2× as wide as the original survey interval. The two least covered indicators each reached 89.0%.</p>
         <div class="pub-links">
           <a href="../synthetic-microdata-privacy/paper.html">Read online</a>
           <a href="../synthetic-microdata-privacy/paper.pdf">PDF</a>
-          <a href="../synthetic-microdata-privacy/#demo">Release a private survey</a>
+          <a href="../synthetic-microdata-privacy/#demo">Try the simulation</a>
           <a href="../synthetic-microdata-privacy/brief.html">Brief for statistics offices and funders</a>
-          <a href="https://github.com/AderoVick/synthetic-microdata-privacy">Code on GitHub</a>
+          <a href="https://github.com/AderoVick/synthetic-microdata-privacy">Code and data on GitHub</a>
+          <a href="https://doi.org/10.5281/zenodo.25612445" rel="noopener">DOI 10.5281/zenodo.25612445</a>
+          <a href="https://zenodo.org/records/25612445" rel="noopener">View on Zenodo</a>
         </div>
         <details>
           <summary>Cite this paper</summary>
@@ -237,7 +241,8 @@
                  multiple synthesis},
   institution = {AderoVick working papers},
   year        = {2026},
-  url         = {https://aderovick.github.io/synthetic-microdata-privacy/}
+  doi         = {10.5281/zenodo.25612445},
+  url         = {https://aderovick.github.io/synthetic-microdata-privacy/paper.html}
 }</code></pre>
         </details>
       </article>
@@ -423,7 +428,7 @@
         <p class="aside-copy">These tools run in your browser or install from GitHub.</p>
       </div>
       <ul class="code-list">
-        <li><a href="https://github.com/AderoVick/synthetic-microdata-privacy"><strong>safesynth</strong></a><span>Python toolkit for private synthetic survey microdata: Gaussian differential privacy accounting, noisy table measurement, Bayesian-network structure learning, a noise-aware hierarchical posterior, multiple synthesis with combining rules, membership and attribute attacks, and a JavaScript port that runs the whole release in a browser, with the study behind the working paper.</span></li>
+        <li><a href="https://github.com/AderoVick/synthetic-microdata-privacy"><strong>safesynth</strong></a><span>Generate synthetic survey files in Python, combine estimates across files and measure confidence interval coverage and disclosure risk.</span></li>
         <li><a href="https://github.com/AderoVick/index-insurance-basis-risk"><strong>basisrisk</strong></a><span>Python toolkit for designing crop index insurance: a smallholder region simulator with a crop water balance and the signals an insurer sees, classic index contracts, a hierarchical Bayesian fusion index with a Gibbs sampler, farmer-triggered audits and welfare-based evaluation, with the study behind the working paper.</span></li>
         <li><a href="https://github.com/AderoVick/mule-network-detection"><strong>mulenet</strong></a><span>Python toolkit for finding money-mule networks: a payment-network simulator, Markov random field detection with belief propagation, PageRank and logistic baselines, and capture–recapture and audit estimators, with the study behind the working paper.</span></li>
         <li><a href="https://github.com/AderoVick/reasoning-reliability"><strong>stepaudit</strong></a><span>Python toolkit for auditing AI reasoning: an exact step checker, latent class models of verifiers and two-phase audit designs, with the study behind the working paper.</span></li>
