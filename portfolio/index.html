@@ -63,7 +63,9 @@
       {
         "@type": "ScholarlyArticle",
         "@id": "https://aderovick.github.io/ai-datacenter-energy/#paper",
-        "headline": "Same work, less carbon: stochastic control of AI training jobs and accelerator power caps, and how to verify the savings",
+        "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.5281/zenodo.25634124"},
+        "sameAs": "https://zenodo.org/records/25634124",
+        "headline": "Same work, less carbon? Scheduling AI training under uncertainty and verifying emissions savings",
         "author": {"@type": "Person", "@id": "https://aderovick.github.io/portfolio/#victor", "name": "Victor Odhiambo Adero"},
         "datePublished": "2026-12-25",
         "url": "https://aderovick.github.io/ai-datacenter-energy/paper.html",
@@ -307,9 +309,9 @@
 </div>
 <div class="published" id="ai-datacenter-energy">
 <div><p class="type">Working paper · 2026 · Energy and AI compute</p>
-<h3>Same work, less carbon</h3>
-<p class="small">Victor Odhiambo Adero · <a class="textlink" href="https://github.com/AderoVick/ai-datacenter-energy" rel="noopener">Code and data on GitHub</a></p>
-<p>How much carbon and money can an AI compute facility save by choosing when, and at what power, to run its training, and how would anyone verify it? In 400 simulated months of a 1,000-accelerator facility, a stochastic model predictive controller cut emissions per unit of work by 12.1% and electricity cost by 14.0% without lost work; a randomised pod split measured the saving to within 0.6 points, where the usual regression baseline was off by +6.5.</p>
+<h3>Same work, less carbon?</h3>
+<p class="small">Victor Odhiambo Adero · <a class="textlink" href="https://doi.org/10.5281/zenodo.25634124" rel="noopener">DOI 10.5281/zenodo.25634124</a> · <a class="textlink" href="https://zenodo.org/records/25634124" rel="noopener">View on Zenodo</a> · <a class="textlink" href="https://github.com/AderoVick/ai-datacenter-energy" rel="noopener">Code and data on GitHub</a></p>
+<p>I compared six ways to schedule AI training in 400 simulated months. Across the 100 base-case months, planning for several possible grid conditions cut emissions per unit of useful work by 12.1% and electricity cost per unit by 14.0% compared with running jobs immediately. The planner met every deadline due within 28 days, though it completed 0.97% less training work by day 28.</p>
 <p class="small"><a class="textlink" href="../ai-datacenter-energy/paper.html">Read the paper</a> · <a class="textlink" href="../ai-datacenter-energy/paper.pdf">PDF</a> · <a class="textlink" href="../ai-datacenter-energy/#demo">Replay a facility</a> · <a class="textlink" href="../ai-datacenter-energy/brief.html">Brief for operators and investors</a></p></div>
 <a class="btn outline" href="../ai-datacenter-energy/"><svg class="icon" aria-hidden="true"><use href="#doc"/></svg>Explore study</a>
 </div>

@@ -1,0 +1,2 @@
+# This directory mirrors the project release. Keep the original line endings.
+ai-datacenter-energy/** -text whitespace=cr-at-eol

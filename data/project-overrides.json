@@ -78,13 +78,13 @@
     "topics": ["Small Area Estimation", "Nowcasting", "State-Space Models", "Official Statistics", "Poverty Mapping", "Python"]
   },
   "ai-datacenter-energy": {
-    "title": "Same Work, Less Carbon",
+    "title": "Same work, less carbon?",
     "category": "Research",
     "websiteUrl": "https://aderovick.github.io/ai-datacenter-energy/",
     "appUrl": "https://aderovick.github.io/ai-datacenter-energy/#demo",
     "featured": true,
     "status": "Working paper",
-    "summary": "Time AI training jobs and cap accelerator power to cut emissions and electricity cost per unit of work, with stochastic model predictive control. Compare six ways to verify the saving on simulated facilities.",
+    "summary": "Compare six ways to schedule AI training in a simulated data centre. Replay a week of electricity prices, emissions and power limits, then test how to measure savings.",
     "topics": ["Data Centres", "Carbon-Aware Computing", "Model Predictive Control", "Stochastic Programming", "Causal Inference", "Python"]
   }
 }

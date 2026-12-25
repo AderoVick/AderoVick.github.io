@@ -15,7 +15,7 @@ const pages = [
   '', 'portfolio/', 'research/', 'research-consulting/', 'guides/survey-response-rates/',
   'privacy.html', 'terms.html', 'security.html', 'liftscope/', 'resume-builder/'
 ];
-// These pages live in separate public GitHub Pages repositories on this host.
+// Public study URLs, including the local mirror of the AI scheduling study.
 const projects = [
   'stem-arma-lab/', 'stem-arma-lab/DEPLOYMENT.html', 'stem-arma-lab/CHANGELOG.html',
   'stem-arma-lab/UPGRADE_SUMMARY.html', 'city-insights-platform/', 'urban-analytics-suite/',
@@ -46,6 +46,15 @@ for (const route of pages) {
 }
 for (const route of projects) {
   assert.ok(home.includes('href="' + route + '"'), 'Missing homepage link for ' + route);
+  if (route.startsWith('ai-datacenter-energy/')) {
+    if (route.endsWith('.pdf')) {
+      assert.equal(readFileSync(resolve(root, route)).subarray(0,5).toString(), '%PDF-', 'Invalid study PDF');
+    } else {
+      const html = read(route.endsWith('/') ? route + 'index.html' : route);
+      assert.ok(html.includes('rel="canonical" href="' + base + route + '"'), 'Missing canonical for ' + route);
+      assert.doesNotMatch(html, /<meta\b[^>]*\bnoindex\b/i, route + ' is marked noindex');
+    }
+  }
 }
 const xml = [
   '<?xml version="1.0" encoding="UTF-8"?>',

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://aderovick.github.io/ai-datacenter-energy/brief.html">
+  <meta property="og:url" content="https://aderovick.github.io/ai-datacenter-energy/brief.html">
+  <meta property="og:image" content="https://aderovick.github.io/ai-datacenter-energy/figures/fig1_week.png">
+  <meta property="og:image:alt" content="A simulated week of AI training, electricity prices and grid emissions">
+  <meta property="article:published_time" content="2026-12-25">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Operator brief | Victor Odhiambo Adero</title>
+  <meta name="description" content="In 100 simulated months on the base grid, stochastic scheduling reduced emissions per unit of work by 12.1% and electricity cost per unit by 14.0%. Explore the trade-offs and test six ways to measure the saving.">
+  <meta name="author" content="Victor Odhiambo Adero">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Same work, less carbon? Scheduling AI training under uncertainty and verifying emissions savings">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<nav class="top" aria-label="Site">
+  <div class="wide">
+    <a href="https://aderovick.github.io/">AderoVick · Victor Odhiambo Adero</a>
+    <div class="links"><a href="index.html">Overview</a><a href="index.html#demo">Demo</a><a href="paper.html">Paper</a><a href="paper.pdf">PDF</a><a href="source.zip" download>Code (ZIP)</a></div>
+  </div>
+</nav>
+<main>
+  <header class="paper wrap">
+    <div class="kicker">Brief for AI compute operators, grid partners and investors</div>
+    <h1>Can a training cluster cut emissions and still meet deadlines?</h1>
+    <div class="meta">From the working paper <a href="paper.html"><em>Same work, less carbon?</em></a> by <a href="https://aderovick.github.io/portfolio/">Victor Odhiambo Adero</a></div>
+  <div class="publication-links"><a href="https://doi.org/10.5281/zenodo.25634124">DOI 10.5281/zenodo.25634124</a><a href="https://zenodo.org/records/25634124">Zenodo</a><a href="https://github.com/AderoVick/ai-datacenter-energy">GitHub</a></div>
+  </header>
+
+  <section class="wrap">
+    <h2>What changed over 28 days</h2>
+<p>The study replays identical arrivals under six policies. A stochastic scheduler considers twelve possible futures and decides which training jobs to run now and how much power to give them. Inference always takes priority.</p>
+<div class="tiles">
+<div class="tile"><strong>−12.1%</strong><span>emissions per unit of useful work</span></div>
+<div class="tile"><strong>−14.0%</strong><span>electricity cost per unit of useful work</span></div>
+<div class="tile"><strong>−0.97%</strong><span>training work performed within the month</span></div>
+</div>
+<p>These are averages from 100 simulated base months against immediate dispatch. Both controllers met all deadlines due in that period. The stochastic scheduler performed less work within the window. The simulation stops before the remaining jobs finish.</p>
+<h2>Where the decision changes</h2>
+<ul>
+<li><strong>Spare capacity.</strong> Point forecasts and stochastic planning produced similar emissions savings. The point-forecast controller needed much less computing time.</li>
+<li><strong>High utilisation.</strong> At 84% load, point forecasts left an average of 1.37% of jobs late. Stochastic scheduling recorded no misses. Its training throughput changed by −1.92% relative to immediate dispatch.</li>
+<li><strong>Tight deadlines.</strong> Point-forecast planning saved 9.7% on emissions per unit, compared with 9.2% for stochastic planning.</li>
+<li><strong>Coal on the margin.</strong> The carbon threshold changed electricity expenditure per unit by +3.0%. The stochastic scheduler changed it by −6.3%. The <a href="paper.html#73-the-price-of-shifting-consumption">carbon-price analysis</a> shows the trade-off when cheap hours can be carbon intensive.</li>
+</ul>
+<h2>How to test the saving</h2>
+<p>In the base scenario a regression baseline estimated −5.7% where the reference change was −12.1%. The regression uses the hourly work schedule after the policy change, so it can miss benefits from shifting the same load to another hour.</p>
+<p>Randomly assigning jobs to two equal groups of accelerators produced the smallest errors. The root mean squared error was 0.6 percentage points in the base case and 0.8 at high utilisation. Its nominal 90% intervals covered 99% and 91% of reference effects. The high base coverage suggests conservative intervals in that scenario.</p>
+<h2>What a pilot should establish</h2>
+<ol class="recs">
+<li><strong>Operators</strong> can replay historical arrivals, measure the hardware’s response to caps, and follow a fixed cohort until completion. Track the queue, total energy and deadline misses.</li>
+<li><strong>Grid partners</strong> can compare actual load changes with local marginal emissions signals and test for rebound peaks after a delay.</li>
+<li><strong>Investors and funders</strong> can ask for metered results, uncertainty intervals, workload balance, and a breakdown of control software and switching costs before valuing savings.</li>
+</ol>
+<p>This analysis uses synthetic workloads and grids throughout. The <a href="index.html#tool-calc">scale calculator</a> illustrates what a change per unit would mean for a fixed volume of work. It cannot predict a real site’s annual savings.</p>
+
+
+    <div class="cta">
+      <p><strong>Planning a pilot?</strong> <a href="index.html#demo">Explore the simulated facility</a>, <a href="source.zip" download>download the code and data</a> or <a href="https://aderovick.github.io/#contact">contact Victor</a> to discuss a test on your cluster.</p>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">© 2026 <a href="https://aderovick.github.io/portfolio/">Victor Odhiambo Adero</a>. Text CC BY 4.0, code MIT. · <a href="source.zip" download>Source (ZIP)</a></div>
+</footer>
+</body>
+</html>

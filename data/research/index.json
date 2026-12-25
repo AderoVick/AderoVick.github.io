@@ -2,9 +2,9 @@
   "pub-energy": {
     "file": "datacenter.csv",
     "label": "Controller savings",
-    "source": "https://github.com/AderoVick/ai-datacenter-energy/blob/dc46b33e0068af663f5f0b1290ba3c57b7a5c306/results/summary_controllers.csv",
-    "reproduce": "https://github.com/AderoVick/ai-datacenter-energy/blob/dc46b33e0068af663f5f0b1290ba3c57b7a5c306/README.md#reproduce",
-    "description": "Change in emissions, cost and energy per unit of work against the status quo, jobs late and share of the perfect-foresight saving, by controller and simulated scenario."
+    "source": "https://github.com/AderoVick/ai-datacenter-energy/blob/866a1615602337752b0f1c8e0e59344eea50aa39/results/summary_controllers.csv",
+    "reproduce": "https://github.com/AderoVick/ai-datacenter-energy/blob/866a1615602337752b0f1c8e0e59344eea50aa39/README.md#reproduce",
+    "description": "Changes in emissions, cost and energy per unit of useful work relative to immediate dispatch, training work completed in 28 days, deadline misses and comparisons with the perfect-forecast benchmark."
   },
   "pub-nowcast": {
     "file": "nowcast.csv",
