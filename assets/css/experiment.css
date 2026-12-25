@@ -1,0 +1,186 @@
+body:has(#experiment[open]) { overflow: hidden }
+#experiment {
+  --xp-accent: var(--orange, #ee4b23);
+  --xp-pale: color-mix(in srgb, var(--ink) 8%, var(--surface));
+  box-sizing: border-box;
+  width: min(690px, calc(100% - 28px));
+  max-width: none;
+  max-height: calc(100vh - 40px);
+  max-height: min(94dvh, 100% - 24px);
+  margin: auto;
+  padding: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 1px solid var(--rule);
+  border-radius: 16px;
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: 0 24px 100px #0003;
+  font: 400 15px/1.5 var(--sans);
+  text-align: left;
+}
+#experiment:not([open]) { display: none }
+#experiment[data-study=mules] { --xp-accent: #345de3 }
+#experiment[data-study=insurance] { --xp-accent: #078373 }
+[data-theme=dark] #experiment[data-study=mules] { --xp-accent: #829fff }
+[data-theme=dark] #experiment[data-study=insurance] { --xp-accent: #54cbbb }
+#experiment::backdrop { background: rgba(12, 14, 18, .58); backdrop-filter: blur(5px) }
+#experiment .xp-sheet { padding: clamp(18px, 4vw, 34px) }
+#experiment .xp-head, #experiment .xp-head span, #experiment .xp-links, #experiment .xp-links a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+#experiment .xp-head {
+  justify-content: space-between;
+  margin-block: -5px 8px;
+  font-size: 11px;
+  font-weight: 650;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+#experiment .xp-head span::before {
+  content: '';
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--xp-accent);
+}
+#experiment .xp-head button {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  padding: 0;
+  border: 1px solid var(--rule);
+  border-radius: 50%;
+  background: var(--surface);
+  color: inherit;
+}
+#experiment .xp-head button:hover { background: var(--xp-pale) }
+#experiment :is(a, button, select):focus-visible { outline: 2px solid var(--ink); outline-offset: 3px }
+#experiment h2 {
+  margin: 0;
+  max-width: 26ch;
+  color: inherit;
+  font: 600 clamp(25px, 4vw, 35px)/1.1 var(--sans);
+  text-wrap: balance;
+  letter-spacing: -.045em;
+}
+#experiment .xp-intro, #experiment .xp-note {
+  margin: 12px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+#experiment .xp-controls {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(160px, 100%), 1fr));
+  gap: 10px 14px;
+  margin-block: 20px;
+}
+#experiment .xp-controls label { min-width: 0; font-size: 12px; font-weight: 600 }
+#experiment .xp-controls select {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  height: 44px;
+  margin-top: 5px;
+  padding: 0 8px;
+  font: 500 14px var(--sans);
+  border: 1px solid var(--rule);
+  border-radius: 7px;
+  background: var(--paper);
+  color: var(--ink);
+  cursor: pointer;
+}
+#experiment .xp-chart { border-block: 1px solid var(--rule); margin: 0; padding: 18px 0 20px }
+#experiment .xp-chart figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 3px 12px;
+  color: var(--ink);
+  font: 400 14px/1.4 var(--sans);
+}
+#experiment .xp-chart figcaption span { color: var(--muted); font-size: 12px }
+#experiment .xp-chart ul { display: grid; gap: 12px; margin: 18px 0 0; padding: 0; list-style: none }
+#experiment .xp-chart li {
+  display: grid;
+  align-items: center;
+  grid-template-columns: minmax(120px, 36%) 1fr 4em;
+  gap: 12px;
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.3;
+}
+#experiment .xp-chart b {
+  font-size: 15px;
+  text-align: right;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+#experiment .xp-track { position: relative; display: block; height: 12px; background: var(--xp-pale) }
+#experiment .xp-track i {
+  position: relative;
+  display: block;
+  height: 100%;
+  background: color-mix(in srgb, var(--ink) 70%, var(--surface));
+  transition: width .35s cubic-bezier(.22,.61,.36,1);
+}
+#experiment li:last-child .xp-track i { background: var(--xp-accent) }
+#experiment[data-study=insurance] li:last-child .xp-track i::after {
+  /* Near-zero results are narrower than a pixel. Place a dot on the true endpoint. */
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translate(50%, -50%);
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--xp-accent);
+}
+#experiment li:last-child { font-weight: 600 }
+#experiment[data-study=privacy] .xp-track::after {
+  content: '';
+  position: absolute;
+  inset: -4px auto -4px var(--xp-target);
+  width: 1px;
+  background: var(--ink);
+  box-shadow: 0 0 0 1px var(--surface);
+}
+#experiment .xp-note { color: var(--ink); border-left: 3px solid var(--xp-accent); padding-left: 14px; margin-top: 18px }
+#experiment .xp-links { flex-wrap: wrap; margin-top: 22px; gap: 4px 24px }
+#experiment .xp-links a {
+  min-height: 44px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-color: var(--rule);
+}
+#experiment .xp-links a:hover { text-decoration-color: var(--xp-accent) }
+#experiment .xp-links .xp-demo {
+  padding: 0 18px;
+  border-radius: 100px;
+  text-decoration: none;
+  background: var(--ink);
+  color: var(--surface);
+}
+#experiment .xp-links .xp-demo:hover { opacity: .85 }
+@media (max-width: 590px) {
+  #experiment .xp-chart li { grid-template-columns: 1fr auto; gap: 5px 10px }
+  #experiment .xp-chart b { grid-area: 1 / 2 }
+  #experiment .xp-track { grid-area: 2 / 1 / auto / -1; height: 9px }
+  #experiment .xp-links { justify-content: center }
+  #experiment .xp-links .xp-demo { width: 100%; justify-content: center }
+  #experiment .xp-controls select { font-size: 16px }
+  #experiment .xp-head { position: sticky; top: 0; z-index: 1; padding: 6px 0; background: var(--surface) }
+}
+@media (prefers-reduced-motion: reduce) {
+  #experiment .xp-track i { transition: none }
+}

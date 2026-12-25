@@ -24,8 +24,14 @@
 <meta name="twitter:image" content="https://aderovick.github.io/assets/img/og-card.png">
 <link rel="me" href="https://scholar.google.com/citations?user=EAvuqPQAAAAJ&amp;hl=en">
 <link rel="me" href="https://orcid.org/0009-0004-9707-9954">
-<link rel="icon" href="../portfolio/mark.svg">
-<link rel="stylesheet" href="../portfolio/style.css">
+<link rel="icon" href="../assets/icons/ridge.svg">
+<meta name="theme-color" content="#fbfaf7">
+<link rel="preload" href="../portfolio/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/home.css">
+<link rel="stylesheet" href="../assets/css/studio.css">
+<link rel="stylesheet" href="../assets/css/experiment.css">
+<link rel="stylesheet" href="../assets/css/brief.css">
+<script>try {if (localStorage.getItem('aderovick-theme') === 'dark') document.documentElement.dataset.theme = 'dark'} catch {}</script>
 <link rel="stylesheet" href="../assets/css/research.css">
 <script type="application/ld+json">
 {
@@ -174,67 +180,53 @@
   ]
 }
 </script>
+<noscript><style>.pub-art .artwork,.tools .icon,#themeButton{display:none!important}#mainNav{display:flex;position:static;flex-direction:row;flex-wrap:wrap;padding:0;box-shadow:none;gap:8px 16px}#mainNav a{font-size:13px}.bar{height:auto;flex-wrap:wrap;padding-block:12px}.copy-cite{display:none}</style></noscript>
 </head>
-<body class="editorial research-page">
-<a class="skip" href="#main">Skip to content</a>
-<header class="mast">
-  <div class="wrap nav">
-    <a class="brand" href="../portfolio/"><img width="41" height="35" src="../portfolio/mark.svg" alt="">Victor Odhiambo Adero</a>
-    <nav class="page-nav" aria-label="Main navigation">
-      <a href="../">Digital Hub</a><a href="../portfolio/">Portfolio</a><a class="contactbtn" href="../research-consulting/">Consulting</a>
-    </nav>
-  </div>
-</header>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true" width="0" height="0">
+  <defs>
+    <symbol id="ridge" viewBox="0 0 50 40"><path d="M1 36 20 3l19 33h-7L20 15 8 36zm11 0 8-14 8 14h-6l-2-3.6L18 36zm31 0L31 15.2l3.5-6L50 36z" fill="currentColor"/><circle cx="41.7" cy="6.4" r="4.3" fill="#fa5226"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5.5 5H19v13.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="lens" viewBox="0 0 24 24"><circle cx="10.3" cy="10.3" r="7.3"/><path d="m16 16 5.1 5.1"/></symbol>
+  </defs>
+</svg>
+<header class="mast"><div class="wrap bar">
+<a class="brand" href="../" aria-label="AderoVick home"><svg viewBox="0 0 50 40" width="43" height="35" aria-hidden="true"><use href="#ridge"/></svg>AderoVick</a>
+<nav id="mainNav" aria-label="Primary navigation">
+  <a href="../">Home</a>
+  <a href="./" aria-current="page">Research</a>
+  <a href="../#apps">Apps &amp; tools</a>
+  <a href="../#services">Consulting</a>
+  <a href="../portfolio/">About</a>
+</nav><div class="tools">
+<a class="icon" href="#find" aria-label="Search research"><svg class="lens" width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><use href="#lens"/></svg></a>
+<a href="../#contact" data-brief class="btn solid">Start a project <svg class="arrow ne" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a><button class="icon" id="menuButton" aria-controls="mainNav" aria-expanded="false" aria-label="Open navigation"><span></span><span></span></button></div>
+</div></header>
 <main id="main">
-  <section class="lead">
-    <div class="wrap split">
-      <div>
-        <p class="kicker">Research</p>
-        <h1>Research and <span>publications</span></h1>
-        <p class="dek">My research is on survey methods and applied statistics: how record linkage, nonresponse and design choices change the numbers that reach a report, how to measure whether an AI model's reasoning holds up, and how to find money-mule networks in digital payments. Each working paper comes with its code, so you can rerun every table.</p>
-        <p class="small"><a class="read" href="https://odhiambo-publications.lush-bear-8096.chatgpt.site/">Visit my research library</a> to search articles, open PDFs and copy citations.</p>
-        <nav class="pub-jump" aria-label="On this page">
-          <a href="#working-papers">Working papers</a><a href="#peer-reviewed">Peer-reviewed articles</a><a href="#guides">Methods guides</a><a href="#code">Open code</a>
-        </nav>
-      </div>
-      <aside class="spotlight" aria-labelledby="latest-title">
-        <p class="type">Featured working paper · December 2026</p>
-        <h2 id="latest-title">When the best record link is not unique</h2>
-        <dl class="pub-stats">
-          <div><dt>5.4%</dt><dd>of working-age people have more than one equally good link when ages come in five-year bands</dd></div>
-          <div><dt>+9.9% → +0.3%</dt><dd>bias in measured job churn: random tie-breaks versus the joint model</dd></div>
-          <div><dt>42% → 96%</dt><dd>coverage of nominal 95% intervals for churn: links imputed from the linkage model alone versus the joint model</dd></div>
-        </dl>
-        <p class="small">300 simulated samples for each scenario. Heavy age heaping.</p>
-        <a class="read" href="../panel-linkage-uncertainty/paper.html">Read the paper <span aria-hidden="true">→</span></a>
-      </aside>
-    </div>
-  </section>
-
-  <section class="wrap section split pubs" id="working-papers" aria-labelledby="wp-heading">
-    <div>
-      <p class="kicker">Open and reproducible</p>
-      <h2 id="wp-heading">Working papers</h2>
-      <p class="aside-copy">Not yet peer reviewed. The code, data-generating process and results are public.</p>
-    </div>
-    <div class="pub-list">
-      <article class="pub" aria-labelledby="pub-privacy">
-        <p class="type">Working paper · 24 December 2026 · Open code</p>
-        <h3 id="pub-privacy"><a href="../synthetic-microdata-privacy/">Safe to share, still true: differentially private synthetic survey microdata with noise-aware multiple synthesis</a></h3>
-        <p class="pub-meta">Victor Odhiambo Adero</p>
-        <p class="pub-abstract">How much precision do statistics offices lose when they add noise to protect survey participants? In 200 simulated surveys of 20,000 people, I tested whether 95% confidence intervals covered the true values of 22 indicators. At ε = 1, coverage averaged 43.6% for one synthetic file analysed as an ordinary survey and 95.9% for ten files generated from analyst-selected tables with a model of the noise. The median interval for the ten-file approach was 8.2× as wide as the original survey interval. The two least covered indicators each reached 89.0%.</p>
-        <div class="pub-links">
-          <a href="../synthetic-microdata-privacy/paper.html">Read online</a>
-          <a href="../synthetic-microdata-privacy/paper.pdf">PDF</a>
-          <a href="../synthetic-microdata-privacy/#demo">Try the simulation</a>
-          <a href="../synthetic-microdata-privacy/brief.html">Brief for statistics offices and funders</a>
-          <a href="https://github.com/AderoVick/synthetic-microdata-privacy">Code and data on GitHub</a>
-          <a href="https://doi.org/10.5281/zenodo.25612445" rel="noopener">DOI 10.5281/zenodo.25612445</a>
-          <a href="https://zenodo.org/records/25612445" rel="noopener">View on Zenodo</a>
-        </div>
-        <details>
-          <summary>Cite this paper</summary>
-<pre><code>@techreport{adero2026safesynth,
+<section class="hub-intro">
+<div class="wrap"><p class="signature">Victor Odhiambo Adero</p>
+<h1>Research <em>library.</em></h1>
+<div class="hub-deck"><p>Read the papers, try an experiment or download the simulation results to reproduce an analysis.</p><div class="profile-links"><a href="https://scholar.google.com/citations?user=EAvuqPQAAAAJ&amp;hl=en">Google Scholar <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a><a href="https://orcid.org/0009-0004-9707-9954">ORCID <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a><a href="#code">Open code ↓</a></div></div>
+<div id="find" class="finder" hidden><label class="search-field"><svg class="lens" width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><use href="#lens"/></svg><input type="search" id="filterPubs" placeholder="Search by title, topic, author or DOI" aria-label="Search publications" autocomplete="off"><kbd>Ctrl K</kbd></label><div role="group" class="filters" aria-label="Publication filters"><button data-filter="all" aria-pressed="true">All work</button><button data-filter="paper" aria-pressed="false">Working papers</button><button data-filter="journal" aria-pressed="false">Journal articles</button><button data-filter="demo" aria-pressed="false">Interactive</button><button data-filter="dataset" aria-pressed="false">Datasets</button><button data-filter="guide" aria-pressed="false">Guides</button></div></div>
+</div></section>
+<section class="wrap collection" aria-label="Publications"><div class="result-line" hidden><span role="status" id="resultCount"></span><button id="clearAll" hidden>Clear filters ×</button><label>Sort by <select id="sortResults"><option value="date">Newest first</option><option value="title">Title A–Z</option><option value="old">Oldest first</option></select></label></div>
+<div id="noMatch" hidden><h2>No matches</h2><p>Try a shorter phrase or clear the filters to see all publications.</p></div>
+<div id="publications">
+<article id="working-papers" class="pub" aria-labelledby="pub-privacy" data-year="2026-12-24" data-kind="paper demo dataset">
+<div class="pub-art"><a href="../synthetic-microdata-privacy/#demo" data-experiment="privacy" class="artwork study-privacy" aria-label="Compare privacy budgets and interval coverage for 22 survey indicators."><canvas data-art="privacy" aria-hidden="true" width="840" height="420"></canvas><span class="openExp"><svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></span></a><span>Data privacy · Synthetic data</span></div>
+<div class="pub-body"><p class="pub-kind">Working paper · 24 December 2026</p>
+<h3 id="pub-privacy"><a href="../synthetic-microdata-privacy/">Safe to share, still true: differentially private synthetic survey microdata with noise-aware multiple synthesis</a></h3>
+<p class="pub-meta">Victor Odhiambo Adero</p>
+<div class="pub-links"><a href="../synthetic-microdata-privacy/paper.html">Read paper</a>
+<a href="../synthetic-microdata-privacy/paper.pdf">PDF</a>
+<a class="launch-study" href="../synthetic-microdata-privacy/#demo" data-experiment="privacy">Run experiment <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a>
+<a class="download" href="../data/research/privacy.csv" download>Results CSV ↓</a></div>
+<div class="pub-extra"><details><summary>Overview &amp; links<span class="plus"></span></summary><p class="pub-abstract">How much precision do statistics offices lose when they add noise to protect survey participants? In 200 simulated surveys of 20,000 people, I tested whether 95% confidence intervals covered the true values of 22 indicators. At ε = 1, coverage averaged 43.6% for one synthetic file analysed as an ordinary survey and 95.9% for ten files generated from analyst-selected tables with a model of the noise. The median interval for the ten-file approach was 8.2× as wide as the original survey interval. The two least covered indicators each reached 89.0%.</p><div class="refs"><a href="../synthetic-microdata-privacy/brief.html">Brief for statistics offices and funders</a>
+<a href="https://github.com/AderoVick/synthetic-microdata-privacy">Code and data on GitHub</a>
+<a href="https://doi.org/10.5281/zenodo.25612445" rel="noopener">DOI 10.5281/zenodo.25612445</a>
+<a href="https://zenodo.org/records/25612445" rel="noopener">View on Zenodo</a>
+<a href="https://www.researchgate.net/publication/419834748_Safe_to_share_still_true_differentially_private_synthetic_survey_microdata_with_noise-aware_multiple_synthesis">ResearchGate</a></div></details><details><summary>Reproduce<span class="plus"></span></summary><p>Coverage, interval width and disclosure risk by release method, privacy budget and simulated sample size.</p><div class="refs"><a href="https://github.com/AderoVick/synthetic-microdata-privacy/blob/613217e815a109ba995e5b7a3f035582cb39d76a/README.md#reproduce">Reproduction instructions <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a><a href="https://github.com/AderoVick/synthetic-microdata-privacy/blob/613217e815a109ba995e5b7a3f035582cb39d76a/results/summary_releases.csv">Original CSV on GitHub <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a></div></details><details><summary>Cite<span class="plus"></span></summary><button class="copy-cite" type="button">Copy BibTeX</button><pre><code>@techreport{adero2026safesynth,
   author      = {Adero, Victor Odhiambo},
   title       = {Safe to share, still true: differentially private
                  synthetic survey microdata with noise-aware
@@ -243,27 +235,22 @@
   year        = {2026},
   doi         = {10.5281/zenodo.25612445},
   url         = {https://aderovick.github.io/synthetic-microdata-privacy/paper.html}
-}</code></pre>
-        </details>
-      </article>
-
-      <article class="pub" aria-labelledby="pub-insurance">
-        <p class="type">Working paper · 24 December 2026 · Open code</p>
-        <h3 id="pub-insurance"><a href="../index-insurance-basis-risk/">Paying when it hurts: reducing basis risk in agricultural index insurance with Bayesian data fusion and farmer-triggered audits</a></h3>
-        <p class="pub-meta">Victor Odhiambo Adero</p>
-        <p class="pub-abstract">Index insurance pays farmers when an index says the season was bad, not when their own harvest fails. On a simulated smallholder region in which every farm's loss is known, a weather-station rainfall index left 20.9% of severe area-wide losses unpaid and single satellite indices 9.2% to 13.9%. A hierarchical Bayesian index that fuses four signals, calibrated on crop cuts and paying its posterior expected payout, left 6.8%. Audits that farmers trigger when the index pays little brought this to 0.1%, at a survey cost of 0.08% of harvest value against 0.55% for crop cuts every season. The study also measures where the design fails: unfounded audit requests and a drying climate that every product priced from the past underestimates.</p>
-        <div class="pub-links">
-          <a href="../index-insurance-basis-risk/paper.html">Read online</a>
-          <a href="../index-insurance-basis-risk/paper.pdf">PDF</a>
-          <a href="../index-insurance-basis-risk/#demo">Contract designer</a>
-          <a href="../index-insurance-basis-risk/brief.html">Brief for insurers and governments</a>
-          <a href="https://github.com/AderoVick/index-insurance-basis-risk">Code on GitHub</a>
-          <a href="https://doi.org/10.5281/zenodo.25587439" rel="noopener">DOI 10.5281/zenodo.25587439</a>
-          <a href="https://zenodo.org/records/25587439" rel="noopener">View on Zenodo</a>
-        </div>
-        <details>
-          <summary>Cite this paper</summary>
-<pre><code>@techreport{adero2026basisrisk,
+}</code></pre></details></div>
+</div>
+</article>
+<article class="pub" aria-labelledby="pub-insurance" data-year="2026-12-24" data-kind="paper demo dataset">
+<div class="pub-art"><a href="../index-insurance-basis-risk/#demo" data-experiment="insurance" class="artwork study-insurance" aria-label="Change weather conditions to compare the losses missed by four insurance designs."><canvas data-art="insurance" aria-hidden="true" width="840" height="420"></canvas><span class="openExp"><svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></span></a><span>Climate risk · Agriculture</span></div>
+<div class="pub-body"><p class="pub-kind">Working paper · 24 December 2026</p>
+<h3 id="pub-insurance"><a href="../index-insurance-basis-risk/">Paying when it hurts: reducing basis risk in agricultural index insurance with Bayesian data fusion and farmer-triggered audits</a></h3>
+<p class="pub-meta">Victor Odhiambo Adero</p>
+<div class="pub-links"><a href="../index-insurance-basis-risk/paper.html">Read paper</a>
+<a href="../index-insurance-basis-risk/paper.pdf">PDF</a>
+<a class="launch-study" href="../index-insurance-basis-risk/#demo" data-experiment="insurance">Run experiment <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a>
+<a class="download" href="../data/research/insurance.csv" download>Results CSV ↓</a></div>
+<div class="pub-extra"><details><summary>Overview &amp; links<span class="plus"></span></summary><p class="pub-abstract">Index insurance pays farmers when an index says the season was bad, not when their own harvest fails. On a simulated smallholder region in which every farm's loss is known, a weather-station rainfall index left 20.9% of severe area-wide losses unpaid and single satellite indices 9.2% to 13.9%. A hierarchical Bayesian index that fuses four signals, calibrated on crop cuts and paying its posterior expected payout, left 6.8%. Audits that farmers trigger when the index pays little brought this to 0.1%, at a survey cost of 0.08% of harvest value against 0.55% for crop cuts every season. The study also measures where the design fails: unfounded audit requests and a drying climate that every product priced from the past underestimates.</p><div class="refs"><a href="../index-insurance-basis-risk/brief.html">Brief for insurers and governments</a>
+<a href="https://github.com/AderoVick/index-insurance-basis-risk">Code on GitHub</a>
+<a href="https://doi.org/10.5281/zenodo.25587439" rel="noopener">DOI 10.5281/zenodo.25587439</a>
+<a href="https://zenodo.org/records/25587439" rel="noopener">View on Zenodo</a></div></details><details><summary>Reproduce<span class="plus"></span></summary><p>Missed losses, false alarms, premiums and payout errors by product and simulated weather scenario.</p><div class="refs"><a href="https://github.com/AderoVick/index-insurance-basis-risk/blob/74353207550aa21f670bbecc9b068636fbf8ca56/README.md#reproduce">Reproduction instructions <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a><a href="https://github.com/AderoVick/index-insurance-basis-risk/blob/74353207550aa21f670bbecc9b068636fbf8ca56/results/summary_products.csv">Original CSV on GitHub <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a></div></details><details><summary>Cite<span class="plus"></span></summary><button class="copy-cite" type="button">Copy BibTeX</button><pre><code>@techreport{adero2026basisrisk,
   author      = {Adero, Victor Odhiambo},
   title       = {Paying when it hurts: reducing basis risk in
                  agricultural index insurance with {Bayesian} data
@@ -272,27 +259,22 @@
   year        = {2026},
   doi         = {10.5281/zenodo.25587439},
   url         = {https://aderovick.github.io/index-insurance-basis-risk/}
-}</code></pre>
-        </details>
-      </article>
-
-      <article class="pub" aria-labelledby="pub-mules">
-        <p class="type">Working paper · 23 December 2026 · Open code</p>
-        <h3 id="pub-mules"><a href="../mule-network-detection/">Following the money: collective detection of money-mule networks in mobile-money payments, and how to measure what detection misses</a></h3>
-        <p class="pub-meta">Victor Odhiambo Adero</p>
-        <p class="pub-abstract">Fraud teams learn about money-mule accounts mostly from victims who report a scam payment. On a simulated mobile-money network of 20,000 customers, a Markov random field over the payment graph, solved by belief propagation, found 90% of the mule accounts no victim had reported with 100 investigations a month. A rule scorecard found 36%. Guilt by association flagged 18.6 scam victims per 100 investigations; the network model flagged 1.7. When the mules slowed down, every learned model failed and capture–recapture still reported a 100% detection rate against a true 29%. A random audit of uninvestigated accounts was the only measurement that noticed.</p>
-        <div class="pub-links">
-          <a href="../mule-network-detection/paper.html">Read online</a>
-          <a href="../mule-network-detection/paper.pdf">PDF</a>
-          <a href="../mule-network-detection/#demo">Network demo</a>
-          <a href="../mule-network-detection/brief.html">Brief for banks and regulators</a>
-          <a href="https://github.com/AderoVick/mule-network-detection">Code on GitHub</a>
-          <a href="https://doi.org/10.5281/zenodo.25584795" rel="noopener">DOI 10.5281/zenodo.25584795</a>
-          <a href="https://zenodo.org/records/25584795" rel="noopener">View on Zenodo</a>
-        </div>
-        <details>
-          <summary>Cite this paper</summary>
-<pre><code>@techreport{odhiambo2026mules,
+}</code></pre></details></div>
+</div>
+</article>
+<article class="pub" aria-labelledby="pub-mules" data-year="2026-12-23" data-kind="paper demo dataset">
+<div class="pub-art"><a href="../mule-network-detection/#demo" data-experiment="mules" class="artwork study-mules" aria-label="Compare mobile money audits on the day of review and after 30 or 60 days."><canvas data-art="mules" aria-hidden="true" width="840" height="420"></canvas><span class="openExp"><svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></span></a><span>Financial crime · Networks</span></div>
+<div class="pub-body"><p class="pub-kind">Working paper · 23 December 2026</p>
+<h3 id="pub-mules"><a href="../mule-network-detection/">Following the money: collective detection of money-mule networks in mobile-money payments, and how to measure what detection misses</a></h3>
+<p class="pub-meta">Victor Odhiambo Adero</p>
+<div class="pub-links"><a href="../mule-network-detection/paper.html">Read paper</a>
+<a href="../mule-network-detection/paper.pdf">PDF</a>
+<a class="launch-study" href="../mule-network-detection/#demo" data-experiment="mules">Run experiment <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a>
+<a class="download" href="../data/research/mules.csv" download>Results CSV ↓</a></div>
+<div class="pub-extra"><details><summary>Overview &amp; links<span class="plus"></span></summary><p class="pub-abstract">Fraud teams learn about money-mule accounts mostly from victims who report a scam payment. On a simulated mobile-money network of 20,000 customers, a Markov random field over the payment graph, solved by belief propagation, found 90% of the mule accounts no victim had reported with 100 investigations a month. A rule scorecard found 36%. Guilt by association flagged 18.6 scam victims per 100 investigations; the network model flagged 1.7. When the mules slowed down, every learned model failed and capture–recapture still reported a 100% detection rate against a true 29%. A random audit of uninvestigated accounts was the only measurement that noticed.</p><div class="refs"><a href="../mule-network-detection/brief.html">Brief for banks and regulators</a>
+<a href="https://github.com/AderoVick/mule-network-detection">Code on GitHub</a>
+<a href="https://doi.org/10.5281/zenodo.25584795" rel="noopener">DOI 10.5281/zenodo.25584795</a>
+<a href="https://zenodo.org/records/25584795" rel="noopener">View on Zenodo</a></div></details><details><summary>Reproduce<span class="plus"></span></summary><p>Detection, bias and uncertainty when the same simulated audit sample is reviewed on days 0, 30 and 60.</p><div class="refs"><a href="https://github.com/AderoVick/mule-network-detection/blob/e62b6795270146543ef2fc937044e6b40c8c9e01/README.md#reproduce">Reproduction instructions <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a><a href="https://github.com/AderoVick/mule-network-detection/blob/e62b6795270146543ef2fc937044e6b40c8c9e01/results/summary_followup_audit.csv">Original CSV on GitHub <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a></div></details><details><summary>Cite<span class="plus"></span></summary><button class="copy-cite" type="button">Copy BibTeX</button><pre><code>@techreport{odhiambo2026mules,
   author      = {Adero, Victor Odhiambo},
   title       = {Following the money: collective detection of money-mule
                  networks in mobile-money payments, and how to measure
@@ -301,26 +283,22 @@
   year        = {2026},
   doi         = {10.5281/zenodo.25584795},
   url         = {https://aderovick.github.io/mule-network-detection/}
-}</code></pre>
-        </details>
-      </article>
-      <article class="pub" aria-labelledby="pub-reasoning">
-        <p class="type">Working paper · 23 December 2026 · Open code</p>
-        <h3 id="pub-reasoning"><a href="../reasoning-reliability/">Right answer, wrong reasoning: estimating how often correct answers rest on invalid reasoning, with imperfect verifiers and a small expert audit</a></h3>
-        <p class="pub-meta">Victor Odhiambo Adero</p>
-        <p class="pub-abstract">AI benchmarks score the final answer, but a correct answer can rest on invalid working. In a simulation study with known ground truth, 6.4–25.6% of correct answers rested on invalid reasoning. Verifier scores taken at face value were biased, and a label-free latent class model understated the share when the verifiers shared blind spots. A two-phase audit, in which verifier flags only decide which answers an expert checks, was unbiased in every setting. With 100 expert checks it was more accurate than a random audit of 400.</p>
-        <div class="pub-links">
-          <a href="../reasoning-reliability/paper.html">Read online</a>
-          <a href="../reasoning-reliability/paper.pdf">PDF</a>
-          <a href="../reasoning-reliability/#demo">Step checker demo</a>
-          <a href="../reasoning-reliability/brief.html">Brief for evaluation teams</a>
-          <a href="https://github.com/AderoVick/reasoning-reliability">Code on GitHub</a>
-          <a href="https://doi.org/10.5281/zenodo.25578292" rel="noopener">DOI 10.5281/zenodo.25578292</a>
-          <a href="https://zenodo.org/records/25578292" rel="noopener">View on Zenodo</a>
-        </div>
-        <details>
-          <summary>Cite this paper</summary>
-<pre><code>@techreport{odhiambo2026reasoning,
+}</code></pre></details></div>
+</div>
+</article>
+<article class="pub" aria-labelledby="pub-reasoning" data-year="2026-12-23" data-kind="paper demo dataset">
+<div class="pub-art"><a class="plate plate-reasoning" href="../reasoning-reliability/" aria-label="Right answer, wrong reasoning"><svg viewBox="0 0 320 160" aria-hidden="true" stroke="currentColor" stroke-width="1.1" fill="none"><path d="M0 0 L67 140 146 90 320 36"/><path d="M0 6 L71 137 148 86 320 40"/><path d="M0 12 L75 134 150 82 320 44"/><path d="M0 18 L79 131 152 78 320 48"/><path d="M0 24 L83 128 154 74 320 52"/><path d="M0 30 L87 125 156 70 320 56"/><path d="M0 36 L91 122 158 66 320 60"/><path d="M0 42 L95 119 160 62 320 64"/><path d="M0 48 L99 116 162 58 320 68"/><path d="M0 54 L103 113 164 54 320 72"/><path d="M0 60 L107 110 166 50 320 76"/><path d="M0 66 L111 107 168 46 320 80"/><path d="M0 72 L115 104 170 42 320 84"/><path d="M0 78 L119 101 172 38 320 88"/><path d="M0 84 L123 98 174 34 320 92"/><path d="M0 90 L127 95 176 30 320 96"/><path d="M0 96 L131 92 178 26 320 100"/><path d="M0 102 L135 89 180 22 320 104"/><path d="M0 108 L139 86 182 18 320 108"/><path d="M0 114 L143 83 184 14 320 112"/><path d="M0 120 L147 80 186 10 320 116"/><path d="M0 126 L151 77 188 6 320 120"/><path d="M0 132 L155 74 190 2 320 124"/><path d="M0 138 L159 71 192 -2 320 128"/><path d="M0 144 L163 68 194 -6 320 132"/><path d="M0 150 L167 65 196 -10 320 136"/><path d="M0 156 L171 62 198 -14 320 140"/><path d="M0 162 L175 59 200 -18 320 144"/><path d="M0 168 L179 56 202 -22 320 148"/><path d="M0 174 L183 53 204 -26 320 152"/><path d="M0 180 L187 50 206 -30 320 156"/><path d="M0 186 L191 47 208 -34 320 160"/></svg></a><span>AI evaluation · Verification</span></div>
+<div class="pub-body"><p class="pub-kind">Working paper · 23 December 2026</p>
+<h3 id="pub-reasoning"><a href="../reasoning-reliability/">Right answer, wrong reasoning: estimating how often correct answers rest on invalid reasoning, with imperfect verifiers and a small expert audit</a></h3>
+<p class="pub-meta">Victor Odhiambo Adero</p>
+<div class="pub-links"><a href="../reasoning-reliability/paper.html">Read paper</a>
+<a href="../reasoning-reliability/paper.pdf">PDF</a>
+<a class="launch-study" href="../reasoning-reliability/#demo">Open demo <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a>
+<a class="download" href="../data/research/reasoning.csv" download>Results CSV ↓</a></div>
+<div class="pub-extra"><details><summary>Overview &amp; links<span class="plus"></span></summary><p class="pub-abstract">AI benchmarks score the final answer, but a correct answer can rest on invalid working. In a simulation study with known ground truth, 6.4–25.6% of correct answers rested on invalid reasoning. Verifier scores taken at face value were biased, and a label-free latent class model understated the share when the verifiers shared blind spots. A two-phase audit, in which verifier flags only decide which answers an expert checks, was unbiased in every setting. With 100 expert checks it was more accurate than a random audit of 400.</p><div class="refs"><a href="../reasoning-reliability/brief.html">Brief for evaluation teams</a>
+<a href="https://github.com/AderoVick/reasoning-reliability">Code on GitHub</a>
+<a href="https://doi.org/10.5281/zenodo.25578292" rel="noopener">DOI 10.5281/zenodo.25578292</a>
+<a href="https://zenodo.org/records/25578292" rel="noopener">View on Zenodo</a></div></details><details><summary>Reproduce<span class="plus"></span></summary><p>Bias, error and interval coverage by estimator, simulated reasoner and verifier setting.</p><div class="refs"><a href="https://github.com/AderoVick/reasoning-reliability/blob/c3610f4380ebe3881a71036f5ea6dba13ec8c507/README.md#reproduce">Reproduction instructions <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a><a href="https://github.com/AderoVick/reasoning-reliability/blob/c3610f4380ebe3881a71036f5ea6dba13ec8c507/results/summary.csv">Original CSV on GitHub <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a></div></details><details><summary>Cite<span class="plus"></span></summary><button class="copy-cite" type="button">Copy BibTeX</button><pre><code>@techreport{odhiambo2026reasoning,
   author      = {Adero, Victor Odhiambo},
   title       = {Right answer, wrong reasoning: estimating how often correct
                  answers rest on invalid reasoning, with imperfect verifiers
@@ -329,25 +307,21 @@
   year        = {2026},
   doi         = {10.5281/zenodo.25578292},
   url         = {https://aderovick.github.io/reasoning-reliability/}
-}</code></pre>
-        </details>
-      </article>
-      <article class="pub" aria-labelledby="pub-linkage">
-        <p class="type">Working paper · 23 December 2026 · Open code</p>
-        <h3 id="pub-linkage"><a href="../panel-linkage-uncertainty/">When the best match is not unique: record-linkage ambiguity and labour-force gross flows in panel household surveys</a></h3>
-        <p class="pub-meta">Victor Odhiambo Adero and Happiness Atieno Otieno</p>
-        <p class="pub-abstract">Panel surveys link each person’s record from one quarter to the next. Without names, twins, siblings in the same age band and rounded ages can make several links equally good. The paper counts these ties exactly and shows what they do to labour-force flow estimates. With ages in five-year bands, breaking ties at random overstated churn by 9.5–9.9%. A joint Bayesian model of links and transitions removed that bias.</p>
-        <div class="pub-links">
-          <a href="../panel-linkage-uncertainty/paper.html">Read online</a>
-          <a href="../panel-linkage-uncertainty/paper.pdf">PDF</a>
-          <a href="../panel-linkage-uncertainty/#demo">Interactive demo</a>
-          <a href="https://github.com/AderoVick/panel-linkage-uncertainty">Code on GitHub</a>
-          <a href="https://doi.org/10.13140/RG.2.2.11250.13760" rel="noopener">DOI 10.13140/RG.2.2.11250.13760</a>
-          <a href="https://zenodo.org/records/25577861" rel="noopener">View on Zenodo</a>
-        </div>
-        <details>
-          <summary>Cite this paper</summary>
-<pre><code>@misc{odhiambo2026linkage,
+}</code></pre></details></div>
+</div>
+</article>
+<article class="pub" aria-labelledby="pub-linkage" data-year="2026-12-23" data-kind="paper demo dataset">
+<div class="pub-art"><a class="plate plate-linkage" href="../panel-linkage-uncertainty/" aria-label="Record linkage"><svg viewBox="0 0 320 160" aria-hidden="true" stroke="currentColor" stroke-width="1.1" fill="none"><path d="M-4 12 C125 200 195 -105 324 150"/><path d="M-4 16 C125 194 195 -95 324 146"/><path d="M-4 20 C125 188 195 -85 324 142"/><path d="M-4 24 C125 182 195 -75 324 138"/><path d="M-4 28 C125 176 195 -65 324 134"/><path d="M-4 32 C125 170 195 -55 324 130"/><path d="M-4 36 C125 164 195 -45 324 126"/><path d="M-4 40 C125 158 195 -35 324 122"/><path d="M-4 44 C125 152 195 -25 324 118"/><path d="M-4 48 C125 146 195 -15 324 114"/><path d="M-4 52 C125 140 195 -5 324 110"/><path d="M-4 56 C125 134 195 5 324 106"/><path d="M-4 60 C125 128 195 15 324 102"/><path d="M-4 64 C125 122 195 25 324 98"/><path d="M-4 68 C125 116 195 35 324 94"/><path d="M-4 72 C125 110 195 45 324 90"/><path d="M-4 76 C125 104 195 55 324 86"/><path d="M-4 80 C125 98 195 65 324 82"/><path d="M-4 84 C125 92 195 75 324 78"/><path d="M-4 88 C125 86 195 85 324 74"/><path d="M-4 92 C125 80 195 95 324 70"/><path d="M-4 96 C125 74 195 105 324 66"/><path d="M-4 100 C125 68 195 115 324 62"/><path d="M-4 104 C125 62 195 125 324 58"/><path d="M-4 108 C125 56 195 135 324 54"/><path d="M-4 112 C125 50 195 145 324 50"/><path d="M-4 116 C125 44 195 155 324 46"/><path d="M-4 120 C125 38 195 165 324 42"/><path d="M-4 124 C125 32 195 175 324 38"/><path d="M-4 128 C125 26 195 185 324 34"/><path d="M-4 132 C125 20 195 195 324 30"/><path d="M-4 136 C125 14 195 205 324 26"/></svg></a><span>Labour statistics · Linkage</span></div>
+<div class="pub-body"><p class="pub-kind">Working paper · 23 December 2026</p>
+<h3 id="pub-linkage"><a href="../panel-linkage-uncertainty/">When the best match is not unique: record-linkage ambiguity and labour-force gross flows in panel household surveys</a></h3>
+<p class="pub-meta">Victor Odhiambo Adero and Happiness Atieno Otieno</p>
+<div class="pub-links"><a href="../panel-linkage-uncertainty/paper.html">Read paper</a>
+<a href="../panel-linkage-uncertainty/paper.pdf">PDF</a>
+<a class="launch-study" href="../panel-linkage-uncertainty/#demo">Open demo <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a>
+<a class="download" href="../data/research/linkage.csv" download>Results CSV ↓</a></div>
+<div class="pub-extra"><details><summary>Overview &amp; links<span class="plus"></span></summary><p class="pub-abstract">Panel surveys link each person’s record from one quarter to the next. Without names, twins, siblings in the same age band and rounded ages can make several links equally good. The paper counts these ties exactly and shows what they do to labour-force flow estimates. With ages in five-year bands, breaking ties at random overstated churn by 9.5–9.9%. A joint Bayesian model of links and transitions removed that bias.</p><div class="refs"><a href="https://github.com/AderoVick/panel-linkage-uncertainty">Code on GitHub</a>
+<a href="https://doi.org/10.13140/RG.2.2.11250.13760" rel="noopener">DOI 10.13140/RG.2.2.11250.13760</a>
+<a href="https://zenodo.org/records/25577861" rel="noopener">View on Zenodo</a></div></details><details><summary>Reproduce<span class="plus"></span></summary><p>Bias, error and interval coverage for labour-force flows by linkage method and simulated survey scenario.</p><div class="refs"><a href="https://github.com/AderoVick/panel-linkage-uncertainty/blob/efd63b8cf6fb00c8fa4f721224ffc98f3f95413c/README.md#reproducing-the-study">Reproduction instructions <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a><a href="https://github.com/AderoVick/panel-linkage-uncertainty/blob/efd63b8cf6fb00c8fa4f721224ffc98f3f95413c/results/summary.csv">Original CSV on GitHub <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a></div></details><details><summary>Cite<span class="plus"></span></summary><button class="copy-cite" type="button">Copy BibTeX</button><pre><code>@misc{odhiambo2026linkage,
   author       = {Adero, Victor Odhiambo and Otieno, Happiness Atieno},
   title        = {When the best match is not unique: record-linkage ambiguity and
                   labour-force gross flows in panel household surveys},
@@ -355,40 +329,26 @@
   howpublished = {Working paper},
   doi          = {10.13140/RG.2.2.11250.13760},
   url          = {https://aderovick.github.io/panel-linkage-uncertainty/}
-}</code></pre>
-        </details>
-      </article>
-      <article class="pub" aria-labelledby="pub-callbacks">
-        <p class="type">Working paper · 2026 · Summary</p>
-        <h3 id="pub-callbacks"><a href="../portfolio/#research">Which record links should a survey team verify before callbacks?</a></h3>
-        <p class="pub-meta">Victor Odhiambo Adero</p>
-        <p class="pub-abstract">Suppose a team has twelve calls and four chances to check uncertain records. Which checks give it the best chance of reaching its interview target? In 2,000 simulated rosters, choosing checks by expected interview gains came close to searching all 495 possible lists.</p>
-        <div class="pub-links">
-          <a href="../portfolio/#research">Interactive summary</a>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <section class="wash" id="peer-reviewed" aria-labelledby="pr-heading">
-    <div class="wrap section split pubs">
-      <div>
-        <p class="kicker">Journal articles</p>
-        <h2 id="pr-heading">Peer-reviewed articles</h2>
-      </div>
-      <div class="pub-list">
-        <article class="pub" aria-labelledby="pub-fpe">
-          <p class="type">Journal article · 2023</p>
-          <h3 id="pub-fpe"><a href="https://doi.org/10.58283/fce.v2i2.143" rel="noopener">The Impact of Free Primary Education in Kenya</a></h3>
-          <p class="pub-meta">Victor Odhiambo Adero and Happiness Atieno Otieno · <em>Fronteras en Ciencias de la Educación</em>, 2(2), 1–16</p>
-          <div class="pub-links">
-            <a href="https://doi.org/10.58283/fce.v2i2.143" rel="noopener">DOI 10.58283/fce.v2i2.143</a>
-            <a href="https://zenodo.org/records/25577798" rel="noopener">View on Zenodo</a>
-            <a href="https://www.researchgate.net/publication/373463361_The_Impact_of_Free_Primary_Education_in_Kenya" rel="noopener">ResearchGate</a>
-          </div>
-          <details>
-            <summary>Cite this article</summary>
-<pre><code>@article{adero2023fpe,
+}</code></pre></details></div>
+</div>
+</article>
+<article class="pub" aria-labelledby="pub-callbacks" data-year="2026" data-kind="paper demo">
+<div class="pub-art"><a class="plate plate-callbacks" href="../portfolio/#research" aria-label="Survey callbacks"><svg viewBox="0 0 320 160" aria-hidden="true" stroke="currentColor" stroke-width="1.1" fill="none"><path d="M-5 28 Q104 -40.0 171 100 T325 94"/><path d="M-5 33 Q104 -31.6 171 98 T325 91"/><path d="M-5 38 Q104 -23.3 171 96 T325 88"/><path d="M-5 43 Q104 -15.2 171 94 T325 85"/><path d="M-5 48 Q104 -7.3 171 92 T325 82"/><path d="M-5 53 Q104 0.3 171 90 T325 79"/><path d="M-5 58 Q104 7.4 171 88 T325 76"/><path d="M-5 63 Q104 14.1 171 86 T325 73"/><path d="M-5 68 Q104 20.3 171 84 T325 70"/><path d="M-5 73 Q104 25.8 171 82 T325 67"/><path d="M-5 78 Q104 30.7 171 80 T325 64"/><path d="M-5 83 Q104 34.9 171 78 T325 61"/><path d="M-5 88 Q104 38.3 171 76 T325 58"/><path d="M-5 93 Q104 40.9 171 74 T325 55"/><path d="M-5 98 Q104 42.8 171 72 T325 52"/><path d="M-5 103 Q104 43.8 171 70 T325 49"/><path d="M-5 108 Q104 44.0 171 68 T325 46"/><path d="M-5 113 Q104 43.3 171 66 T325 43"/><path d="M-5 118 Q104 41.8 171 64 T325 40"/><path d="M-5 123 Q104 39.5 171 62 T325 37"/><path d="M-5 128 Q104 36.4 171 60 T325 34"/><path d="M-5 133 Q104 32.5 171 58 T325 31"/><path d="M-5 138 Q104 27.9 171 56 T325 28"/><path d="M-5 143 Q104 22.6 171 54 T325 25"/><path d="M-5 148 Q104 16.7 171 52 T325 22"/><path d="M-5 153 Q104 10.3 171 50 T325 19"/><path d="M-5 158 Q104 3.3 171 48 T325 16"/><path d="M-5 163 Q104 -4.1 171 46 T325 13"/><path d="M-5 168 Q104 -11.9 171 44 T325 10"/><path d="M-5 173 Q104 -19.9 171 42 T325 7"/><path d="M-5 178 Q104 -28.1 171 40 T325 4"/><path d="M-5 183 Q104 -36.5 171 38 T325 1"/></svg></a><span>Fieldwork · Sampling</span></div>
+<div class="pub-body"><p class="pub-kind">Working paper · 2026 · Summary</p>
+<h3 id="pub-callbacks"><a href="../portfolio/#research">Which record links should a survey team verify before callbacks?</a></h3>
+<p class="pub-meta">Victor Odhiambo Adero</p>
+<div class="pub-links"><a href="../portfolio/#research">Interactive summary</a></div>
+<div class="pub-extra"><details><summary>Overview &amp; links<span class="plus"></span></summary><p class="pub-abstract">Suppose a team has twelve calls and four chances to check uncertain records. Which checks give it the best chance of reaching its interview target? In 2,000 simulated rosters, choosing checks by expected interview gains came close to searching all 495 possible lists.</p><div class="refs"></div></details></div>
+</div>
+</article>
+<article id="peer-reviewed" class="pub" aria-labelledby="pub-fpe" data-year="2023" data-kind="journal">
+<div class="pub-art"><a class="plate plate-fpe" href="https://doi.org/10.58283/fce.v2i2.143" aria-label="Primary education"><svg viewBox="0 0 320 160" aria-hidden="true" stroke="currentColor" stroke-width="7" fill="none"><path d="M0 165 v-52"/><path d="M11 165 v-54.69515109438435"/><path d="M22 165 v-56.78905281892423"/><path d="M33 165 v-58.306816361588204"/><path d="M44 165 v-59.28951973709286"/><path d="M55 165 v-59.79306936982725"/><path d="M66 165 v-59.886650729099074"/><path d="M77 165 v-59.65081095507987"/><path d="M88 165 v-59.17522661266577"/><path d="M99 165 v-58.55621843668946"/><path d="M110 165 v-57.89408194368374"/><path d="M121 165 v-57.29030788838567"/><path d="M132 165 v-56.844769595962866"/><path d="M143 165 v-56.65295511893369"/><path d="M154 165 v-56.80332092550272"/><path d="M165 165 v-57.37484045796746"/><path d="M176 165 v-58.43481549931309"/><path d="M187 165 v-60.037011002768054"/><path d="M198 165 v-62.2201650747902"/><path d="M209 165 v-65.00691540512506"/><path d="M220 165 v-68.40317189635627"/><path d="M231 165 v-72.39795287960249"/><path d="M242 165 v-76.96368945540281"/><path d="M253 165 v-82.0569895254286"/><path d="M264 165 v-87.61984034100054"/><path d="M275 165 v-93.58121624153833"/><path d="M286 165 v-99.85904702682416"/><path d="M297 165 v-106.36249241252284"/><path d="M308 165 v-112.99445953575123"/><path d="M319 165 v-119.654293741714"/><path d="M330 165 v-126.24056808019098"/><path d="M341 165 v-132.65389420506193"/></svg></a><span>Education · Public policy</span></div>
+<div class="pub-body"><p class="pub-kind">Journal article · 2023</p>
+<h3 id="pub-fpe"><a href="https://doi.org/10.58283/fce.v2i2.143" rel="noopener">The Impact of Free Primary Education in Kenya</a></h3>
+<p class="pub-meta">Victor Odhiambo Adero and Happiness Atieno Otieno · <em>Fronteras en Ciencias de la Educación</em>, 2(2), 1–16</p>
+<div class="pub-links"><a href="https://doi.org/10.58283/fce.v2i2.143" rel="noopener">DOI 10.58283/fce.v2i2.143</a></div>
+<div class="pub-extra"><details><summary>More links<span class="plus"></span></summary><div class="refs"><a href="https://zenodo.org/records/25577798" rel="noopener">View on Zenodo</a>
+<a href="https://www.researchgate.net/publication/373463361_The_Impact_of_Free_Primary_Education_in_Kenya" rel="noopener">ResearchGate</a></div></details><details><summary>Cite<span class="plus"></span></summary><button class="copy-cite" type="button">Copy BibTeX</button><pre><code>@article{adero2023fpe,
   author  = {Adero, Victor Odhiambo and Otieno, Happiness Atieno},
   title   = {The Impact of Free Primary Education in Kenya},
   journal = {Fronteras en Ciencias de la Educaci{\'o}n},
@@ -397,30 +357,21 @@
   pages   = {1--16},
   year    = {2023},
   doi     = {10.58283/fce.v2i2.143}
-}</code></pre>
-          </details>
-        </article>
-      </div>
-    </div>
-  </section>
+}</code></pre></details></div>
+</div>
+</article>
+<article id="guides" class="pub" aria-labelledby="pub-response" data-year="" data-kind="guide demo">
+<div class="pub-art"><a class="plate plate-response" href="../guides/survey-response-rates/" aria-label="Response rates"><svg viewBox="0 0 320 160" aria-hidden="true" stroke="currentColor" stroke-width="1.1" fill="none"><path d="M-5 28 Q104 -40.0 171 100 T325 94"/><path d="M-5 33 Q104 -31.6 171 98 T325 91"/><path d="M-5 38 Q104 -23.3 171 96 T325 88"/><path d="M-5 43 Q104 -15.2 171 94 T325 85"/><path d="M-5 48 Q104 -7.3 171 92 T325 82"/><path d="M-5 53 Q104 0.3 171 90 T325 79"/><path d="M-5 58 Q104 7.4 171 88 T325 76"/><path d="M-5 63 Q104 14.1 171 86 T325 73"/><path d="M-5 68 Q104 20.3 171 84 T325 70"/><path d="M-5 73 Q104 25.8 171 82 T325 67"/><path d="M-5 78 Q104 30.7 171 80 T325 64"/><path d="M-5 83 Q104 34.9 171 78 T325 61"/><path d="M-5 88 Q104 38.3 171 76 T325 58"/><path d="M-5 93 Q104 40.9 171 74 T325 55"/><path d="M-5 98 Q104 42.8 171 72 T325 52"/><path d="M-5 103 Q104 43.8 171 70 T325 49"/><path d="M-5 108 Q104 44.0 171 68 T325 46"/><path d="M-5 113 Q104 43.3 171 66 T325 43"/><path d="M-5 118 Q104 41.8 171 64 T325 40"/><path d="M-5 123 Q104 39.5 171 62 T325 37"/><path d="M-5 128 Q104 36.4 171 60 T325 34"/><path d="M-5 133 Q104 32.5 171 58 T325 31"/><path d="M-5 138 Q104 27.9 171 56 T325 28"/><path d="M-5 143 Q104 22.6 171 54 T325 25"/><path d="M-5 148 Q104 16.7 171 52 T325 22"/><path d="M-5 153 Q104 10.3 171 50 T325 19"/><path d="M-5 158 Q104 3.3 171 48 T325 16"/><path d="M-5 163 Q104 -4.1 171 46 T325 13"/><path d="M-5 168 Q104 -11.9 171 44 T325 10"/><path d="M-5 173 Q104 -19.9 171 42 T325 7"/><path d="M-5 178 Q104 -28.1 171 40 T325 4"/><path d="M-5 183 Q104 -36.5 171 38 T325 1"/></svg></a><span>Fieldwork · Weighting</span></div>
+<div class="pub-body"><p class="pub-kind">Field guide · Interactive</p>
+<h3 id="pub-response"><a href="../guides/survey-response-rates/">How survey response rates affect your results</a></h3>
 
-  <section class="wrap section split pubs" id="guides" aria-labelledby="guides-heading">
-    <div>
-      <p class="kicker">For practitioners</p>
-      <h2 id="guides-heading">Methods guides</h2>
-      <p class="aside-copy">Short worked examples you can try in the browser.</p>
-    </div>
-    <div class="pub-list">
-      <article class="pub" aria-labelledby="pub-response">
-        <p class="type">Field guide · Interactive</p>
-        <h3 id="pub-response"><a href="../guides/survey-response-rates/">How survey response rates affect your results</a></h3>
-        <p class="pub-abstract">Calculate response rates by group, compare raw and weighted estimates and see when a weighting adjustment is credible. The example uses 1,000 simulated training participants.</p>
-        <div class="pub-links"><a href="../guides/survey-response-rates/">Read the guide</a></div>
-      </article>
-    </div>
-  </section>
-
-  <section class="wash" id="code" aria-labelledby="code-heading">
+<div class="pub-links"><a href="../guides/survey-response-rates/">Read the guide</a></div>
+<div class="pub-extra"><details><summary>Overview &amp; links<span class="plus"></span></summary><p class="pub-abstract">Calculate response rates by group, compare raw and weighted estimates and see when a weighting adjustment is credible. The example uses 1,000 simulated training participants.</p><div class="refs"></div></details></div>
+</div>
+</article>
+</div>
+</section>
+<section class="wash" id="code" aria-labelledby="code-heading">
     <div class="wrap section split pubs">
       <div>
         <p class="kicker">Software</p>
@@ -444,12 +395,19 @@
       <p class="kicker">Elsewhere</p>
       <h2 id="profiles-heading">Find my work</h2>
     </div>
-    <div class="prose">
+    <div class="prose"><p><a class="read" href="https://odhiambo-publications.lush-bear-8096.chatgpt.site/">Publication site <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a></p>
       <p>Find my publications on <a class="read" href="https://scholar.google.com/citations?user=EAvuqPQAAAAJ&amp;hl=en" rel="me">Google Scholar</a>, <a class="read" href="https://orcid.org/0009-0004-9707-9954" rel="me">ORCID</a> and <a class="read" href="https://www.researchgate.net/profile/Victor-Odhiambo-Adero" rel="noopener me">ResearchGate</a>. My code is on <a class="read" href="https://github.com/AderoVick" rel="noopener me">GitHub</a> and my career history is on <a class="read" href="https://www.linkedin.com/in/victor-odhiambo-b35946183" rel="noopener me">LinkedIn</a>.</p>
       <p>Need help with a survey or analysis? See my <a class="read" href="../research-consulting/">research consulting services</a>.</p>
     </div>
   </section>
 </main>
-<footer class="foot"><div class="wrap"><span>© Victor Odhiambo Adero</span><a href="../">Digital Hub</a><a href="../portfolio/">Portfolio</a><a href="../research-consulting/">Consulting</a><a href="../guides/survey-response-rates/">Survey guide</a></div></footer>
-</body>
-</html>
+<footer class="wrap fine"><span>© Victor Odhiambo Adero</span><a href="../">AderoVick</a><a href="../portfolio/">Portfolio</a><a href="../research-consulting/">Consulting</a><button id="themeButton">Dark mode</button></footer>
+<dialog id="briefDialog" aria-labelledby="briefTitle"></dialog>
+<dialog id="experiment" aria-labelledby="experiment-title"></dialog>
+<script src="../assets/js/config.js"></script>
+<script type="module" src="../assets/js/navigation.js"></script>
+<script type="module" src="../assets/js/brief.js"></script>
+<script type="module" src="../assets/js/experiment.js"></script>
+<script type="module" src="../assets/js/study-art.js"></script>
+<script type="module" src="../assets/js/research.js"></script>
+</body></html>

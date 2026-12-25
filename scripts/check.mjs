@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import './sitemaps.mjs';
+import './check-studio.mjs';
 
 const root = path.resolve(import.meta.dirname, '..');
 const required = ['index.html','order.html','checkout.html','portal.html','admin.html','assets/css/styles.css','data/projects.json','data/services.json','supabase/schema.sql'];

@@ -1,0 +1,37 @@
+{
+  "pub-privacy": {
+    "file": "privacy.csv",
+    "label": "Survey releases",
+    "source": "https://github.com/AderoVick/synthetic-microdata-privacy/blob/613217e815a109ba995e5b7a3f035582cb39d76a/results/summary_releases.csv",
+    "reproduce": "https://github.com/AderoVick/synthetic-microdata-privacy/blob/613217e815a109ba995e5b7a3f035582cb39d76a/README.md#reproduce",
+    "description": "Coverage, interval width and disclosure risk by release method, privacy budget and simulated sample size."
+  },
+  "pub-insurance": {
+    "file": "insurance.csv",
+    "label": "Insurance products",
+    "source": "https://github.com/AderoVick/index-insurance-basis-risk/blob/74353207550aa21f670bbecc9b068636fbf8ca56/results/summary_products.csv",
+    "reproduce": "https://github.com/AderoVick/index-insurance-basis-risk/blob/74353207550aa21f670bbecc9b068636fbf8ca56/README.md#reproduce",
+    "description": "Missed losses, false alarms, premiums and payout errors by product and simulated weather scenario."
+  },
+  "pub-mules": {
+    "file": "mules.csv",
+    "label": "Follow-up audits",
+    "source": "https://github.com/AderoVick/mule-network-detection/blob/e62b6795270146543ef2fc937044e6b40c8c9e01/results/summary_followup_audit.csv",
+    "reproduce": "https://github.com/AderoVick/mule-network-detection/blob/e62b6795270146543ef2fc937044e6b40c8c9e01/README.md#reproduce",
+    "description": "Detection, bias and uncertainty when the same simulated audit sample is reviewed on days 0, 30 and 60."
+  },
+  "pub-reasoning": {
+    "file": "reasoning.csv",
+    "label": "Reasoning estimates",
+    "source": "https://github.com/AderoVick/reasoning-reliability/blob/c3610f4380ebe3881a71036f5ea6dba13ec8c507/results/summary.csv",
+    "reproduce": "https://github.com/AderoVick/reasoning-reliability/blob/c3610f4380ebe3881a71036f5ea6dba13ec8c507/README.md#reproduce",
+    "description": "Bias, error and interval coverage by estimator, simulated reasoner and verifier setting."
+  },
+  "pub-linkage": {
+    "file": "linkage.csv",
+    "label": "Record linkage",
+    "source": "https://github.com/AderoVick/panel-linkage-uncertainty/blob/efd63b8cf6fb00c8fa4f721224ffc98f3f95413c/results/summary.csv",
+    "reproduce": "https://github.com/AderoVick/panel-linkage-uncertainty/blob/efd63b8cf6fb00c8fa4f721224ffc98f3f95413c/README.md#reproducing-the-study",
+    "description": "Bias, error and interval coverage for labour-force flows by linkage method and simulated survey scenario."
+  }
+}

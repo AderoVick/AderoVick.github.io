@@ -1,3 +1,4 @@
+import './navigation.js';
 const config = window.ADEROVICK_CONFIG;
 // scripts/prerender.py embeds local apps so search works before the catalogue loads.
 const hubApps = JSON.parse(document.getElementById('hubApps')?.textContent || '[]');
@@ -99,7 +100,7 @@ function renderServices() {
       <ul class="service-list">${service.deliverables.map(item => `<li>${escapeHtml(item)}</li>`).join('')}</ul>
       <div class="service-price">
         <span><small>Starting from</small><strong>${currency(service.baseUsd)}</strong></span>
-        <a class="btn btn-primary btn-sm" href="${config.demoMode ? 'mailto:' + config.email + '?subject=' + encodeURIComponent(service.name + ' inquiry') : 'order.html?service=' + encodeURIComponent(service.id)}">${config.demoMode ? 'Email Victor' : 'Order service'}</a>
+        <a class="btn btn-primary btn-sm" href="${config.demoMode ? 'mailto:' + config.email + '?subject=' + encodeURIComponent(service.name + ' inquiry') : 'order.html?service=' + encodeURIComponent(service.id)}">${config.demoMode ? 'Prepare a brief' : 'Order service'}</a>
       </div>
       </div>
     </details>
@@ -121,7 +122,8 @@ function renderPosts() {
 
 function commandItems() {
   const staticItems = [
-    { title: 'Selected work', subtitle: 'Research and interactive tools', url: '#work', icon: '01' },
+    {title:'Start a project',subtitle:'Prepare a consultation brief',url:'#brief',icon:'↗'},
+    { title: 'Interactive experiments', subtitle: 'Research and interactive tools', url: '#work', icon: '01' },
     { title: 'All projects', subtitle: 'Browse the project directory', url: '#apps', icon: '02' },
     { title: 'Research consulting', subtitle: 'Survey design, statistical analysis and dashboards', url: 'research-consulting/', icon: 'RC' },
     { title: 'Victor Odhiambo Adero', subtitle: 'Portfolio and CV', url: 'portfolio/', icon: 'VO' },
@@ -157,55 +159,11 @@ function renderCommands(term = '') {
   `).join('') : '<div class="empty-state">No matches found.</div>';
 }
 
-function initializeNavigation() {
-  const menu = $('#menuButton');
-  const nav = $('#mainNav');
-  function setMenu(open) {
-    nav.classList.toggle('open', open);
-    menu.setAttribute('aria-expanded', String(open));
-    menu.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
-  }
-  menu.addEventListener('click', () => setMenu(!nav.classList.contains('open')));
-  document.addEventListener('click', e => {
-    if (!menu.contains(e.target)) setMenu(false);
-  });
-  document.addEventListener('keydown', e => {
-    if (e.key === 'Escape' && nav.classList.contains('open')) { setMenu(false); menu.focus(); }
-  });
-  $('.mast').addEventListener('focusout', e => {
-    if (e.relatedTarget && !$('.mast').contains(e.relatedTarget)) setMenu(false);
-  });
-  matchMedia('(max-width: 940px)').addEventListener('change', () => setMenu(false));
-  const library = $('#apps');
-  const reveal = () => {
-    library.open = true;
-    library.scrollIntoView({block:'start'});
-  };
-  document.querySelectorAll('a[href="#apps"]').forEach(link => link.addEventListener('click', () => {
-    reveal();
-    library.querySelector('summary').focus({ preventScroll: true });
-  }));
-  if (location.hash === '#apps') reveal();
-  window.addEventListener('hashchange', () => { if (location.hash === '#apps') reveal(); });
-  const theme = $('#themeButton');
-  function applyTheme(name) {
-    document.documentElement.dataset.theme = name;
-    document.querySelector('meta[name="theme-color"]').content = name === 'dark' ? '#102c2a' : '#faf8f1';
-    theme.textContent = name === 'dark' ? 'Light mode' : 'Dark mode';
-  }
-  applyTheme(document.documentElement.dataset.theme);
-  theme.addEventListener('click', () => {
-    const name = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
-    applyTheme(name);
-    try { localStorage.setItem('aderovick-theme',name); } catch {}
-  });
-}
-
 function initializeCommandPalette() {
   const modal = $('#commandModal');
   const input = $('#commandInput');
   function open() {
-    if (modal.open) return;
+    if (document.querySelector('dialog[open]')) return;
     input.value = '';
     renderCommands($('#commandInput')?.value || '');
     modal.showModal();
@@ -279,7 +237,6 @@ function initializePwa() {
 }
 
 function initialize() {
-  initializeNavigation();
   initializeCommandPalette();
   initializeFilters();
   initializeData();

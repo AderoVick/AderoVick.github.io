@@ -58,7 +58,7 @@
       "Python"
     ],
     "websiteUrl": "https://aderovick.github.io/index-insurance-basis-risk/",
-    "appUrl": "",
+    "appUrl": "https://aderovick.github.io/index-insurance-basis-risk/#demo",
     "repoUrl": "https://github.com/AderoVick/index-insurance-basis-risk",
     "updatedAt": "2026-12-24T03:36:07Z",
     "status": "Working paper",
@@ -145,7 +145,7 @@
       "Research"
     ],
     "websiteUrl": "https://aderovick.github.io/reasoning-reliability/",
-    "appUrl": "",
+    "appUrl": "https://aderovick.github.io/reasoning-reliability/#demo",
     "repoUrl": "https://github.com/AderoVick/reasoning-reliability",
     "updatedAt": "2026-12-23T19:57:44Z",
     "status": "Working paper",
@@ -167,7 +167,7 @@
       "Research"
     ],
     "websiteUrl": "https://aderovick.github.io/panel-linkage-uncertainty/",
-    "appUrl": "",
+    "appUrl": "https://aderovick.github.io/panel-linkage-uncertainty/#demo",
     "repoUrl": "https://github.com/AderoVick/panel-linkage-uncertainty",
     "updatedAt": "2026-12-23T19:56:03Z",
     "status": "Working paper",
@@ -176,8 +176,8 @@
   },
   {
     "repo": "AderoVick.github.io",
-    "title": "AderoVick Digital Hub",
-    "summary": "Central platform for live applications, analytical services, client orders and published work.",
+    "title": "AderoVick research and analytics lab",
+    "summary": "Run interactive experiments, explore analytics apps and download research results from Victor Odhiambo Adero.",
     "category": "Platform",
     "language": "JavaScript",
     "topics": [

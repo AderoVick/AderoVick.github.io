@@ -1,0 +1,81 @@
+#briefDialog {
+  width:min(564px,calc(100% - 28px));
+  max-width:none;
+  max-height:90vh;
+  max-height:92dvh;
+  margin:auto;
+  padding:0;
+  color:var(--ink);
+  background:var(--surface);
+  border:1px solid var(--rule);
+  border-radius:16px;
+  font:400 15px/1.5 var(--sans);
+  box-shadow:0 20px 80px #10111530;
+  overflow:auto;
+  overscroll-behavior:contain;
+}
+#briefDialog::backdrop { background:rgba(15,17,20,.5); backdrop-filter:blur(4px) }
+#briefDialog [hidden] { display:none }
+#briefDialog .brief-body { padding:clamp(21px,4vw,36px) }
+#briefDialog .brief-top,
+#briefDialog .brief-actions { display:flex; align-items:center; justify-content:space-between; gap:12px }
+#briefDialog .brief-step { display:flex; align-items:center; gap:10px; font:600 12px/1.2 ui-monospace,monospace; letter-spacing:.095em; text-transform:uppercase }
+#briefDialog .brief-step::before { content:""; width:24px; height:3px; background:var(--orange,#ed4c20) }
+#briefDialog .brief-close { display:grid; place-items:center; width:44px; height:44px; margin:-10px; border-radius:50% }
+#briefDialog .brief-close:hover { background:var(--paper) }
+#briefDialog #briefTitle { margin:14px 0 24px; font:600 clamp(28px,5vw,38px)/1.1 var(--sans); letter-spacing:-.05em; outline:none }
+#briefDialog label { display:block; min-width:0; margin-top:19px; font:560 14px/1.45 var(--sans); letter-spacing:-.015em }
+#briefDialog select,
+#briefDialog textarea {
+  display:block;
+  width:100%;
+  max-width:100%;
+  min-height:46px;
+  padding:10px 12px;
+  margin:7px 0 0;
+  border:1px solid color-mix(in srgb,var(--rule),var(--ink) 17%);
+  border-radius:7px;
+  font:400 15px/1.48 var(--sans);
+  color:var(--ink);
+  background:var(--paper);
+}
+#briefDialog select { cursor:pointer; text-overflow:ellipsis }
+#briefDialog textarea { resize:vertical; overflow-wrap:anywhere }
+#briefDialog textarea::placeholder { color:var(--muted); opacity:.95 }
+#briefDialog :is(textarea,select,button,a):focus-visible { outline:2px solid var(--orange,#ed4c20); outline-offset:2px }
+#briefDialog .brief-pair { display:grid; grid-template-columns:1fr 1fr; gap:14px }
+#briefDialog p, #briefDialog .brief-actions>span { color:var(--muted); font-size:14px; line-height:1.5; overflow-wrap:anywhere }
+#briefDialog strong { color:var(--ink); font-weight:600 }
+#briefDialog #briefPrivacy, #briefDialog .brief-note { font-size:13px; margin-top:7px }
+#briefDialog .brief-actions { flex-wrap:wrap; border-top:1px solid var(--rule); padding-top:19px; margin-top:24px }
+#briefDialog .brief-actions :is(a,button) {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:46px;
+  border-radius:7px;
+  font:600 14px/1.2 var(--sans);
+  letter-spacing:-.015em;
+  text-decoration:none;
+  gap:14px;
+}
+#briefDialog .brief-edit { margin-right:auto; color:var(--muted) }
+#briefDialog .brief-edit:hover { text-decoration:underline; text-underline-offset:4px; color:var(--ink) }
+#briefDialog .brief-copy { padding:0 15px; border:1px solid var(--rule) }
+#briefDialog .brief-copy:hover { border-color:var(--ink) }
+#briefDialog .brief-actions .brief-primary { padding:0 19px; background:var(--ink); color:var(--surface) }
+#briefDialog .brief-primary:hover { background:color-mix(in srgb,var(--ink),var(--surface) 15%) }
+#briefDialog .brief-primary span { font-size:19px; font-weight:400; line-height:1 }
+@media(max-width:550px) {
+  #briefDialog .brief-body { padding:20px }
+  #briefDialog .brief-actions { display:grid; grid-template-columns:1fr 1fr; gap:8px }
+  #briefDialog .brief-actions>span, #briefDialog .brief-primary { grid-column:1/-1 }
+  #briefDialog .brief-edit { margin:0 }
+  #briefDialog .brief-pair { grid-template-columns:1fr; gap:0 }
+  #briefDialog select, #briefDialog textarea { font-size:16px }
+  #briefDialog label { margin-top:14px }
+}
+@media(prefers-reduced-motion:no-preference) {
+  #briefDialog[open] { animation:brief-open .2s ease-out }
+  @keyframes brief-open { from { opacity:0; transform:translateY(8px) } }
+}
