@@ -57,12 +57,13 @@ LIFTSCOPE = {
 HUB_APPS = [RESUME_BUILDER, LIFTSCOPE]
 
 
-def site_config() -> dict[str, Any]:
-    """Read the two settings app.js uses for service buttons from config.js."""
+def workspace_url() -> str:
+    """Match the online consultation links in app.js before JavaScript loads."""
     text = (ROOT / "assets" / "js" / "config.js").read_text(encoding="utf-8")
-    demo = re.search(r"demoMode:\s*(true|false)", text)
-    email = re.search(r"email:\s*['\"]([^'\"]+)['\"]", text)
-    return {"demoMode": bool(demo and demo.group(1) == "true"), "email": email.group(1) if email else ""}
+    workspace = re.search(r'clientWorkspace:\s*"(https://[^"]+/)"', text)
+    if not workspace:
+        raise SystemExit("Missing clientWorkspace in assets/js/config.js")
+    return workspace.group(1)
 
 
 def encode_uri_component(value: str) -> str:
@@ -123,15 +124,9 @@ def project_card(p: dict[str, Any]) -> str:
     ])
 
 
-def service_card(s: dict[str, Any], config: dict[str, Any]) -> str:
+def service_card(s: dict[str, Any], workspace: str) -> str:
     items = "".join(f"<li>{esc(d)}</li>" for d in s.get("deliverables", []))
-    # Mirror app.js renderServices: in demo mode the button opens an email.
-    if config["demoMode"]:
-        href = f'mailto:{config["email"]}?subject={encode_uri_component(s["name"] + " inquiry")}'
-        label = "Email Victor"
-    else:
-        href = f'order.html?service={encode_uri_component(s["id"])}'
-        label = "Order service"
+    href = f'{workspace}?new=1&service={encode_uri_component(s["name"])}'
     return "\n".join([
         '        <details class="service-row">',
         f'          <summary>{esc(s["name"])}<span class="plus"></span></summary>',
@@ -140,7 +135,7 @@ def service_card(s: dict[str, Any], config: dict[str, Any]) -> str:
         f'          <ul class="service-list">{items}</ul>',
         '          <div class="service-price">',
         f'            <span><small>Starting from</small><strong>${s["baseUsd"]:,.0f}</strong></span>',
-        f'            <a class="btn btn-primary btn-sm" href="{esc(href)}">{label}</a>',
+        f'            <a class="btn btn-primary btn-sm" href="{esc(href)}">Request consultation</a>',
         "          </div>",
         "          </div>",
         "        </details>",
@@ -200,8 +195,8 @@ def render_index(projects, services, posts) -> bool:
     apps = json.dumps(HUB_APPS, ensure_ascii=False, indent=2).replace("<", "\\u003c")
     text = replace_block(before, "hub-apps", f'<script id="hubApps" type="application/json">\n{apps}\n</script>')
     text = replace_block(text, "projects", "\n".join(project_card(p) for p in projects))
-    config = site_config()
-    text = replace_block(text, "services", "\n".join(service_card(s, config) for s in services))
+    workspace = workspace_url()
+    text = replace_block(text, "services", "\n".join(service_card(s, workspace) for s in services))
     text = replace_block(text, "posts", "\n".join(post_card(p) for p in posts))
     text = replace_block(text, "projects-ld", projects_ld(projects))
     text = re.sub(r'(<strong id="projectCount">)[^<]*(</strong>)', rf"\g<1>{len(projects)}\g<2>", text)

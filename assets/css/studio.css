@@ -16,6 +16,10 @@
 #mainNav{gap:clamp(21px,2.6vw,46px)}
 #mainNav a{letter-spacing:-.018em;font-weight:510;font-size:14px}
 #mainNav a::after{bottom:1px;height:2px}
+.workspace-link{color:var(--ink);font-weight:550;text-decoration:underline;text-underline-offset:4px}
+.service-price{flex-wrap:wrap;row-gap:12px}
+#mainNav .nav-start{display:none}
+@media(max-width:350px){#mainNav .nav-start{display:block}}
 .tools{gap:17px}
 .tools .solid{font-size:14px;padding:0 19px;min-height:43px;gap:15px}
 .solid,.outline{border-radius:8px;font-weight:570}
@@ -117,6 +121,12 @@ summary{letter-spacing:-.025em}
  .shortcuts{grid-template-columns:repeat(2,1fr)}
  .studyLinks{gap:13px}
  .launch .btn{min-height:46px;padding:0 15px;gap:8px;font-size:14px}
+}
+@media(min-width:941px) and (max-width:1050px){
+ #mainNav{gap:1.55vw}
+ #mainNav a:first-child{display:none}
+ .bar{gap:10px}
+ .tools{gap:8px}
 }
 @media(max-width:940px){
  #mainNav{gap:0}#mainNav a{font-size:16px}

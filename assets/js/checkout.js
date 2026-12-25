@@ -57,12 +57,12 @@ async function submit(event) {
     const result = await callApi(endpoint, payload);
     if (result.url) location.href = result.url;
     else if (result.approvalUrl) location.href = result.approvalUrl;
-    else if (method === 'mpesa') showMessage('The M-Pesa prompt was sent. Complete it on your phone, then check the client portal.', 'success');
+    else if (method === 'mpesa') showMessage('The M-Pesa prompt was sent. Complete it on your phone and check your payment confirmation.', 'success');
     else showMessage('Payment request created successfully.', 'success');
   } catch (error) {
     showMessage(error.message, 'error');
   } finally {
-    button.disabled = false; button.textContent = 'Continue securely';
+    button.disabled = false; button.textContent = config.demoMode ? 'Preview checkout' : 'Continue securely';
   }
 }
 

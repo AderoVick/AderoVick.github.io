@@ -1,5 +1,7 @@
 import './navigation.js';
 const config = window.ADEROVICK_CONFIG;
+const consultation = config.clientWorkspace + '?new=1';
+const serviceLink = service => consultation + '&service=' + encodeURIComponent(service.name);
 // scripts/prerender.py embeds local apps so search works before the catalogue loads.
 const hubApps = JSON.parse(document.getElementById('hubApps')?.textContent || '[]');
 const state = { projects: hubApps, services: [], posts: [], projectFilter: 'all', search: '' };
@@ -100,7 +102,7 @@ function renderServices() {
       <ul class="service-list">${service.deliverables.map(item => `<li>${escapeHtml(item)}</li>`).join('')}</ul>
       <div class="service-price">
         <span><small>Starting from</small><strong>${currency(service.baseUsd)}</strong></span>
-        <a class="btn btn-primary btn-sm" href="${config.demoMode ? 'mailto:' + config.email + '?subject=' + encodeURIComponent(service.name + ' inquiry') : 'order.html?service=' + encodeURIComponent(service.id)}">${config.demoMode ? 'Prepare a brief' : 'Order service'}</a>
+        <a class="btn btn-primary btn-sm" href="${escapeHtml(serviceLink(service))}">Request consultation</a>
       </div>
       </div>
     </details>
@@ -122,7 +124,8 @@ function renderPosts() {
 
 function commandItems() {
   const staticItems = [
-    {title:'Start a project',subtitle:'Prepare a consultation brief',url:'#brief',icon:'↗'},
+    { title: 'Start a project', subtitle: 'Request a consultation', url: consultation, icon: '↗' },
+    { title: 'Client workspace', subtitle: 'Sign in to track projects and share files', keywords: 'portal documents requests status updates login', url: config.clientWorkspace, icon: 'CW' },
     { title: 'Interactive experiments', subtitle: 'Research and interactive tools', url: '#work', icon: '01' },
     { title: 'All projects', subtitle: 'Browse the project directory', url: '#apps', icon: '02' },
     { title: 'Research consulting', subtitle: 'Survey design, statistical analysis and dashboards', url: 'research-consulting/', icon: 'RC' },
@@ -130,9 +133,7 @@ function commandItems() {
     { title: 'Research and publications', subtitle: 'Working papers, a journal article and guides', url: 'research/', icon: 'RP' },
     { title: 'Survey response rates', subtitle: 'Interactive guide to weighting', url: 'guides/survey-response-rates/', icon: '01' },
     ...hubApps.map(app => ({ title: app.title, subtitle: app.category, keywords: [app.summary, ...app.topics].join(' '), url: app.appUrl, icon: 'AP' })),
-    { title: config.demoMode ? 'Preview an order' : 'Place a new order', subtitle: config.demoMode ? 'Demo requests stay in this browser' : 'Submit a project request and receive a tracking code', url: 'order.html', icon: '02' },
-    { title: 'Track an order', subtitle: 'Open the client portal', url: 'portal.html', icon: 'CP' },
-    { title: 'Open checkout', subtitle: 'M-Pesa, PayPal, Stripe or crypto invoice', url: 'checkout.html', icon: '$' },
+    { title: 'Email a brief', subtitle: 'Prepare a message without signing in', url: '#brief', icon: '@' },
     { title: 'Contact Victor', subtitle: config.email, url: `mailto:${config.email}`, icon: '@' }
   ];
   const projectItems = state.projects.flatMap(project => {
@@ -141,7 +142,7 @@ function commandItems() {
     if (!target) return [];
     return [{ title: project.title, subtitle: project.category || 'Project', keywords: [project.summary, ...(project.topics || [])].join(' '), url: target, icon: 'AP', external: true }];
   });
-  const serviceItems = state.services.map(service => ({ title: service.name, subtitle: service.summary, url: config.demoMode ? 'research-consulting/#brief' : `order.html?service=${encodeURIComponent(service.id)}`, icon: 'SV' }));
+  const serviceItems = state.services.map(service => ({ title: service.name, subtitle: service.summary, url: serviceLink(service), icon: 'SV' }));
   return [...staticItems, ...projectItems, ...serviceItems];
 }
 

@@ -12,7 +12,6 @@ function initBrief(dialog) {
     ['AI Model Evaluation', 'How often does our model give a correct answer for the wrong reason?'],
     ['Analytical Web Tool', 'We want an interactive calculator for comparing insurance payouts.']
   ]);
-  document.querySelectorAll(services + ' a[href^="mailto:"]').forEach(a => a.textContent = 'Prepare a brief');
   dialog.innerHTML = `
     <div class="brief-body">
       <div class="brief-top">
@@ -81,7 +80,7 @@ function initBrief(dialog) {
     form.hidden = isReview;
     review.hidden = !isReview;
     status.textContent = '';
-    title.textContent = isReview ? 'Review your brief' : 'Start a project';
+    title.textContent = isReview ? 'Review your brief' : 'Draft an email brief';
     find('.brief-step').textContent = isReview ? 'Step 2 of 2' : 'Step 1 of 2';
     dialog.scrollTop = 0;
     if (dialog.open) title.focus({ preventScroll: true });
@@ -154,7 +153,7 @@ function initBrief(dialog) {
   });
   document.addEventListener('click', event => {
     if (event.defaultPrevented || event.button || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-    const trigger = event.target.closest('[data-brief], a[href="#brief"], ' + services + ' a[href^="mailto:"]');
+    const trigger = event.target.closest('[data-brief], a[href="#brief"]');
     if (!trigger) return;
     event.preventDefault();
     openBrief(trigger.dataset.brief?.trim() || trigger.closest('.service-row')?.querySelector('summary')?.textContent.trim());

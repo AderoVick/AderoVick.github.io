@@ -1,4 +1,4 @@
-const CACHE = 'aderovick-hub-v4';
+const CACHE = 'aderovick-hub-v5';
 const ASSETS = ['./','index.html','order.html','portal.html','checkout.html','assets/css/styles.css','assets/js/config.js','assets/js/app.js','data/projects.json','data/services.json','data/posts.json','assets/icons/favicon.svg','assets/icons/ridge.svg','assets/css/home.css','portfolio/fonts/inter.woff2','assets/fonts/newsreader-normal-400.woff2','assets/fonts/newsreader-italic-400.woff2','research/','assets/css/studio.css','assets/css/research.css','assets/css/brief.css','assets/css/experiment.css','assets/js/navigation.js','assets/js/study-art.js','assets/js/surface.js','assets/js/research.js','assets/js/brief.js','assets/js/experiment.js','data/research/index.json','data/research/privacy.csv','data/research/insurance.csv','data/research/mules.csv','data/research/reasoning.csv','data/research/linkage.csv'];
 self.addEventListener('install', event => event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS))));
 self.addEventListener('activate', event => event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(key => key.startsWith('aderovick-hub-') && key !== CACHE).map(key => caches.delete(key))))));
@@ -6,6 +6,8 @@ self.addEventListener('fetch', event => {
   const request = event.request;
   const url = new URL(request.url);
   if (request.method !== 'GET' || url.origin !== location.origin || url.pathname.startsWith('/api/')) return;
+  // Do not persist legacy order details in browser cache keys.
+  if (url.search && /^\/(?:order|portal|checkout|success)\.html$/.test(url.pathname)) return;
   event.respondWith((async () => {
     const cache = await caches.open(CACHE);
     try {
