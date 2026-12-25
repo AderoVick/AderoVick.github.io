@@ -31,7 +31,9 @@ const projects = [
   'synthetic-microdata-privacy/', 'synthetic-microdata-privacy/paper.html',
   'synthetic-microdata-privacy/paper.pdf', 'synthetic-microdata-privacy/brief.html',
   'small-area-nowcasting/', 'small-area-nowcasting/paper.html',
-  'small-area-nowcasting/paper.pdf', 'small-area-nowcasting/brief.html'
+  'small-area-nowcasting/paper.pdf', 'small-area-nowcasting/brief.html',
+  'ai-datacenter-energy/', 'ai-datacenter-energy/paper.html',
+  'ai-datacenter-energy/paper.pdf', 'ai-datacenter-energy/brief.html'
 ];
 const home = read('index.html');
 const urls = [...pages, ...projects].map(route => base + route);

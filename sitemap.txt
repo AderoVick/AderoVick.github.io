@@ -39,3 +39,7 @@ https://aderovick.github.io/small-area-nowcasting/
 https://aderovick.github.io/small-area-nowcasting/paper.html
 https://aderovick.github.io/small-area-nowcasting/paper.pdf
 https://aderovick.github.io/small-area-nowcasting/brief.html
+https://aderovick.github.io/ai-datacenter-energy/
+https://aderovick.github.io/ai-datacenter-energy/paper.html
+https://aderovick.github.io/ai-datacenter-energy/paper.pdf
+https://aderovick.github.io/ai-datacenter-energy/brief.html

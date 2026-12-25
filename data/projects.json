@@ -1,5 +1,27 @@
 [
   {
+    "repo": "ai-datacenter-energy",
+    "title": "Same Work, Less Carbon",
+    "summary": "Time AI training jobs and cap accelerator power to cut emissions and electricity cost per unit of work, with stochastic model predictive control. Compare six ways to verify the saving on simulated facilities.",
+    "category": "Research",
+    "language": "Python",
+    "topics": [
+      "Data Centres",
+      "Carbon-Aware Computing",
+      "Model Predictive Control",
+      "Stochastic Programming",
+      "Causal Inference",
+      "Python"
+    ],
+    "websiteUrl": "https://aderovick.github.io/ai-datacenter-energy/",
+    "appUrl": "https://aderovick.github.io/ai-datacenter-energy/#demo",
+    "repoUrl": "https://github.com/AderoVick/ai-datacenter-energy",
+    "updatedAt": "2026-12-25T15:29:01Z",
+    "status": "Working paper",
+    "featured": true,
+    "stars": 0
+  },
+  {
     "repo": "small-area-nowcasting",
     "title": "Between the Surveys",
     "summary": "Nowcast monthly poverty and unemployment for every district from surveys and mobile-money, job-search and satellite signals. Compare six methods on simulated droughts, plant closures and signal breaks.",
