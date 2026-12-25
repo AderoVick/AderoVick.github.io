@@ -2,8 +2,8 @@
   "pub-nowcast": {
     "file": "nowcast.csv",
     "label": "Nowcast accuracy",
-    "source": "https://github.com/AderoVick/small-area-nowcasting/blob/e7f0936a82e6fdaf1b5c61e29453748fef98918e/results/summary_cells.csv",
-    "reproduce": "https://github.com/AderoVick/small-area-nowcasting/blob/e7f0936a82e6fdaf1b5c61e29453748fef98918e/README.md#reproduce",
+    "source": "https://github.com/AderoVick/small-area-nowcasting/blob/e3f0adc87bafff0be0bfa2c53e10c7666f3756d1/results/summary_cells.csv",
+    "reproduce": "https://github.com/AderoVick/small-area-nowcasting/blob/e3f0adc87bafff0be0bfa2c53e10c7666f3756d1/README.md#reproduce",
     "description": "Accuracy, bias, 90% interval coverage and width by method, indicator, kind of month and simulated scenario."
   },
   "pub-privacy": {
