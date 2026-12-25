@@ -35,3 +35,7 @@ https://aderovick.github.io/synthetic-microdata-privacy/
 https://aderovick.github.io/synthetic-microdata-privacy/paper.html
 https://aderovick.github.io/synthetic-microdata-privacy/paper.pdf
 https://aderovick.github.io/synthetic-microdata-privacy/brief.html
+https://aderovick.github.io/small-area-nowcasting/
+https://aderovick.github.io/small-area-nowcasting/paper.html
+https://aderovick.github.io/small-area-nowcasting/paper.pdf
+https://aderovick.github.io/small-area-nowcasting/brief.html

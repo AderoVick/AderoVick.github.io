@@ -29,7 +29,9 @@ const projects = [
   'index-insurance-basis-risk/', 'index-insurance-basis-risk/paper.html',
   'index-insurance-basis-risk/paper.pdf', 'index-insurance-basis-risk/brief.html',
   'synthetic-microdata-privacy/', 'synthetic-microdata-privacy/paper.html',
-  'synthetic-microdata-privacy/paper.pdf', 'synthetic-microdata-privacy/brief.html'
+  'synthetic-microdata-privacy/paper.pdf', 'synthetic-microdata-privacy/brief.html',
+  'small-area-nowcasting/', 'small-area-nowcasting/paper.html',
+  'small-area-nowcasting/paper.pdf', 'small-area-nowcasting/brief.html'
 ];
 const home = read('index.html');
 const urls = [...pages, ...projects].map(route => base + route);

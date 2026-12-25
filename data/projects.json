@@ -1,5 +1,27 @@
 [
   {
+    "repo": "small-area-nowcasting",
+    "title": "Between the Surveys",
+    "summary": "Nowcast monthly poverty and unemployment for every district from surveys and mobile-money, job-search and satellite signals. Compare six methods on simulated droughts, plant closures and signal breaks.",
+    "category": "Research",
+    "language": "Python",
+    "topics": [
+      "Small Area Estimation",
+      "Nowcasting",
+      "State-Space Models",
+      "Official Statistics",
+      "Poverty Mapping",
+      "Python"
+    ],
+    "websiteUrl": "https://aderovick.github.io/small-area-nowcasting/",
+    "appUrl": "https://aderovick.github.io/small-area-nowcasting/#demo",
+    "repoUrl": "https://github.com/AderoVick/small-area-nowcasting",
+    "updatedAt": "2026-12-25T11:48:18Z",
+    "status": "Working paper",
+    "featured": true,
+    "stars": 0
+  },
+  {
     "repo": "synthetic-microdata-privacy",
     "title": "Safe to Share, Still True",
     "summary": "Explore how differential privacy affects survey estimates. Compare interval coverage, precision and disclosure risk across synthetic data methods.",

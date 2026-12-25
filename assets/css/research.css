@@ -34,6 +34,7 @@ kbd{font:11px/1.5 var(--mono);border:1px solid var(--rule);padding:3px 6px;borde
 .plate-callbacks{background:#fae3e4;color:#ad5234}
 .plate-fpe{background:#fff2cb;color:#a65d18}
 .plate-response{background:#dbeafa;color:#3254a1}
+.plate-nowcast{background:#dcefe4;color:#2d6a4f}
 .pub-kind{font:550 12px/1.55 var(--mono);text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
 .pub h3{font-size:clamp(23px,2vw,33px);line-height:1.2;letter-spacing:-.043em;max-width:53ch;font-weight:590;margin:10px 0}
 .pub-meta{font-size:14px;line-height:1.55;color:var(--muted)}
