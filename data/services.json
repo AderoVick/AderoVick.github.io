@@ -1,79 +1,34 @@
 [
   {
-    "id": "research-survey",
-    "name": "Research & Survey Support",
-    "category": "Research",
-    "summary": "Questionnaires, sampling support, codebooks, data-management plans and fieldwork quality checks.",
-    "baseUsd": 120,
-    "deliveryDays": 5,
-    "icon": "clipboard",
-    "deliverables": ["Research-ready instrument", "Codebook or data plan", "Quality checklist"],
-    "popular": true
-  },
-  {
-    "id": "data-cleaning",
-    "name": "Data Cleaning & Validation",
-    "category": "Data",
-    "summary": "Reproducible cleaning, missing-data review, recoding, anomaly checks and validation reporting.",
+    "id": "data-quality-audit",
+    "name": "Data quality audit",
+    "stage": "Your data is collected",
+    "summary": "I check your survey export for duplicates, impossible values, missing-value codes, interviewer patterns and weighting problems, fix what can be fixed and document every change.",
+    "deliverables": ["Clean dataset", "Cleaning log and script you can rerun", "Data quality report"],
     "baseUsd": 90,
     "deliveryDays": 3,
-    "icon": "sparkles",
-    "deliverables": ["Clean dataset", "Cleaning log", "Validation summary"],
-    "popular": true
+    "cta": "Request an audit",
+    "tryUrl": "survey-data-check/",
+    "tryLabel": "Try the free check first"
   },
   {
-    "id": "statistical-analysis",
-    "name": "Statistical Analysis",
-    "category": "Analytics",
-    "summary": "Descriptive, inferential, regression and time-series analysis aligned to the research question.",
+    "id": "survey-design-review",
+    "name": "Survey design and sampling review",
+    "stage": "Before fieldwork",
+    "summary": "I review your questionnaire, skip logic and sampling plan so the survey reaches the people it needs to represent and supports the comparisons you plan to make.",
+    "deliverables": ["Sampling plan or review", "Questionnaire and skip-logic notes", "Codebook and fieldwork quality checklist"],
+    "baseUsd": 120,
+    "deliveryDays": 5,
+    "cta": "Request a review"
+  },
+  {
+    "id": "analysis-report",
+    "name": "Analysis and report",
+    "stage": "Ready to report",
+    "summary": "Descriptive, regression or time-series analysis aligned with your research question, with tables, figures and a plain-language interpretation. Dashboards on request.",
+    "deliverables": ["Analysis scripts you can rerun", "Tables and figures", "Written interpretation of findings and limits"],
     "baseUsd": 180,
     "deliveryDays": 7,
-    "icon": "chart",
-    "deliverables": ["Analysis output", "Interpretation", "Tables and figures"],
-    "popular": true
-  },
-  {
-    "id": "dashboard-reporting",
-    "name": "Dashboards & Reporting",
-    "category": "Analytics",
-    "summary": "Interactive dashboards, clear visualisations and decision-focused reports for stakeholders.",
-    "baseUsd": 250,
-    "deliveryDays": 10,
-    "icon": "dashboard",
-    "deliverables": ["Interactive dashboard", "Documentation", "Export-ready report"],
-    "popular": false
-  },
-  {
-    "id": "ai-evaluation",
-    "name": "AI Model Evaluation",
-    "category": "AI",
-    "summary": "Rubric-based model-output review, dataset auditing, factuality checks and quality assurance.",
-    "baseUsd": 140,
-    "deliveryDays": 5,
-    "icon": "brain",
-    "deliverables": ["Evaluation rubric", "Scored outputs", "Findings and recommendations"],
-    "popular": false
-  },
-  {
-    "id": "analytical-web-tool",
-    "name": "Analytical Web Tool",
-    "category": "Development",
-    "summary": "A lightweight Streamlit, Python or JavaScript application for a focused analytical workflow.",
-    "baseUsd": 450,
-    "deliveryDays": 14,
-    "icon": "code",
-    "deliverables": ["Working application", "Source code", "Deployment guide"],
-    "popular": false
-  },
-  {
-    "id": "consultation",
-    "name": "Project Consultation",
-    "category": "Consulting",
-    "summary": "A structured session to clarify your question, data, method, risks, timeline and next steps.",
-    "baseUsd": 35,
-    "deliveryDays": 1,
-    "icon": "message",
-    "deliverables": ["45-minute session", "Action plan", "Follow-up notes"],
-    "popular": false
+    "cta": "Request analysis"
   }
 ]

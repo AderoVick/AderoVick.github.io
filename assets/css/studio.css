@@ -17,7 +17,6 @@
 #mainNav a{letter-spacing:-.018em;font-weight:510;font-size:14px}
 #mainNav a::after{bottom:1px;height:2px}
 .workspace-link{color:var(--ink);font-weight:550;text-decoration:underline;text-underline-offset:4px}
-.service-price{flex-wrap:wrap;row-gap:12px}
 #mainNav .nav-start{display:none}
 @media(max-width:350px){#mainNav .nav-start{display:block}}
 .tools{gap:17px}
@@ -39,6 +38,8 @@ h1 em,.contact-grid em,.hub-intro em{font-family:var(--serif);font-weight:400;co
 .launch .btn{padding-inline:21px;min-height:50px;font-size:15px;gap:14px}
 .launch .outline{border:1px solid color-mix(in srgb,var(--ink) 23%,transparent);gap:10px}
 .outline:hover{border-color:currentColor}
+.launch-note{display:flex;align-items:center;gap:8px;margin-top:16px;font-size:13.5px;line-height:1.5;color:var(--muted);letter-spacing:-.01em}
+.launch-note svg{color:var(--orange)}
 .model{width:100%;min-width:0;position:relative}
 .stage>.model{width:105%;margin:-4% -3% -3% -2%}
 .chart-space{aspect-ratio:1.55;position:relative;isolation:isolate}
@@ -109,7 +110,7 @@ h2{font-size:clamp(32px,2.85vw,49px);letter-spacing:-.052em}
 #apps{margin-top:24px}
 .guide{background:#242c32}
 #platform p{margin-top:20px}
-#platform .email{margin-top:16px;font-size:clamp(18px,1.55vw,24px)}
+.contact-alt{list-style:none;padding:0;margin:18px 0 22px;display:grid;gap:8px;font-size:15px;line-height:1.55;color:var(--muted)}
 .guide h3{letter-spacing:-.05em}
 summary{letter-spacing:-.025em}
 @media(max-width:1150px){
@@ -136,6 +137,7 @@ summary{letter-spacing:-.025em}
  .signature{font-size:11px}
  .launch{gap:8px}
  .launch .btn{padding:0 12px;min-height:44px;font-size:13px}
+ .launch-note{font-size:12.5px;margin-top:12px}
  .modelbar #modelTitle,.modelbar .divider{display:none}
  .handleHint{font-size:10px;bottom:1%;right:1%}
  .densityTag{font-size:10px}
@@ -149,11 +151,7 @@ summary{letter-spacing:-.025em}
 @media(max-width:740px){
  :root{--nav:66px;--gutter:5.5vw}
  .split,.reading,.contact-grid{grid-template-columns:minmax(0,1fr);gap:32px}
- #platform .email{overflow-wrap:anywhere;gap:8px;font-size:clamp(15px,4.4vw,19px)}
- #platform .email svg{width:17px}
  #platform .solid{padding-inline:15px;gap:10px}
- .service-price{gap:12px;flex-wrap:wrap}
- .service-row summary{gap:12px;font-size:18px}
  .library summary,#resources summary{font-size:17px}
  .brand{font-size:21px;gap:6px}.brand svg{width:31px}
  .tools{gap:9px}.tools .solid{padding:0 14px;min-height:38px;font-size:13px;gap:7px}

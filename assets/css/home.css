@@ -60,7 +60,7 @@ a:hover .down{transform:translateY(3px) rotate(135deg)}
 .kicker{display:flex;align-items:center;gap:14px}
 .kicker::before{content:"";width:33px;height:2px;background:var(--orange)}
 h1,h2,.guide h3{font-family:var(--serif);font-weight:400;letter-spacing:-.044em;line-height:1.04;text-wrap:balance}
-.service-intro>p:not(.kicker),#platform>p,.guide>p:not(.kicker){font-size:clamp(16px,1.26vw,20px);line-height:1.64;color:var(--muted);letter-spacing:-.013em;text-wrap:pretty}
+#platform>p,.guide>p:not(.kicker){font-size:clamp(16px,1.26vw,20px);line-height:1.64;color:var(--muted);letter-spacing:-.013em;text-wrap:pretty}
 .text-link{color:var(--green);font-weight:600}
 .band{padding-block:clamp(60px,5.7vw,96px)}
 #work{padding-top:clamp(44px,4vw,73px)}
@@ -95,17 +95,28 @@ details[open]>summary .plus::after{transform:none}
 .empty-state{padding:22px 10px;line-height:1.65}
 .services{background:var(--light)}
 .split,.reading,.contact-grid{display:grid;grid-template-columns:38fr 55fr;gap:9%}
-.service-intro{align-self:start}
-.service-intro h2{margin:24px 0 18px}
-.service-intro .text-link,.guide .text-link{margin-top:26px}
-.service-grid{border-top:1px solid var(--rule)}
-.service-grid details{border-top:0}
-.service-card{padding:0 0 24px}
-.service-card p{margin-top:0}
-.service-list{padding-left:20px}
-.service-price{gap:24px;justify-content:space-between;margin-top:20px;font-size:15px}
-.service-price small{margin-right:8px;font-size:14px}
-.service-price strong{font-weight:610}
+.guide .text-link{margin-top:26px}
+/* Service packages: rendered by app.js and scripts/prerender.py */
+.package-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:end;gap:20px 8%;margin-bottom:clamp(28px,3vw,46px)}
+.package-head h2{margin-top:22px}
+.package-head>p{font-size:clamp(16px,1.2vw,19px);line-height:1.6;color:var(--muted);letter-spacing:-.013em;max-width:31em;text-wrap:pretty}
+.packages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,1.5vw,24px)}
+.package{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--rule);border-radius:12px;padding:clamp(22px,2vw,32px)}
+.package-stage{display:flex;align-items:center;gap:9px;font:600 11px/1.5 var(--mono,monospace);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.package-stage::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--orange);flex:none}
+.package h3{font-size:clamp(21px,1.65vw,27px);font-weight:620;letter-spacing:-.045em;line-height:1.18;margin:14px 0 10px;text-wrap:balance}
+.package>p:not(.package-stage){font-size:15px;line-height:1.6;color:var(--muted);letter-spacing:-.01em}
+.package-list{list-style:none;padding:0;margin:20px 0 24px;display:grid;gap:10px;font-size:14.5px;line-height:1.45}
+.package-list li{display:flex;gap:11px}
+.package-list li::before{content:"";flex:none;width:10px;height:5px;margin:5px 1px 0;border:solid var(--orange);border-width:0 0 1.8px 1.8px;transform:rotate(-45deg)}
+.package-terms{display:flex;flex-wrap:wrap;gap:12px 32px;margin:auto 0 0;padding-top:18px;border-top:1px solid var(--rule)}
+.package-terms dt{font-size:12.5px;color:var(--muted)}
+.package-terms dd{margin:3px 0 0;font-size:20px;font-weight:620;letter-spacing:-.035em}
+.package-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:20px}
+.package-actions .solid{min-height:46px;padding:0 18px;font-size:14.5px}
+.package-actions .text-link{font-size:14px;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.package-more{margin-top:clamp(22px,2.2vw,32px);font-size:15px;line-height:1.65;color:var(--muted);max-width:62em}
+.package-more a{color:var(--ink);font-weight:550;text-decoration:underline;text-underline-offset:4px}
 .reading{gap:6%;margin-top:35px}
 .guide{overflow:hidden;background:#11453f;padding:clamp(26px,3vw,46px);border-radius:10px;align-self:start}
 .guide,.guide .kicker,.guide a.text-link,.guide a.text-link:hover{color:#fffaf1}
@@ -183,6 +194,8 @@ details[open]>summary .plus::after{transform:none}
   .foot-grid .brand{font-size:21px}
   .foot-grid .brand svg{width:34px}
   .reading{grid-template-columns:43fr 57fr;gap:5%}
+  .package-head,.packages{grid-template-columns:minmax(0,1fr)}
+  .package>p:not(.package-stage){max-width:42em}
 }
 @media(max-width:740px){
   :root{--gutter:6vw;--nav:68px}
@@ -208,8 +221,6 @@ details[open]>summary .plus::after{transform:none}
   .search-field{width:100%;font-size:16px}
   .project-card{grid-template-columns:1fr;gap:10px}
   .project-actions{grid-column:auto;margin-top:5px}
-  .service-intro h2{margin:20px 0 12px}
-  .service-intro .text-link{margin-top:18px}
   .reading{margin-top:26px}
   .guide{padding:30px}
   .guide h3{font-size:36px;margin-top:24px}

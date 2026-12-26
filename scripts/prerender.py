@@ -21,7 +21,6 @@ import re
 from datetime import datetime
 from pathlib import Path
 from typing import Any
-from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA_DIR = ROOT / "data"
@@ -55,20 +54,6 @@ LIFTSCOPE = {
 }
 
 HUB_APPS = [RESUME_BUILDER, LIFTSCOPE]
-
-
-def workspace_url() -> str:
-    """Match the online consultation links in app.js before JavaScript loads."""
-    text = (ROOT / "assets" / "js" / "config.js").read_text(encoding="utf-8")
-    workspace = re.search(r'clientWorkspace:\s*"(https://[^"]+/)"', text)
-    if not workspace:
-        raise SystemExit("Missing clientWorkspace in assets/js/config.js")
-    return workspace.group(1)
-
-
-def encode_uri_component(value: str) -> str:
-    """Python equivalent of JavaScript encodeURIComponent."""
-    return quote(value, safe="-_.!~*'()")
 
 
 def esc(value: Any) -> str:
@@ -126,21 +111,24 @@ def project_card(p: dict[str, Any]) -> str:
     ])
 
 
-def service_card(s: dict[str, Any], workspace: str) -> str:
+def service_card(s: dict[str, Any]) -> str:
+    """Match renderServices in app.js. The button opens the email brief with this package selected."""
     items = "".join(f"<li>{esc(d)}</li>" for d in s.get("deliverables", []))
-    href = f'{workspace}?new=1&service={encode_uri_component(s["name"])}'
+    days = int(s["deliveryDays"])
+    actions = f'<a class="btn solid" href="#contact" data-brief="{esc(s["name"])}">{esc(s["cta"])}</a>'
+    if s.get("tryUrl"):
+        actions += f'<a class="text-link" href="{esc(s["tryUrl"])}">{esc(s["tryLabel"])}</a>'
     return "\n".join([
-        '        <details class="service-row">',
-        f'          <summary>{esc(s["name"])}<span class="plus"></span></summary>',
-        '          <div class="service-card">',
+        f'        <article class="package" data-service="{esc(s["name"])}">',
+        f'          <p class="package-stage">{esc(s["stage"])}</p>',
+        f'          <h3>{esc(s["name"])}</h3>',
         f'          <p>{esc(s["summary"])}</p>',
-        f'          <ul class="service-list">{items}</ul>',
-        '          <div class="service-price">',
-        f'            <span><small>Starting from</small><strong>${s["baseUsd"]:,.0f}</strong></span>',
-        f'            <a class="btn btn-primary btn-sm" href="{esc(href)}">Request consultation</a>',
-        "          </div>",
-        "          </div>",
-        "        </details>",
+        f'          <ul class="package-list">{items}</ul>',
+        '          <dl class="package-terms">'
+        f'<div><dt>Starting from</dt><dd>${s["baseUsd"]:,.0f}</dd></div>'
+        f'<div><dt>Delivery</dt><dd>From {days} {"day" if days == 1 else "days"}</dd></div></dl>',
+        f'          <div class="package-actions">{actions}</div>',
+        "        </article>",
     ])
 
 
@@ -197,8 +185,7 @@ def render_index(projects, services, posts) -> bool:
     apps = json.dumps(HUB_APPS, ensure_ascii=False, indent=2).replace("<", "\\u003c")
     text = replace_block(before, "hub-apps", f'<script id="hubApps" type="application/json">\n{apps}\n</script>')
     text = replace_block(text, "projects", "\n".join(project_card(p) for p in projects))
-    workspace = workspace_url()
-    text = replace_block(text, "services", "\n".join(service_card(s, workspace) for s in services))
+    text = replace_block(text, "services", "\n".join(service_card(s) for s in services))
     text = replace_block(text, "posts", "\n".join(post_card(p) for p in posts))
     text = replace_block(text, "projects-ld", projects_ld(projects))
     text = re.sub(r'(<strong id="projectCount">)[^<]*(</strong>)', rf"\g<1>{len(projects)}\g<2>", text)

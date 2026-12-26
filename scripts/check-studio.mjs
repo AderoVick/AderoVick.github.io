@@ -33,25 +33,27 @@ for (const [id, details] of Object.entries(data)) {
   assert(cache.includes('data/research/'+details.file),'Missing cached CSV '+id);
 }
 console.log('Verified both pages, three experiments and '+Object.keys(data).length+' research downloads.');
-// Keep the static site, search actions and former demo URLs on the same host.
+// New projects start with an email brief (no sign-in); the workspace stays for existing clients.
 const workspace=read('assets/js/config.js').match(/clientWorkspace:\s*"(https:\/\/[^"]+\/)"/)?.[1];
 assert(workspace && new URL(workspace).origin+'/' === workspace,'Expected an HTTPS workspace origin');
 const consultation=workspace+'?new=1';
-for(const source of [home,research]){
+for(const [source,base] of [[home,''],[research,'../']]){
   const mast=source.split('<header class="mast">')[1].split('</header>')[0];
   assert(mast.includes('href="'+workspace+'">Client workspace</a>'),'Missing workspace navigation');
-  assert(mast.includes('href="'+consultation+'" class="btn solid">Start a project'),'Missing consultation action');
-  assert(!mast.includes('data-brief'),'Primary action must not open the email-only dialog');
+  assert(mast.includes('href="'+base+'#contact" class="btn solid" data-brief>Start a project'),'Start a project must open the brief');
+  assert(!mast.includes(consultation),'Start a project must not require a sign-in');
+  assert(source.includes('<dialog id="briefDialog"') && source.includes('assets/js/brief.js'),'Missing brief dialog');
 }
-assert(home.includes('data-brief>Draft a brief'),'Missing email option');
+assert(home.includes('class="btn solid" data-brief>Send a project brief'),'Missing brief in the contact section');
 const services=JSON.parse(read('data/services.json'));
+assert.equal(services.length,3,'Expected three service packages');
 for(const service of services){
-  const link=consultation+'&amp;service='+encodeURIComponent(service.name);
-  assert(home.includes('href="'+link+'"'),'Missing consultation link for '+service.name);
+  assert(home.includes('data-service="'+service.name+'"') && home.includes('data-brief="'+service.name+'"'),'Missing package '+service.name);
+  assert(Number.isFinite(service.baseUsd) && Number.isInteger(service.deliveryDays),'Missing price or delivery time for '+service.name);
 }
 for(const [page,destination] of [['portal.html',workspace],['order.html',consultation]]){
   const redirect=read(page);
   assert(redirect.includes('content="0;url='+destination+'"') && redirect.includes('href="'+destination+'"'),'Invalid workspace redirect on '+page);
   assert(redirect.includes('content="no-referrer"') && redirect.includes('content="noindex"') && !redirect.includes('<script'),'Invalid legacy page policy');
 }
-console.log('Verified client workspace links, both redirects and '+services.length+' service requests.');
+console.log('Verified the project brief, client workspace links, both redirects and '+services.length+' service packages.');

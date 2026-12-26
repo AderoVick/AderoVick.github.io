@@ -2,15 +2,16 @@
 function initBrief(dialog) {
   if (!dialog?.showModal || dialog.dataset.ready) return;
   const address = window.ADEROVICK_CONFIG?.email || 'bornfacevictor@gmail.com';
-  const services = ':is(#services, #serviceGrid) .service-row';
+  const services = '#serviceGrid [data-service]';
   const general = 'Project Consultation';
+  // The three packages come first; the other services are available on request.
   const examples = new Map([
-    ['Research & Survey Support', 'We need a sampling plan to compare employment rates in six counties.'],
-    ['Data Cleaning & Validation', 'We need to check for duplicate records across three survey rounds.'],
-    ['Statistical Analysis', 'Did our training programme improve employment outcomes after six months?'],
-    ['Dashboards & Reporting', 'Our field managers need a weekly dashboard showing which sites need support.'],
-    ['AI Model Evaluation', 'How often does our model give a correct answer for the wrong reason?'],
-    ['Analytical Web Tool', 'We want an interactive calculator for comparing insurance payouts.']
+    ['Data quality audit', 'We need to check our household survey for duplicates and impossible values before analysis.'],
+    ['Survey design and sampling review', 'We need a sampling plan to compare employment rates in six counties.'],
+    ['Analysis and report', 'Did our training programme improve employment outcomes after six months?'],
+    ['Dashboards and reporting', 'Our field managers need a weekly dashboard showing which sites need support.'],
+    ['AI model evaluation', 'How often does our model give a correct answer for the wrong reason?'],
+    ['Analytical web tool', 'We want an interactive calculator for comparing insurance payouts.']
   ]);
   dialog.innerHTML = `
     <div class="brief-body">
@@ -93,9 +94,8 @@ function initBrief(dialog) {
   function openBrief(preset) {
     if (dialog.open) return;
     // Read the current catalogue, including services rendered after this module loads.
-    const names = new Set([general]);
-    if (!document.querySelector(services)) examples.forEach((_, name) => names.add(name));
-    document.querySelectorAll(services + ' summary').forEach(row => names.add(row.textContent.trim()));
+    const names = new Set([general, ...examples.keys()]);
+    document.querySelectorAll(services).forEach(card => names.add(card.dataset.service));
     const selected = preset || service.value || general;
     names.add(selected);
     service.replaceChildren(...Array.from(names, name => new Option(name, name)));
@@ -118,7 +118,7 @@ function initBrief(dialog) {
     const subject = 'Project enquiry — ' + service.value;
     const request = service.value === general
       ? 'I’d like to arrange a project consultation.'
-      : `I’m interested in your ${service.value} service.`;
+      : `I’m interested in this service: ${service.value}.`;
     preview.value = [
       'Hello Victor,', '', request, '',
       question.value.trim(), '', 'Data available — ' + resources.value,
@@ -156,7 +156,7 @@ function initBrief(dialog) {
     const trigger = event.target.closest('[data-brief], a[href="#brief"]');
     if (!trigger) return;
     event.preventDefault();
-    openBrief(trigger.dataset.brief?.trim() || trigger.closest('.service-row')?.querySelector('summary')?.textContent.trim());
+    openBrief(trigger.dataset.brief?.trim() || trigger.closest('[data-service]')?.dataset.service);
   });
   function fromHash() {
     if (location.hash === '#brief') openBrief();
