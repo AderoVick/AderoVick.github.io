@@ -1,4 +1,14 @@
 {
+  "audit-retention-lab": {
+    "title": "Audit Reserve",
+    "category": "Decision analytics",
+    "websiteUrl": "",
+    "appUrl": "https://aderovick.github.io/audit-retention-lab/",
+    "featured": true,
+    "status": "Live",
+    "summary": "Choose which shift logs to keep in a simulated audit. Compare 243 archive plans across 32 possible recorder histories and see how waiting to resolve uncertainty changes the result.",
+    "topics": ["Decision analytics", "Optimisation", "Data quality", "Simulation", "JavaScript"]
+  },
   "index-insurance-basis-risk": {
     "appUrl": "https://aderovick.github.io/index-insurance-basis-risk/#demo"
   },

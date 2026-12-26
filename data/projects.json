@@ -1,5 +1,26 @@
 [
   {
+    "repo": "audit-retention-lab",
+    "title": "Audit Reserve",
+    "summary": "Choose which shift logs to keep in a simulated audit. Compare 243 archive plans across 32 possible recorder histories and see how waiting to resolve uncertainty changes the result.",
+    "category": "Decision analytics",
+    "language": "JavaScript",
+    "topics": [
+      "Decision analytics",
+      "Optimisation",
+      "Data quality",
+      "Simulation",
+      "JavaScript"
+    ],
+    "websiteUrl": "",
+    "appUrl": "https://aderovick.github.io/audit-retention-lab/",
+    "repoUrl": "https://github.com/AderoVick/audit-retention-lab",
+    "updatedAt": "2026-12-26T11:16:06Z",
+    "status": "Live",
+    "featured": true,
+    "stars": 0
+  },
+  {
     "repo": "ai-datacenter-energy",
     "title": "Same work, less carbon?",
     "summary": "Compare six ways to schedule AI training in a simulated data centre. Replay a week of electricity prices, emissions and power limits, then test how to measure savings.",
