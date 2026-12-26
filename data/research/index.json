@@ -1,4 +1,11 @@
 {
+  "pub-trial": {
+    "file": "trials.csv",
+    "label": "Estimator performance",
+    "source": "https://github.com/AderoVick/target-trial-emulation/blob/d2d218ace69bfd11aed676b92781b725d53ca9cb/results/summary_estimators.csv",
+    "reproduce": "https://github.com/AderoVick/target-trial-emulation/blob/d2d218ace69bfd11aed676b92781b725d53ca9cb/README.md#reproduce",
+    "description": "Bias, empirical and model standard errors, root mean squared error, coverage and interval width of five estimators of each strategy's three-year risk and of their difference, by simulated scenario."
+  },
   "pub-energy": {
     "file": "datacenter.csv",
     "label": "Controller savings",

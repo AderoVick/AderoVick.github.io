@@ -86,5 +86,15 @@
     "status": "Working paper",
     "summary": "Compare six ways to schedule AI training in a simulated data centre. Replay a week of electricity prices, emissions and power limits, then test how to measure savings.",
     "topics": ["Data Centres", "Carbon-Aware Computing", "Model Predictive Control", "Stochastic Programming", "Causal Inference", "Python"]
+  },
+  "target-trial-emulation": {
+    "title": "Emulating the trial that was never run",
+    "category": "Research",
+    "websiteUrl": "https://aderovick.github.io/target-trial-emulation/",
+    "appUrl": "https://aderovick.github.io/target-trial-emulation/#demo",
+    "featured": true,
+    "status": "Working paper",
+    "summary": "Emulate a target trial of when to intensify treatment from simulated health records. Compare five estimators across 1,000 simulated cohorts, check for hidden confounding with a negative-control outcome, and re-weight a cohort in the browser.",
+    "topics": ["Causal Inference", "Target Trial Emulation", "Targeted Learning", "Real-World Evidence", "Health Records", "Python"]
   }
 }

@@ -1,5 +1,27 @@
 [
   {
+    "repo": "target-trial-emulation",
+    "title": "Emulating the trial that was never run",
+    "summary": "Emulate a target trial of when to intensify treatment from simulated health records. Compare five estimators across 1,000 simulated cohorts, check for hidden confounding with a negative-control outcome, and re-weight a cohort in the browser.",
+    "category": "Research",
+    "language": "Python",
+    "topics": [
+      "Causal Inference",
+      "Target Trial Emulation",
+      "Targeted Learning",
+      "Real-World Evidence",
+      "Health Records",
+      "Python"
+    ],
+    "websiteUrl": "https://aderovick.github.io/target-trial-emulation/",
+    "appUrl": "https://aderovick.github.io/target-trial-emulation/#demo",
+    "repoUrl": "https://github.com/AderoVick/target-trial-emulation",
+    "updatedAt": "2026-12-26T10:33:27Z",
+    "status": "Working paper",
+    "featured": true,
+    "stars": 0
+  },
+  {
     "repo": "ai-datacenter-energy",
     "title": "Same work, less carbon?",
     "summary": "Compare six ways to schedule AI training in a simulated data centre. Replay a week of electricity prices, emissions and power limits, then test how to measure savings.",
