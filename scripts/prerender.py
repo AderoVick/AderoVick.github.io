@@ -104,6 +104,8 @@ def project_card(p: dict[str, Any]) -> str:
         buttons.append(f'<a class="btn btn-primary btn-sm" href="{esc(p["websiteUrl"])}" target="_blank" rel="noopener">Open website ↗</a>')
     if p.get("appUrl"):
         buttons.append(f'<a class="btn btn-secondary btn-sm" href="{esc(p["appUrl"])}" target="_blank" rel="noopener">Launch app ↗</a>')
+    if p.get("paperUrl"):
+        buttons.append(f'<a class="btn btn-primary btn-sm" href="{esc(p["paperUrl"])}" target="_blank" rel="noopener">Read paper ↗</a>')
     if p.get("repoUrl"):
         buttons.append(f'<a class="btn btn-ghost btn-sm" href="{esc(p["repoUrl"])}" target="_blank" rel="noopener">Source code</a>')
     live = " live" if p.get("appUrl") or p.get("websiteUrl") else ""

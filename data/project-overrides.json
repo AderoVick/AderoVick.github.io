@@ -4,10 +4,21 @@
     "category": "Decision analytics",
     "websiteUrl": "",
     "appUrl": "https://aderovick.github.io/audit-retention-lab/",
+    "paperUrl": "https://aderovick.github.io/audit-reserve-paper/paper.html",
     "featured": true,
     "status": "Live",
     "summary": "Choose which shift logs to keep in a simulated audit. Compare 243 archive plans across 32 possible recorder histories and see how waiting to resolve uncertainty changes the result.",
     "topics": ["Decision analytics", "Optimisation", "Data quality", "Simulation", "JavaScript"]
+  },
+  "audit-reserve-paper": {
+    "title": "Keep now or wait?",
+    "category": "Research",
+    "websiteUrl": "https://aderovick.github.io/audit-reserve-paper/",
+    "appUrl": "https://aderovick.github.io/audit-retention-lab/",
+    "featured": false,
+    "status": "Working paper",
+    "summary": "Reproduce the Audit Reserve simulation and test how the best archive plan changes when channel swaps are more likely in some test bays than in others.",
+    "topics": ["Decision Analysis", "Value of Information", "Stochastic Programming", "Acceptance Sampling", "Reproducibility", "Python"]
   },
   "index-insurance-basis-risk": {
     "appUrl": "https://aderovick.github.io/index-insurance-basis-risk/#demo"

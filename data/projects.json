@@ -58,6 +58,7 @@
     ],
     "websiteUrl": "",
     "appUrl": "https://aderovick.github.io/audit-retention-lab/",
+    "paperUrl": "https://aderovick.github.io/audit-reserve-paper/paper.html",
     "repoUrl": "https://github.com/AderoVick/audit-retention-lab",
     "updatedAt": "2026-12-26T11:16:06Z",
     "status": "Live",
@@ -301,6 +302,28 @@
     "status": "Live",
     "featured": true,
     "stars": 1
+  },
+  {
+    "repo": "audit-reserve-paper",
+    "title": "Keep now or wait?",
+    "summary": "Reproduce the Audit Reserve simulation and test how the best archive plan changes when channel swaps are more likely in some test bays than in others.",
+    "category": "Research",
+    "language": "Python",
+    "topics": [
+      "Decision Analysis",
+      "Value of Information",
+      "Stochastic Programming",
+      "Acceptance Sampling",
+      "Reproducibility",
+      "Python"
+    ],
+    "websiteUrl": "https://aderovick.github.io/audit-reserve-paper/",
+    "appUrl": "https://aderovick.github.io/audit-retention-lab/",
+    "repoUrl": "https://github.com/AderoVick/audit-reserve-paper",
+    "updatedAt": "2026-12-26T12:31:57Z",
+    "status": "Working paper",
+    "featured": false,
+    "stars": 0
   },
   {
     "repo": "victor-analytics-portfolio",

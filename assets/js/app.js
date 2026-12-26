@@ -46,6 +46,7 @@ function projectButtons(project) {
   const buttons = [];
   if (project.websiteUrl) buttons.push(`<a class="btn btn-primary btn-sm" href="${escapeHtml(project.websiteUrl)}" target="_blank" rel="noopener">Open website ↗</a>`);
   if (project.appUrl) buttons.push(`<a class="btn btn-secondary btn-sm" href="${escapeHtml(project.appUrl)}" target="_blank" rel="noopener">Launch app ↗</a>`);
+  if (project.paperUrl) buttons.push(`<a class="btn btn-primary btn-sm" href="${escapeHtml(project.paperUrl)}" target="_blank" rel="noopener">Read paper ↗</a>`);
   if (project.repoUrl) buttons.push(`<a class="btn btn-ghost btn-sm" href="${escapeHtml(project.repoUrl)}" target="_blank" rel="noopener">Source code</a>`);
   return buttons.join('');
 }

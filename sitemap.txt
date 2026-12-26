@@ -9,6 +9,9 @@ https://aderovick.github.io/security.html
 https://aderovick.github.io/liftscope/
 https://aderovick.github.io/resume-builder/
 https://aderovick.github.io/audit-retention-lab/
+https://aderovick.github.io/audit-reserve-paper/
+https://aderovick.github.io/audit-reserve-paper/paper.html
+https://aderovick.github.io/audit-reserve-paper/paper.pdf
 https://aderovick.github.io/stem-arma-lab/
 https://aderovick.github.io/stem-arma-lab/DEPLOYMENT.html
 https://aderovick.github.io/stem-arma-lab/CHANGELOG.html

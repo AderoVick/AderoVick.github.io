@@ -1,4 +1,11 @@
 {
+  "pub-reserve": {
+    "file": "reserve.csv",
+    "label": "Archive plans by swap probability",
+    "source": "https://github.com/AderoVick/audit-reserve-paper/blob/main/results/e1_example_q.csv",
+    "reproduce": "https://github.com/AderoVick/audit-reserve-paper/blob/main/README.md#reproduce",
+    "description": "The CSV shows how the best fixed plan and the benefit of waiting vary across 99 assumed channel swap probabilities. Each row uses the same swap probability for all five bays."
+  },
   "pub-flip": {
     "file": "flips.csv",
     "label": "Estimator performance",

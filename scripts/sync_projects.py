@@ -126,6 +126,7 @@ def build_catalogue() -> list[dict[str, Any]]:
             "topics": topics,
             "websiteUrl": website or "",
             "appUrl": app_url or "",
+            **({"paperUrl": override["paperUrl"]} if override.get("paperUrl") else {}),
             "repoUrl": repo.get("html_url") or f"https://github.com/{GITHUB_USER}/{name}",
             "updatedAt": updated,
             "status": merged.get("status") or ("Live" if website or app_url else "Source available"),
