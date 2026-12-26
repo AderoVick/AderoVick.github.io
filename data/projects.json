@@ -21,6 +21,50 @@
     "stars": 0
   },
   {
+    "repo": "beyond-accuracy",
+    "title": "Beyond accuracy",
+    "summary": "Two models with the same accuracy can differ sharply in how often a reworded problem flips their answer. An original 7,000-prompt twin-problem benchmark, estimators with problem-level error bars for the flips, instability and calibration error that accuracy hides, and a scorer that runs in the browser.",
+    "category": "Research",
+    "language": "Python",
+    "topics": [
+      "LLM Evaluation",
+      "Benchmarks",
+      "Robustness",
+      "Calibration",
+      "Mixed Models",
+      "Python"
+    ],
+    "websiteUrl": "https://aderovick.github.io/beyond-accuracy/",
+    "appUrl": "https://aderovick.github.io/beyond-accuracy/#demo",
+    "repoUrl": "https://github.com/AderoVick/beyond-accuracy",
+    "updatedAt": "2026-12-26T11:15:25Z",
+    "status": "Working paper",
+    "featured": true,
+    "stars": 0
+  },
+  {
+    "repo": "target-trial-emulation",
+    "title": "Emulating the trial that was never run",
+    "summary": "Emulate a target trial of when to intensify treatment from simulated health records. Compare five estimators across 1,000 simulated cohorts, check for hidden confounding with a negative-control outcome, and re-weight a cohort in the browser.",
+    "category": "Research",
+    "language": "Python",
+    "topics": [
+      "Causal Inference",
+      "Target Trial Emulation",
+      "Targeted Learning",
+      "Real-World Evidence",
+      "Health Records",
+      "Python"
+    ],
+    "websiteUrl": "https://aderovick.github.io/target-trial-emulation/",
+    "appUrl": "https://aderovick.github.io/target-trial-emulation/#demo",
+    "repoUrl": "https://github.com/AderoVick/target-trial-emulation",
+    "updatedAt": "2026-12-26T10:33:27Z",
+    "status": "Working paper",
+    "featured": true,
+    "stars": 0
+  },
+  {
     "repo": "ai-datacenter-energy",
     "title": "Same work, less carbon?",
     "summary": "Compare six ways to schedule AI training in a simulated data centre. Replay a week of electricity prices, emissions and power limits, then test how to measure savings.",
