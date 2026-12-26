@@ -45,18 +45,28 @@ console.log('Verified both pages, three experiments and '+Object.keys(data).leng
 const workspace=read('assets/js/config.js').match(/clientWorkspace:\s*"(https:\/\/[^"]+\/)"/)?.[1];
 assert(workspace && new URL(workspace).origin+'/' === workspace,'Expected an HTTPS workspace origin');
 const consultation=workspace+'?new=1';
-for(const [source,base] of [[home,''],[research,'../']]){
+// Each menu item opens its own page. Start a project opens contact/, which holds the brief.
+const servicesPage=read('services/index.html');
+const appsPage=read('apps/index.html');
+const contactPage=read('contact/index.html');
+for(const [source,base,current] of [[home,'',''],[research,'../','research/'],[servicesPage,'../','services/'],[appsPage,'../','apps/']]){
   const mast=source.split('<header class="mast">')[1].split('</header>')[0];
   assert(mast.includes('href="'+workspace+'">Client workspace</a>'),'Missing workspace navigation');
-  assert(mast.includes('href="'+base+'#contact" class="btn solid" data-brief>Start a project'),'Start a project must open the brief');
+  for(const page of ['services/','apps/','research/','portfolio/']) {
+    assert(mast.includes(page===current?'href="./" aria-current="page"':'href="'+base+page+'"'),'Missing menu page '+page);
+  }
+  assert(!/href="(?:\.\.\/)?#(?:services|apps|contact)"/.test(mast),'Menu items must open pages, not home page sections');
+  assert(mast.includes('href="'+base+'contact/" class="btn solid">Start a project'),'Start a project must open the contact page');
   assert(!mast.includes(consultation),'Start a project must not require a sign-in');
   assert(source.includes('<dialog id="briefDialog"') && source.includes('assets/js/brief.js'),'Missing brief dialog');
 }
+assert(contactPage.includes('<div id="briefInline"') && contactPage.includes('assets/js/brief.js'),'Missing the brief on the contact page');
 assert(home.includes('class="btn solid" data-brief>Send a project brief'),'Missing brief in the contact section');
 const services=JSON.parse(read('data/services.json'));
 assert.equal(services.length,3,'Expected three service packages');
 for(const service of services){
-  assert(home.includes('data-service="'+service.name+'"') && home.includes('data-brief="'+service.name+'"'),'Missing package '+service.name);
+  assert(servicesPage.includes('data-service="'+service.name+'"') && servicesPage.includes('data-brief="'+service.name+'"'),'Missing package '+service.name);
+  assert(home.includes('href="services/#'+service.id+'"'),'Missing home summary for '+service.name);
   assert(Number.isFinite(service.baseUsd) && Number.isInteger(service.deliveryDays),'Missing price or delivery time for '+service.name);
 }
 for(const [page,destination] of [['portal.html',workspace],['order.html',consultation]]){

@@ -12,7 +12,7 @@ const write = process.argv[1] && resolve(process.argv[1]) === fileURLToPath(impo
 
 // Only public content belongs here. Keep demo flows, errors and admin out.
 const pages = [
-  '', 'portfolio/', 'research/', 'research-consulting/', 'guides/survey-response-rates/',
+  '', 'services/', 'apps/', 'contact/', 'portfolio/', 'research/', 'research-consulting/', 'guides/survey-response-rates/',
   'privacy.html', 'terms.html', 'security.html', 'liftscope/', 'resume-builder/'
 ];
 // Public study URLs, including the local mirror of the AI scheduling study.

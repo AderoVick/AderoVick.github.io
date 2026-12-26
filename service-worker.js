@@ -1,5 +1,5 @@
-const CACHE = 'aderovick-hub-v14';
-const ASSETS = ['./','index.html','order.html','portal.html','checkout.html','assets/css/styles.css','assets/js/config.js?v=public-1','assets/brand/pages.css?v=1','assets/brand/utility.css?v=1','assets/brand/evenfield-logo-compact.svg','assets/brand/evenfield-logo-compact-dark.svg','assets/js/app.js','data/projects.json','data/services.json','data/posts.json','assets/icons/favicon.svg','assets/icons/ridge.svg','assets/brand/favicon.svg','assets/css/home.css','portfolio/fonts/inter.woff2','assets/fonts/newsreader-normal-400.woff2','assets/fonts/newsreader-italic-400.woff2','research/','assets/css/studio.css?v=evenfield-2','assets/css/research.css','assets/css/brief.css','assets/css/experiment.css','assets/js/navigation.js','assets/js/study-art.js','assets/js/surface.js','assets/js/research.js','assets/js/brief.js','assets/js/experiment.js','data/research/index.json','data/research/nowcast.csv','data/research/datacenter.csv','data/research/trials.csv','data/research/reserve.csv','data/research/flips.csv','data/research/privacy.csv','data/research/insurance.csv','data/research/mules.csv','data/research/reasoning.csv','data/research/linkage.csv'];
+const CACHE = 'aderovick-hub-v15';
+const ASSETS = ['./','index.html','services/','apps/','contact/','assets/css/layout.css?v=1','order.html','portal.html','checkout.html','assets/css/styles.css','assets/js/config.js?v=public-1','assets/brand/pages.css?v=1','assets/brand/utility.css?v=1','assets/brand/evenfield-logo-compact.svg','assets/brand/evenfield-logo-compact-dark.svg','assets/js/app.js','data/projects.json','data/services.json','data/posts.json','assets/icons/favicon.svg','assets/icons/ridge.svg','assets/brand/favicon.svg','assets/css/home.css','portfolio/fonts/inter.woff2','assets/fonts/newsreader-normal-400.woff2','assets/fonts/newsreader-italic-400.woff2','research/','assets/css/studio.css?v=evenfield-2','assets/css/research.css','assets/css/brief.css','assets/css/experiment.css','assets/js/navigation.js','assets/js/study-art.js','assets/js/surface.js','assets/js/research.js','assets/js/brief.js','assets/js/experiment.js','data/research/index.json','data/research/nowcast.csv','data/research/datacenter.csv','data/research/trials.csv','data/research/reserve.csv','data/research/flips.csv','data/research/privacy.csv','data/research/insurance.csv','data/research/mules.csv','data/research/reasoning.csv','data/research/linkage.csv'];
 // Revalidate the new offline bundle instead of copying old HTTP cache entries.
 self.addEventListener('install', event => {
   const requests = ASSETS.map(url => new Request(url, {cache: 'no-cache'}));
@@ -15,7 +15,7 @@ self.addEventListener('fetch', event => {
   event.respondWith((async () => {
     const cache = await caches.open(CACHE);
     try {
-      const page = request.mode === 'navigate' && /^\/(?:research\/)?(?:index\.html)?$/.test(url.pathname);
+      const page = request.mode === 'navigate' && /^\/(?:(?:research|services|apps|contact)\/)?(?:index\.html)?$/.test(url.pathname);
       const response = page ? await fetch(request, {cache: 'no-cache'}) : await fetch(request);
       if (response.ok && response.status !== 206) cache.put(request,response.clone()).catch(() => {});
       return response;
@@ -31,7 +31,8 @@ self.addEventListener('fetch', event => {
         if (path.endsWith('/')) return await cache.match(path + 'index.html') || Response.error();
         return Response.error();
       }
-      if (url.pathname === '/research/' || url.pathname === '/research/index.html') return cache.match('./research/');
+      const section = url.pathname.match(/^\/(research|services|apps|contact)\/(?:index\.html)?$/);
+      if (section) return cache.match(`./${section[1]}/`);
       return cache.match('./index.html');
     }
   })());

@@ -1,6 +1,9 @@
 // The brief stays in this page until the visitor chooses to copy it or open email.
+// It opens in a dialog on most pages and sits in the page itself on contact/.
 function initBrief(dialog) {
-  if (!dialog?.showModal || dialog.dataset.ready) return;
+  if (!dialog || dialog.dataset.ready) return;
+  const modal = dialog.tagName === 'DIALOG';
+  if (modal && !dialog.showModal) return;
   const address = window.ADEROVICK_CONFIG?.email || 'bornfacevictor@gmail.com';
   const services = '#serviceGrid [data-service]';
   const general = 'Project Consultation';
@@ -17,11 +20,11 @@ function initBrief(dialog) {
     <div class="brief-body">
       <div class="brief-top">
         <span class="brief-step"></span>
-        <button type="button" class="brief-close" aria-label="Close project brief">
+        ${modal ? `<button type="button" class="brief-close" aria-label="Close project brief">
           <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4l12 12M16 4 4 16" stroke="currentColor" stroke-width="1.6"/></svg>
-        </button>
+        </button>` : ''}
       </div>
-      <h2 id="briefTitle" tabindex="-1" autofocus></h2>
+      <h2 id="briefTitle" tabindex="-1"${modal ? ' autofocus' : ''}></h2>
       <form autocomplete="off">
         <label>What do you need help with?
           <select name="service"></select>
@@ -77,22 +80,23 @@ function initBrief(dialog) {
   const compose = find('a.brief-primary');
   find('.brief-review strong').textContent = address;
 
-  function setStep(isReview) {
+  function setStep(isReview, moveFocus = modal && dialog.open) {
     form.hidden = isReview;
     review.hidden = !isReview;
     status.textContent = '';
     title.textContent = isReview ? 'Review your brief' : 'Draft an email brief';
     find('.brief-step').textContent = isReview ? 'Step 2 of 2' : 'Step 1 of 2';
     dialog.scrollTop = 0;
-    if (dialog.open) title.focus({ preventScroll: true });
+    if (!moveFocus) return;
+    if (!modal) dialog.scrollIntoView({ block: 'start' });
+    title.focus({ preventScroll: true });
   }
 
   function updateExample() {
     question.placeholder = examples.get(service.value) || 'What decision will this project help you make?';
   }
 
-  function openBrief(preset) {
-    if (dialog.open) return;
+  function chooseService(preset) {
     // Read the current catalogue, including services rendered after this module loads.
     const names = new Set([general, ...examples.keys()]);
     document.querySelectorAll(services).forEach(card => names.add(card.dataset.service));
@@ -101,9 +105,21 @@ function initBrief(dialog) {
     service.replaceChildren(...Array.from(names, name => new Option(name, name)));
     service.value = selected;
     updateExample();
-    setStep(false);
-    dialog.showModal();
-    dialog.scrollTop = 0;
+  }
+
+  function openBrief(preset) {
+    if (modal) {
+      if (dialog.open) return;
+      chooseService(preset);
+      setStep(false);
+      dialog.showModal();
+      dialog.scrollTop = 0;
+      return;
+    }
+    // In the page: keep a brief that is under review, otherwise bring the form into view.
+    if (review.hidden) chooseService(preset);
+    dialog.scrollIntoView({ block: 'start' });
+    (review.hidden ? question : title).focus({ preventScroll: true });
   }
 
   service.addEventListener('change', updateExample);
@@ -127,10 +143,10 @@ function initBrief(dialog) {
     ].join('\n');
     const body = encodeURIComponent(preview.value.replaceAll('\n', '\r\n'));
     compose.href = `mailto:${address}?subject=${encodeURIComponent(subject)}&body=${body}`;
-    setStep(true);
+    setStep(true, true);
   });
 
-  find('.brief-edit').addEventListener('click', () => setStep(false));
+  find('.brief-edit').addEventListener('click', () => setStep(false, true));
   find('.brief-copy').addEventListener('click', async () => {
     try {
       await navigator.clipboard.writeText(preview.value);
@@ -141,16 +157,22 @@ function initBrief(dialog) {
       status.textContent = 'Your brief is selected. Use Copy on your device.';
     }
   });
-  find('.brief-close').addEventListener('click', () => dialog.close());
-  dialog.addEventListener('keydown', event => {
-    if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'k') {
-      event.preventDefault();
-      event.stopPropagation();
-    }
-  });
-  dialog.addEventListener('close', () => {
-    if (location.hash === '#brief') history.replaceState(history.state, '', location.pathname + location.search);
-  });
+  if (modal) {
+    find('.brief-close').addEventListener('click', () => dialog.close());
+    dialog.addEventListener('keydown', event => {
+      if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'k') {
+        event.preventDefault();
+        event.stopPropagation();
+      }
+    });
+    dialog.addEventListener('close', () => {
+      if (location.hash === '#brief') history.replaceState(history.state, '', location.pathname + location.search);
+    });
+  } else {
+    // contact/?service=… preselects a package, for links that work without JavaScript.
+    chooseService(new URLSearchParams(location.search).get('service')?.trim().slice(0, 80) || undefined);
+    setStep(false);
+  }
   document.addEventListener('click', event => {
     if (event.defaultPrevented || event.button || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     const trigger = event.target.closest('[data-brief], a[href="#brief"]');
@@ -166,4 +188,4 @@ function initBrief(dialog) {
   fromHash();
 }
 
-initBrief(document.getElementById('briefDialog'));
+initBrief(document.getElementById('briefDialog') || document.getElementById('briefInline'));

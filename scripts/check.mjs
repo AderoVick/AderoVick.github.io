@@ -29,14 +29,18 @@ walk(path.join(root,'workers'));
 walk(path.join(root,'resume-builder'));
 for (const file of jsFiles) execFileSync(process.execPath,['--check',file],{stdio:'pipe'});
 const home = fs.readFileSync(path.join(root,'index.html'),'utf8');
+// The project directory lives on apps/; the home page shows the count and the in-site apps.
+const directory = fs.readFileSync(path.join(root,'apps','index.html'),'utf8');
 const apps = JSON.parse(home.match(/<script id="hubApps" type="application\/json">([\s\S]*?)<\/script>/)?.[1] || '[]');
 const projects = [...apps, ...JSON.parse(fs.readFileSync(path.join(root,'data/projects.json'),'utf8'))];
-if (Number(home.match(/id="projectCount">(\d+)/)?.[1]) !== projects.length
-    || (home.match(/<article class="project-card">/g) || []).length !== projects.length) {
+const counts = [home, directory].map(page => Number(page.match(/data-project-count>(\d+)/)?.[1]));
+if (counts.some(count => count !== projects.length)
+    || (directory.match(/<article class="project-card">/g) || []).length !== projects.length) {
   throw new Error('Project count or static catalogue is stale. Run python scripts/prerender.py.');
 }
 for (const app of apps) {
-  if (!fs.existsSync(path.join(root,app.appUrl,'index.html')) || !home.includes(`href="${app.appUrl}"`)) {
+  if (!fs.existsSync(path.join(root,app.appUrl,'index.html')) || !home.includes(`href="${app.appUrl}"`)
+      || !directory.includes(`href="../${app.appUrl}"`)) {
     throw new Error(`Missing in-site app or homepage link for ${app.appUrl}`);
   }
 }

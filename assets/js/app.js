@@ -7,6 +7,15 @@ const state = { projects: hubApps, services: [], posts: [], projectFilter: 'all'
 const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
 
+// Pages sit at the site root and in folders such as services/ and apps/, so catalogue
+// links are relative to the site root, not to the current page.
+const siteRoot = new URL('../../', import.meta.url);
+function href(url = '') {
+  if (/^(?:[a-z][a-z\d+.-]*:|#)/i.test(url)) return url;
+  const target = new URL(url, siteRoot);
+  return target.origin === location.origin ? target.pathname + target.search + target.hash : target.href;
+}
+
 function escapeHtml(value = '') {
   return String(value).replace(/[&<>'"]/g, (char) => ({
     '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;'
@@ -42,10 +51,10 @@ async function getJson(url) {
 
 function projectButtons(project) {
   const buttons = [];
-  if (project.websiteUrl) buttons.push(`<a class="btn btn-primary btn-sm" href="${escapeHtml(project.websiteUrl)}" target="_blank" rel="noopener">Open website ↗</a>`);
-  if (project.appUrl) buttons.push(`<a class="btn btn-secondary btn-sm" href="${escapeHtml(project.appUrl)}" target="_blank" rel="noopener">Launch app ↗</a>`);
-  if (project.paperUrl) buttons.push(`<a class="btn btn-primary btn-sm" href="${escapeHtml(project.paperUrl)}" target="_blank" rel="noopener">Read paper ↗</a>`);
-  if (project.repoUrl) buttons.push(`<a class="btn btn-ghost btn-sm" href="${escapeHtml(project.repoUrl)}" target="_blank" rel="noopener">Source code</a>`);
+  if (project.websiteUrl) buttons.push(`<a class="btn btn-primary btn-sm" href="${escapeHtml(href(project.websiteUrl))}" target="_blank" rel="noopener">Open website ↗</a>`);
+  if (project.appUrl) buttons.push(`<a class="btn btn-secondary btn-sm" href="${escapeHtml(href(project.appUrl))}" target="_blank" rel="noopener">Launch app ↗</a>`);
+  if (project.paperUrl) buttons.push(`<a class="btn btn-primary btn-sm" href="${escapeHtml(href(project.paperUrl))}" target="_blank" rel="noopener">Read paper ↗</a>`);
+  if (project.repoUrl) buttons.push(`<a class="btn btn-ghost btn-sm" href="${escapeHtml(href(project.repoUrl))}" target="_blank" rel="noopener">Source code</a>`);
   return buttons.join('');
 }
 
@@ -90,21 +99,23 @@ function renderProjects() {
   `).join('');
 }
 
-// Matches service_card in scripts/prerender.py. The button opens the email brief with this package selected.
+// Matches service_card in scripts/prerender.py. The button opens the email brief with this
+// package selected; without JavaScript it opens the contact page instead.
 function renderServices() {
   const grid = $('#serviceGrid');
   if (!grid) return;
   grid.innerHTML = state.services.map((service) => {
     const days = Number(service.deliveryDays);
-    const tryLink = service.tryUrl ? `<a class="text-link" href="${escapeHtml(service.tryUrl)}">${escapeHtml(service.tryLabel)}</a>` : '';
+    const tryLink = service.tryUrl ? `<a class="text-link" href="${escapeHtml(href(service.tryUrl))}">${escapeHtml(service.tryLabel)}</a>` : '';
+    const contact = href(`contact/?service=${encodeURIComponent(service.name)}`);
     return `
-    <article class="package" data-service="${escapeHtml(service.name)}">
+    <article class="package" id="${escapeHtml(service.id)}" data-service="${escapeHtml(service.name)}">
       <p class="package-stage">${escapeHtml(service.stage)}</p>
       <h3>${escapeHtml(service.name)}</h3>
       <p>${escapeHtml(service.summary)}</p>
       <ul class="package-list">${service.deliverables.map(item => `<li>${escapeHtml(item)}</li>`).join('')}</ul>
       <dl class="package-terms"><div><dt>Starting from</dt><dd>${currency(service.baseUsd)}</dd></div><div><dt>Delivery</dt><dd>From ${days} ${days === 1 ? 'day' : 'days'}</dd></div></dl>
-      <div class="package-actions"><a class="btn solid" href="#contact" data-brief="${escapeHtml(service.name)}">${escapeHtml(service.cta)}</a>${tryLink}</div>
+      <div class="package-actions"><a class="btn solid" href="${escapeHtml(contact)}" data-brief="${escapeHtml(service.name)}">${escapeHtml(service.cta)}</a>${tryLink}</div>
     </article>`;
   }).join('');
 }
@@ -117,19 +128,19 @@ function renderPosts() {
       <div><span class="category">${escapeHtml(post.category)}</span> · <time datetime="${escapeHtml(post.date)}">${formatDate(post.date)}</time></div>
       <h3>${escapeHtml(post.title)}</h3>
       <p>${escapeHtml(post.excerpt)}</p>
-      <a class="btn btn-ghost btn-sm" href="${escapeHtml(post.url)}">Read more →</a>
+      <a class="btn btn-ghost btn-sm" href="${escapeHtml(href(post.url))}">Read more →</a>
     </article>
   `).join('');
 }
 
 function commandItems() {
   const staticItems = [
-    { title: 'Start a project', subtitle: 'Send a short project brief by email', keywords: 'email brief contact quote consultation hire', url: '#brief', icon: '↗' },
+    { title: 'Start a project', subtitle: 'Send a short project brief by email', keywords: 'email brief contact quote consultation hire', url: 'contact/', icon: '↗' },
     { title: 'Survey Data Check', subtitle: 'Free data quality report that runs in your browser', keywords: 'survey data quality cleaning duplicates outliers free check', url: 'survey-data-check/', icon: 'DC' },
-    { title: 'Services and prices', subtitle: 'Data quality audit, survey design review, analysis and report', keywords: 'consulting packages pricing cost', url: '#services', icon: 'SV' },
+    { title: 'Services and prices', subtitle: 'Data quality audit, survey design review, analysis and report', keywords: 'consulting packages pricing cost', url: 'services/', icon: 'SV' },
     { title: 'Client workspace', subtitle: 'For existing clients: follow progress and share files', keywords: 'portal documents requests status updates login', url: config.clientWorkspace, icon: 'CW' },
-    { title: 'Interactive experiments', subtitle: 'Research and interactive tools', url: '#work', icon: '01' },
-    { title: 'All projects', subtitle: 'Browse the project directory', url: '#apps', icon: '02' },
+    { title: 'Interactive experiments', subtitle: 'Research and interactive tools', url: 'apps/#experiments', icon: '01' },
+    { title: 'All projects', subtitle: 'Browse the project directory', keywords: 'apps tools catalogue', url: 'apps/#directory', icon: '02' },
     { title: 'Research consulting', subtitle: 'Survey design, statistical analysis and dashboards', url: 'research-consulting/', icon: 'RC' },
     { title: 'Victor Odhiambo Adero', subtitle: 'Portfolio and CV', url: 'portfolio/', icon: 'VO' },
     { title: 'Research and publications', subtitle: 'Working papers, a journal article and guides', url: 'research/', icon: 'RP' },
@@ -143,7 +154,7 @@ function commandItems() {
     if (!target) return [];
     return [{ title: project.title, subtitle: project.category || 'Project', keywords: [project.summary, ...(project.topics || [])].join(' '), url: target, icon: 'AP', external: true }];
   });
-  const serviceItems = state.services.map(service => ({ title: service.name, subtitle: service.summary, url: '#services', icon: 'SV' }));
+  const serviceItems = state.services.map(service => ({ title: service.name, subtitle: service.summary, url: `services/#${service.id}`, icon: 'SV' }));
   return [...staticItems, ...projectItems, ...serviceItems];
 }
 
@@ -153,7 +164,7 @@ function renderCommands(term = '') {
   const query = searchText(term);
   const items = commandItems().filter(item => !query || searchText(`${item.title} ${item.subtitle} ${item.keywords || ''}`).includes(query)).slice(0, 9);
   results.innerHTML = items.length ? items.map(item => `
-    <a class="command-result" href="${escapeHtml(item.url)}" ${item.external ? 'target="_blank" rel="noopener"' : ''}>
+    <a class="command-result" href="${escapeHtml(href(item.url))}" ${item.external ? 'target="_blank" rel="noopener"' : ''}>
       <span class="command-row-icon">${escapeHtml(item.icon)}</span>
       <span><strong>${escapeHtml(item.title)}</strong><small style="display:block;color:var(--muted)">${escapeHtml(item.subtitle)}</small></span>
       <span>→</span>
@@ -211,16 +222,15 @@ function initializeFilters() {
 
 async function initializeData() {
   try {
-    [state.projects, state.services, state.posts] = await Promise.all([
-      getJson('data/projects.json'), getJson('data/services.json'), getJson('data/posts.json')
-    ]);
+    [state.projects, state.services, state.posts] = await Promise.all(
+      ['projects', 'services', 'posts'].map(name => getJson(new URL(`data/${name}.json`, siteRoot)))
+    );
     state.projects.unshift(...hubApps);
     renderProjects();
     renderServices();
     renderPosts();
     renderCommands($('#commandInput')?.value || '');
-    const count = $('#projectCount');
-    if (count) count.textContent = String(state.projects.length);
+    $$('[data-project-count]').forEach(count => { count.textContent = String(state.projects.length); });
     const sync = $('#syncStatus');
     if (sync) {
       const latest = state.projects.filter(p => p.updatedAt).sort((a, b) => new Date(b.updatedAt) - new Date(a.updatedAt))[0];
@@ -234,7 +244,7 @@ async function initializeData() {
 
 function initializePwa() {
   if ('serviceWorker' in navigator && location.protocol === 'https:') {
-    navigator.serviceWorker.register('service-worker.js').catch(() => {});
+    navigator.serviceWorker.register(new URL('service-worker.js', siteRoot)).catch(() => {});
   }
 }
 

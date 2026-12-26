@@ -18,17 +18,6 @@ function initializeNavigation() {
     if (e.relatedTarget && !$('.mast').contains(e.relatedTarget)) setMenu(false);
   });
   matchMedia('(max-width: 940px)').addEventListener('change', () => setMenu(false));
-  const library = $('#apps');
-  const reveal = () => {
-    library.open = true;
-    library.scrollIntoView({block:'start'});
-  };
-  document.querySelectorAll('a[href="#apps"]').forEach(link => link.addEventListener('click', () => {
-    reveal();
-    library.querySelector('summary').focus({ preventScroll: true });
-  }));
-  if (library && location.hash === '#apps') reveal();
-  window.addEventListener('hashchange', () => { if (library && location.hash === '#apps') reveal(); });
   const theme = $('#themeButton');
   function applyTheme(name) {
     document.documentElement.dataset.theme = name;
@@ -43,4 +32,41 @@ function initializeNavigation() {
   });
 }
 
+// Give the header a soft edge once the page scrolls underneath it.
+function initializeHeader() {
+  const mast = $('.mast');
+  if (!mast) return;
+  let queued = false;
+  const update = () => { mast.classList.toggle('is-scrolled', scrollY > 6); queued = false; };
+  addEventListener('scroll', () => {
+    if (!queued) { queued = true; requestAnimationFrame(update); }
+  }, { passive: true });
+  update();
+}
+
+// Fade marked sections in as they reach the viewport. Without JavaScript, or when the
+// visitor prefers reduced motion, nothing is hidden. [data-reveal="stagger"] reveals children in turn.
+function initializeReveal() {
+  const items = [...document.querySelectorAll('[data-reveal]')];
+  if (!items.length || !('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  document.documentElement.classList.add('reveal-ready');
+  const observer = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      const item = entry.target;
+      observer.unobserve(item);
+      item.classList.add('is-in');
+      // Drop the reveal transition afterwards so hover effects respond immediately.
+      const steps = item.dataset.reveal === 'stagger' ? Math.min(item.children.length, 8) : 1;
+      setTimeout(() => item.classList.add('reveal-done'), 800 + steps * 85);
+    }
+  }, { rootMargin: '0px 0px -8% 0px', threshold: 0 });
+  for (const item of items) {
+    if (item.dataset.reveal === 'stagger') [...item.children].forEach((child, i) => child.style.setProperty('--i', Math.min(i, 7)));
+    observer.observe(item);
+  }
+}
+
 initializeNavigation();
+initializeHeader();
+initializeReveal();

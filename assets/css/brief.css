@@ -15,18 +15,18 @@
   overscroll-behavior:contain;
 }
 #briefDialog::backdrop { background:rgba(15,17,20,.5); backdrop-filter:blur(4px) }
-#briefDialog [hidden] { display:none }
-#briefDialog .brief-body { padding:clamp(21px,4vw,36px) }
-#briefDialog .brief-top,
-#briefDialog .brief-actions { display:flex; align-items:center; justify-content:space-between; gap:12px }
-#briefDialog .brief-step { display:flex; align-items:center; gap:10px; font:600 12px/1.2 ui-monospace,monospace; letter-spacing:.095em; text-transform:uppercase }
-#briefDialog .brief-step::before { content:""; width:24px; height:3px; background:var(--orange,#ed4c20) }
-#briefDialog .brief-close { display:grid; place-items:center; width:44px; height:44px; margin:-10px; border-radius:50% }
-#briefDialog .brief-close:hover { background:var(--paper) }
-#briefDialog #briefTitle { margin:14px 0 24px; font:600 clamp(28px,5vw,38px)/1.1 var(--sans); letter-spacing:-.05em; outline:none }
-#briefDialog label { display:block; min-width:0; margin-top:19px; font:560 14px/1.45 var(--sans); letter-spacing:-.015em }
-#briefDialog select,
-#briefDialog textarea {
+:is(#briefDialog,#briefInline) [hidden] { display:none }
+:is(#briefDialog,#briefInline) .brief-body { padding:clamp(21px,4vw,36px) }
+:is(#briefDialog,#briefInline) .brief-top,
+:is(#briefDialog,#briefInline) .brief-actions { display:flex; align-items:center; justify-content:space-between; gap:12px }
+:is(#briefDialog,#briefInline) .brief-step { display:flex; align-items:center; gap:10px; font:600 12px/1.2 ui-monospace,monospace; letter-spacing:.095em; text-transform:uppercase }
+:is(#briefDialog,#briefInline) .brief-step::before { content:""; width:24px; height:3px; background:var(--orange,#ed4c20) }
+:is(#briefDialog,#briefInline) .brief-close { display:grid; place-items:center; width:44px; height:44px; margin:-10px; border-radius:50% }
+:is(#briefDialog,#briefInline) .brief-close:hover { background:var(--paper) }
+:is(#briefDialog,#briefInline) #briefTitle { margin:14px 0 24px; font:600 clamp(28px,5vw,38px)/1.1 var(--sans); letter-spacing:-.05em; outline:none }
+:is(#briefDialog,#briefInline) label { display:block; min-width:0; margin-top:19px; font:560 14px/1.45 var(--sans); letter-spacing:-.015em }
+:is(#briefDialog,#briefInline) select,
+:is(#briefDialog,#briefInline) textarea {
   display:block;
   width:100%;
   max-width:100%;
@@ -39,16 +39,16 @@
   color:var(--ink);
   background:var(--paper);
 }
-#briefDialog select { cursor:pointer; text-overflow:ellipsis }
-#briefDialog textarea { resize:vertical; overflow-wrap:anywhere }
-#briefDialog textarea::placeholder { color:var(--muted); opacity:.95 }
-#briefDialog :is(textarea,select,button,a):focus-visible { outline:2px solid var(--orange,#ed4c20); outline-offset:2px }
-#briefDialog .brief-pair { display:grid; grid-template-columns:1fr 1fr; gap:14px }
-#briefDialog p, #briefDialog .brief-actions>span { color:var(--muted); font-size:14px; line-height:1.5; overflow-wrap:anywhere }
-#briefDialog strong { color:var(--ink); font-weight:600 }
-#briefDialog #briefPrivacy, #briefDialog .brief-note { font-size:13px; margin-top:7px }
-#briefDialog .brief-actions { flex-wrap:wrap; border-top:1px solid var(--rule); padding-top:19px; margin-top:24px }
-#briefDialog .brief-actions :is(a,button) {
+:is(#briefDialog,#briefInline) select { cursor:pointer; text-overflow:ellipsis }
+:is(#briefDialog,#briefInline) textarea { resize:vertical; overflow-wrap:anywhere }
+:is(#briefDialog,#briefInline) textarea::placeholder { color:var(--muted); opacity:.95 }
+:is(#briefDialog,#briefInline) :is(textarea,select,button,a):focus-visible { outline:2px solid var(--orange,#ed4c20); outline-offset:2px }
+:is(#briefDialog,#briefInline) .brief-pair { display:grid; grid-template-columns:1fr 1fr; gap:14px }
+:is(#briefDialog,#briefInline) p, :is(#briefDialog,#briefInline) .brief-actions>span { color:var(--muted); font-size:14px; line-height:1.5; overflow-wrap:anywhere }
+:is(#briefDialog,#briefInline) strong { color:var(--ink); font-weight:600 }
+:is(#briefDialog,#briefInline) #briefPrivacy, :is(#briefDialog,#briefInline) .brief-note { font-size:13px; margin-top:7px }
+:is(#briefDialog,#briefInline) .brief-actions { flex-wrap:wrap; border-top:1px solid var(--rule); padding-top:19px; margin-top:24px }
+:is(#briefDialog,#briefInline) .brief-actions :is(a,button) {
   display:inline-flex;
   align-items:center;
   justify-content:center;
@@ -59,21 +59,21 @@
   text-decoration:none;
   gap:14px;
 }
-#briefDialog .brief-edit { margin-right:auto; color:var(--muted) }
-#briefDialog .brief-edit:hover { text-decoration:underline; text-underline-offset:4px; color:var(--ink) }
-#briefDialog .brief-copy { padding:0 15px; border:1px solid var(--rule) }
-#briefDialog .brief-copy:hover { border-color:var(--ink) }
-#briefDialog .brief-actions .brief-primary { padding:0 19px; background:var(--ink); color:var(--surface) }
-#briefDialog .brief-primary:hover { background:color-mix(in srgb,var(--ink),var(--surface) 15%) }
-#briefDialog .brief-primary span { font-size:19px; font-weight:400; line-height:1 }
+:is(#briefDialog,#briefInline) .brief-edit { margin-right:auto; color:var(--muted) }
+:is(#briefDialog,#briefInline) .brief-edit:hover { text-decoration:underline; text-underline-offset:4px; color:var(--ink) }
+:is(#briefDialog,#briefInline) .brief-copy { padding:0 15px; border:1px solid var(--rule) }
+:is(#briefDialog,#briefInline) .brief-copy:hover { border-color:var(--ink) }
+:is(#briefDialog,#briefInline) .brief-actions .brief-primary { padding:0 19px; background:var(--ink); color:var(--surface) }
+:is(#briefDialog,#briefInline) .brief-primary:hover { background:color-mix(in srgb,var(--ink),var(--surface) 15%) }
+:is(#briefDialog,#briefInline) .brief-primary span { font-size:19px; font-weight:400; line-height:1 }
 @media(max-width:550px) {
-  #briefDialog .brief-body { padding:20px }
-  #briefDialog .brief-actions { display:grid; grid-template-columns:1fr 1fr; gap:8px }
-  #briefDialog .brief-actions>span, #briefDialog .brief-primary { grid-column:1/-1 }
-  #briefDialog .brief-edit { margin:0 }
-  #briefDialog .brief-pair { grid-template-columns:1fr; gap:0 }
-  #briefDialog select, #briefDialog textarea { font-size:16px }
-  #briefDialog label { margin-top:14px }
+  :is(#briefDialog,#briefInline) .brief-body { padding:20px }
+  :is(#briefDialog,#briefInline) .brief-actions { display:grid; grid-template-columns:1fr 1fr; gap:8px }
+  :is(#briefDialog,#briefInline) .brief-actions>span, :is(#briefDialog,#briefInline) .brief-primary { grid-column:1/-1 }
+  :is(#briefDialog,#briefInline) .brief-edit { margin:0 }
+  :is(#briefDialog,#briefInline) .brief-pair { grid-template-columns:1fr; gap:0 }
+  :is(#briefDialog,#briefInline) select, :is(#briefDialog,#briefInline) textarea { font-size:16px }
+  :is(#briefDialog,#briefInline) label { margin-top:14px }
 }
 @media(prefers-reduced-motion:no-preference) {
   #briefDialog[open] { animation:brief-open .2s ease-out }
