@@ -63,6 +63,8 @@
       {
         "@type": "ScholarlyArticle",
         "@id": "https://aderovick.github.io/beyond-accuracy/#paper",
+        "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.5281/zenodo.25655799"},
+        "sameAs": "https://zenodo.org/records/25655799",
         "headline": "Beyond accuracy: a statistical framework for detecting hidden reasoning failures in large language models",
         "author": {"@type": "Person", "@id": "https://aderovick.github.io/portfolio/#victor", "name": "Victor Odhiambo Adero"},
         "datePublished": "2026-12-26",
@@ -74,6 +76,8 @@
       {
         "@type": "ScholarlyArticle",
         "@id": "https://aderovick.github.io/target-trial-emulation/#paper",
+        "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.5281/zenodo.25655797"},
+        "sameAs": "https://zenodo.org/records/25655797",
         "headline": "Emulating the trial that was never run: targeted learning for treatment strategies in routine health records",
         "author": {"@type": "Person", "@id": "https://aderovick.github.io/portfolio/#victor", "name": "Victor Odhiambo Adero"},
         "datePublished": "2026-12-25",
@@ -348,16 +352,16 @@
 <div class="published" id="beyond-accuracy">
 <div><p class="type">Working paper · 2026 · AI evaluation and statistics</p>
 <h3>Beyond accuracy</h3>
-<p class="small">Victor Odhiambo Adero · <a class="textlink" href="https://github.com/AderoVick/beyond-accuracy" rel="noopener">Code, benchmark and data on GitHub</a></p>
-<p>Two language models with the same accuracy can differ sharply in how often rewording a problem flips their answer. An original benchmark of 7,000 twin-problem prompts, estimators of the flips, instability and calibration error that accuracy hides, and a 13,000-run simulation study against known truth: the usual flip rate reported 22.6% for a model whose rewordings flip 0.59% of answers, and the usual calibration test called a calibrated model miscalibrated in 54.2% of runs (5.5% with problems as the unit). A scorer runs in the browser.</p>
+<p class="small">Victor Odhiambo Adero · <a class="textlink" href="https://doi.org/10.5281/zenodo.25655799" rel="noopener">DOI 10.5281/zenodo.25655799</a> · <a class="textlink" href="https://zenodo.org/records/25655799" rel="noopener">View on Zenodo</a> · <a class="textlink" href="https://github.com/AderoVick/beyond-accuracy" rel="noopener">Code, benchmark and data on GitHub</a></p>
+<p>How much does wording affect a model’s accuracy? I built a 7,000-prompt benchmark and tested the scoring methods in 13,000 simulations. For one simulated model, sampling once per wording gave a 22.6% disagreement rate in correctness. The true excess disagreement due to rewording was just 0.59%. The calibration test’s false alarm rate fell from 54.2% to 5.5% when it grouped responses by problem.</p>
 <p class="small"><a class="textlink" href="../beyond-accuracy/paper.html">Read the paper</a> · <a class="textlink" href="../beyond-accuracy/paper.pdf">PDF</a> · <a class="textlink" href="../beyond-accuracy/#demo">Audit a model in your browser</a> · <a class="textlink" href="../beyond-accuracy/#benchmark">The benchmark</a> · <a class="textlink" href="../beyond-accuracy/brief.html">Brief for buyers, builders, regulators and investors</a></p></div>
 <a class="btn outline" href="../beyond-accuracy/"><svg class="icon" aria-hidden="true"><use href="#doc"/></svg>Explore study</a>
 </div>
 <div class="published" id="target-trial-emulation">
 <div><p class="type">Working paper · 2026 · Health and causal inference</p>
 <h3>Emulating the trial that was never run</h3>
-<p class="small">Victor Odhiambo Adero · <a class="textlink" href="https://github.com/AderoVick/target-trial-emulation" rel="noopener">Code and data on GitHub</a></p>
-<p>Which treatment strategy would a trial have favoured, when no trial was run? In 1,000 simulated cohorts with known true risks, a cross-fitted targeted estimator recovered the effect of intensifying treatment at a marker of 7.0% rather than 8.0% with bias +0.04 points and 96.5% coverage, and halved the bias of ordinary targeted estimation when every main-term model was wrong. No estimator survived a confounder missing from the records; a negative-control outcome flagged it in 48% of the cohorts that had it.</p>
+<p class="small">Victor Odhiambo Adero · <a class="textlink" href="https://doi.org/10.5281/zenodo.25655797" rel="noopener">DOI 10.5281/zenodo.25655797</a> · <a class="textlink" href="https://zenodo.org/records/25655797" rel="noopener">View on Zenodo</a> · <a class="textlink" href="https://github.com/AderoVick/target-trial-emulation" rel="noopener">Code and data on GitHub</a></p>
+<p>How well can routine health records reproduce a trial result? I compared five estimators across 1,000 simulated cohorts. In the baseline scenario, the cross-fitted estimator had a bias of +0.04 percentage points, and its 95% intervals covered the true effect in 96.5% of cohorts. When unrecorded frailty influenced treatment, every estimator overstated the benefit of earlier treatment. A negative-control check raised a warning in only 97 of those 200 cohorts (48.5%).</p>
 <p class="small"><a class="textlink" href="../target-trial-emulation/paper.html">Read the paper</a> · <a class="textlink" href="../target-trial-emulation/paper.pdf">PDF</a> · <a class="textlink" href="../target-trial-emulation/#demo">Re-weight a cohort</a> · <a class="textlink" href="../target-trial-emulation/brief.html">Brief for health systems and funders</a></p></div>
 <a class="btn outline" href="../target-trial-emulation/"><svg class="icon" aria-hidden="true"><use href="#doc"/></svg>Explore study</a>
 </div>

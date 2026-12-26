@@ -23,7 +23,7 @@
   {
     "repo": "beyond-accuracy",
     "title": "Beyond accuracy",
-    "summary": "Two models with the same accuracy can differ sharply in how often a reworded problem flips their answer. An original 7,000-prompt twin-problem benchmark, estimators with problem-level error bars for the flips, instability and calibration error that accuracy hides, and a scorer that runs in the browser.",
+    "summary": "Does rewording a problem affect a model’s chance of getting it right? Explore a 7,000-prompt benchmark, separate wording sensitivity from sampling noise and check how well confidence matches accuracy in your browser.",
     "category": "Research",
     "language": "Python",
     "topics": [

@@ -69,6 +69,8 @@
           "item": {
             "@type": "ScholarlyArticle",
             "@id": "https://aderovick.github.io/beyond-accuracy/#paper",
+            "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.5281/zenodo.25655799"},
+            "sameAs": "https://zenodo.org/records/25655799",
             "headline": "Beyond accuracy: a statistical framework for detecting hidden reasoning failures in large language models",
             "author": {"@type": "Person", "@id": "https://aderovick.github.io/portfolio/#victor", "name": "Victor Odhiambo Adero"},
             "datePublished": "2026-12-26",
@@ -84,6 +86,8 @@
           "item": {
             "@type": "ScholarlyArticle",
             "@id": "https://aderovick.github.io/target-trial-emulation/#paper",
+            "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.5281/zenodo.25655797"},
+            "sameAs": "https://zenodo.org/records/25655797",
             "headline": "Emulating the trial that was never run: targeted learning for treatment strategies in routine health records",
             "author": {"@type": "Person", "@id": "https://aderovick.github.io/portfolio/#victor", "name": "Victor Odhiambo Adero"},
             "datePublished": "2026-12-25",
@@ -286,8 +290,10 @@
 <a href="../beyond-accuracy/paper.pdf">PDF</a>
 <a class="launch-study" href="../beyond-accuracy/#demo">Open demo <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a>
 <a class="download" href="../data/research/flips.csv" download>Results CSV ↓</a></div>
-<div class="pub-extra"><details><summary>Overview &amp; links<span class="plus"></span></summary><p class="pub-abstract">Benchmark accuracy averages one sampled answer to one wording of each problem, so it cannot show whether a model's answer depends on how a problem is worded, whether repeated samples agree, or whether its stated confidence means anything. This study builds an original benchmark of 7,000 prompts (1,000 problems, each in six same-answer wordings and an edited twin), derives estimators with problems as the sampling unit, and checks them in 13,000 simulated benchmark runs against models whose true behaviour is known. For a model whose rewordings change 0.59% of answers, the usual one-sample flip rate reported 22.6%; the paper's excess flip rate was unbiased, with coverage 94.4–95.9%. Treating its responses as independent, ‘95%’ intervals for accuracy over all six wordings covered 47% of the time. No real language model was evaluated.</p><div class="refs"><a href="../beyond-accuracy/#benchmark">The benchmark and its datasheet</a>
+<div class="pub-extra"><details><summary>Overview &amp; links<span class="plus"></span></summary><p class="pub-abstract">How much does rewording a problem change the probability of a correct answer? This study uses 1,000 problems, each with six equivalent wordings and an edited version with a different answer. All 13,000 benchmark runs used simulated models. For the steady model, sampling once per wording gave a 22.6% disagreement rate in correctness. The true excess disagreement above the noise from repeated sampling was 0.59%. Across the six main model profiles, the proposed estimator’s 95% intervals covered the true excess rate in 94.4–95.9% of runs. For the steady model’s accuracy across all six wordings, grouping responses by problem raised coverage from 47.2% to 95.0%.</p><div class="refs"><a href="../beyond-accuracy/#benchmark">The benchmark and its datasheet</a>
 <a href="../beyond-accuracy/brief.html">Brief for buyers, builders, regulators and investors</a>
+<a href="https://doi.org/10.5281/zenodo.25655799" rel="noopener">DOI 10.5281/zenodo.25655799</a>
+<a href="https://zenodo.org/records/25655799" rel="noopener">View on Zenodo</a>
 <a href="https://github.com/AderoVick/beyond-accuracy">Code, benchmark and data on GitHub</a></div></details><details><summary>Reproduce<span class="plus"></span></summary><p>Truth, mean estimate, bias, empirical and model standard errors, coverage and rejection rates of every estimator (accuracy, disagreement, pass^k, excess flip rate, hidden sensitivity, stale answers, calibration error and the mixed model's variances), by simulated model and run size.</p><div class="refs"><a href="https://github.com/AderoVick/beyond-accuracy/blob/670f82626e8e878a0dcec819633c08746b1ec61f/README.md#reproduce-the-study">Reproduction instructions <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a><a href="https://github.com/AderoVick/beyond-accuracy/blob/670f82626e8e878a0dcec819633c08746b1ec61f/results/summary.csv">Original CSV on GitHub <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a></div></details><details><summary>Cite<span class="plus"></span></summary><button class="copy-cite" type="button">Copy BibTeX</button><pre><code>@techreport{adero2026flip,
   author      = {Adero, Victor Odhiambo},
   title       = {Beyond accuracy: a statistical framework for
@@ -295,6 +301,7 @@
                  language models},
   institution = {AderoVick working papers},
   year        = {2026},
+  doi         = {10.5281/zenodo.25655799},
   url         = {https://aderovick.github.io/beyond-accuracy/paper.html}
 }</code></pre></details></div>
 </div>
@@ -308,7 +315,9 @@
 <a href="../target-trial-emulation/paper.pdf">PDF</a>
 <a class="launch-study" href="../target-trial-emulation/#demo">Open demo <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a>
 <a class="download" href="../data/research/trials.csv" download>Results CSV ↓</a></div>
-<div class="pub-extra"><details><summary>Overview &amp; links<span class="plus"></span></summary><p class="pub-abstract">When no randomised trial compares two treatment strategies, routine health records can be analysed as if one had been run. This study emulates a trial of intensifying treatment when a marker first reaches 7.0% versus 8.0%, in 1,000 simulated cohorts whose true risks are known. The true difference in three-year cardiovascular risk was −1.58 percentage points. With every confounder recorded, a cross-fitted targeted estimator with an ensemble had bias +0.04 points and 96.5% coverage, where an unweighted per-protocol analysis overstated the benefit by 17%. When clinicians acted on a frailty the record lacked, every adjusted estimator overstated it by about 72%, and a negative-control outcome flagged 48% of those cohorts.</p><div class="refs"><a href="../target-trial-emulation/brief.html">Brief for health systems and funders</a>
+<div class="pub-extra"><details><summary>Overview &amp; links<span class="plus"></span></summary><p class="pub-abstract">This study uses 1,000 simulated cohorts to compare five methods for estimating the effect of intensifying treatment at a marker threshold of 7.0% versus 8.0%. The true difference in three-year cardiovascular risk was −1.58 percentage points in four scenarios and −1.05 points in the nonlinear scenario. In the baseline scenario, the cross-fitted targeted estimator had a bias of +0.04 percentage points and 96.5% coverage for nominal 95% intervals. When unrecorded frailty influenced treatment, all five methods overstated the simulated benefit of earlier treatment. A negative-control outcome raised a warning in 97 of 200 such cohorts (48.5%).</p><div class="refs"><a href="../target-trial-emulation/brief.html">Brief for health systems and funders</a>
+<a href="https://doi.org/10.5281/zenodo.25655797" rel="noopener">DOI 10.5281/zenodo.25655797</a>
+<a href="https://zenodo.org/records/25655797" rel="noopener">View on Zenodo</a>
 <a href="https://github.com/AderoVick/target-trial-emulation">Code and data on GitHub</a></div></details><details><summary>Reproduce<span class="plus"></span></summary><p>Bias, empirical and model standard errors, root mean squared error, coverage and interval width of five estimators of each strategy's three-year risk and of their difference, by simulated scenario.</p><div class="refs"><a href="https://github.com/AderoVick/target-trial-emulation/blob/d2d218ace69bfd11aed676b92781b725d53ca9cb/README.md#reproduce">Reproduction instructions <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a><a href="https://github.com/AderoVick/target-trial-emulation/blob/d2d218ace69bfd11aed676b92781b725d53ca9cb/results/summary_estimators.csv">Original CSV on GitHub <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a></div></details><details><summary>Cite<span class="plus"></span></summary><button class="copy-cite" type="button">Copy BibTeX</button><pre><code>@techreport{adero2026tte,
   author      = {Adero, Victor Odhiambo},
   title       = {Emulating the trial that was never run: targeted
@@ -316,6 +325,7 @@
                  health records},
   institution = {AderoVick working papers},
   year        = {2026},
+  doi         = {10.5281/zenodo.25655797},
   url         = {https://aderovick.github.io/target-trial-emulation/paper.html}
 }</code></pre></details></div>
 </div>
