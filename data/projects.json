@@ -304,6 +304,28 @@
     "stars": 1
   },
   {
+    "repo": "survey-data-check",
+    "title": "Survey Data Check",
+    "summary": "A free data quality report for survey exports that runs entirely in the browser: duplicates, missing-value codes, outliers, rushed interviews, straightlining, GPS, weights and interviewer effects, with row numbers and a generated cleaning script.",
+    "category": "Data quality",
+    "language": "Python",
+    "topics": [
+      "Data Quality",
+      "Survey Methods",
+      "Interviewer Effects",
+      "Data Cleaning",
+      "Privacy",
+      "JavaScript"
+    ],
+    "websiteUrl": "https://aderovick.github.io/survey-data-check/",
+    "appUrl": "https://aderovick.github.io/survey-data-check/?sample",
+    "repoUrl": "https://github.com/AderoVick/survey-data-check",
+    "updatedAt": "2026-12-26T13:44:56Z",
+    "status": "Live",
+    "featured": false,
+    "stars": 0
+  },
+  {
     "repo": "audit-reserve-paper",
     "title": "Keep now or wait?",
     "summary": "Reproduce the Audit Reserve simulation and test how the best archive plan changes when channel swaps are more likely in some test bays than in others.",
