@@ -1,6 +1,10 @@
-const CACHE = 'aderovick-hub-v12';
-const ASSETS = ['./','index.html','order.html','portal.html','checkout.html','assets/css/styles.css','assets/js/config.js','assets/js/app.js','data/projects.json','data/services.json','data/posts.json','assets/icons/favicon.svg','assets/icons/ridge.svg','assets/brand/favicon.svg','assets/css/home.css','portfolio/fonts/inter.woff2','assets/fonts/newsreader-normal-400.woff2','assets/fonts/newsreader-italic-400.woff2','research/','assets/css/studio.css','assets/css/research.css','assets/css/brief.css','assets/css/experiment.css','assets/js/navigation.js','assets/js/study-art.js','assets/js/surface.js','assets/js/research.js','assets/js/brief.js','assets/js/experiment.js','data/research/index.json','data/research/nowcast.csv','data/research/datacenter.csv','data/research/trials.csv','data/research/reserve.csv','data/research/flips.csv','data/research/privacy.csv','data/research/insurance.csv','data/research/mules.csv','data/research/reasoning.csv','data/research/linkage.csv'];
-self.addEventListener('install', event => event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS))));
+const CACHE = 'aderovick-hub-v13';
+const ASSETS = ['./','index.html','order.html','portal.html','checkout.html','assets/css/styles.css','assets/js/config.js','assets/js/app.js','data/projects.json','data/services.json','data/posts.json','assets/icons/favicon.svg','assets/icons/ridge.svg','assets/brand/favicon.svg','assets/css/home.css','portfolio/fonts/inter.woff2','assets/fonts/newsreader-normal-400.woff2','assets/fonts/newsreader-italic-400.woff2','research/','assets/css/studio.css?v=evenfield-1','assets/css/research.css','assets/css/brief.css','assets/css/experiment.css','assets/js/navigation.js','assets/js/study-art.js','assets/js/surface.js','assets/js/research.js','assets/js/brief.js','assets/js/experiment.js','data/research/index.json','data/research/nowcast.csv','data/research/datacenter.csv','data/research/trials.csv','data/research/reserve.csv','data/research/flips.csv','data/research/privacy.csv','data/research/insurance.csv','data/research/mules.csv','data/research/reasoning.csv','data/research/linkage.csv'];
+// Revalidate the new offline bundle instead of copying old HTTP cache entries.
+self.addEventListener('install', event => {
+  const requests = ASSETS.map(url => new Request(url, {cache: 'no-cache'}));
+  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(requests)));
+});
 self.addEventListener('activate', event => event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(key => key.startsWith('aderovick-hub-') && key !== CACHE).map(key => caches.delete(key))))));
 self.addEventListener('fetch', event => {
   const request = event.request;
@@ -11,7 +15,8 @@ self.addEventListener('fetch', event => {
   event.respondWith((async () => {
     const cache = await caches.open(CACHE);
     try {
-      const response = await fetch(request);
+      const page = request.mode === 'navigate' && /^\/(?:research\/)?(?:index\.html)?$/.test(url.pathname);
+      const response = page ? await fetch(request, {cache: 'no-cache'}) : await fetch(request);
       if (response.ok && response.status !== 206) cache.put(request,response.clone()).catch(() => {});
       return response;
     } catch {

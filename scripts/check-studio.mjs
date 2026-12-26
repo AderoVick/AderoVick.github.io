@@ -12,7 +12,15 @@ for(const match of cache.matchAll(/'([^']+)'/g)) {
   const file=match[1].endsWith('/')?match[1]+'index.html':match[1];
   assert(existsSync(path(file)), 'Missing cached resource '+file);
 }
+const studio = home.match(/href="(assets\/css\/studio\.css\?v=[\w.-]+)"/)?.[1];
+assert(studio && cache.includes("'"+studio+"'"), 'Version the studio stylesheet and cache its exact URL');
 for (const source of [home,research]) {
+  assert(source.includes(studio+'"'), 'Homepage and research must load the same studio revision');
+  const logos = source.match(/<svg class="ef-logo"[^>]+>/g) || [];
+  assert.equal(logos.length,source===home?2:1,'Missing Evenfield wordmark');
+  for (const logo of logos) {
+    assert(/style="[^"]*width:auto/.test(logo) && /style="[^"]*height:[\d.]+em/.test(logo), 'Wordmark must override cached icon sizes');
+  }
   const ids=Array.from(source.matchAll(/\sid="([^"]+)"/g),m=>m[1]);
   assert.equal(ids.length,new Set(ids).size,'Duplicate HTML id');
   for (const tag of source.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) JSON.parse(tag[1]);

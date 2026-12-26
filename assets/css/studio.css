@@ -18,7 +18,11 @@
 #mainNav a::after{bottom:1px;height:2px}
 .workspace-link{color:var(--ink);font-weight:550;text-decoration:underline;text-underline-offset:4px}
 #mainNav .nav-start{display:none}
-@media(max-width:350px){#mainNav .nav-start{display:block}}
+/* Keep the full wordmark and move the project link into the menu on narrow phones. */
+@media(max-width:440px){
+ .mast .tools .solid{display:none}
+ #mainNav .nav-start{display:block}
+}
 .tools{gap:17px}
 .tools .solid{font-size:14px;padding:0 19px;min-height:43px;gap:15px}
 .solid,.outline{border-radius:8px;font-weight:570}
@@ -209,6 +213,7 @@ summary{letter-spacing:-.025em}
 /* Evenfield Analytics logo: ink follows the text colour, the orange and the faint points follow the theme */
 :root{--logo-faint:#d3d2cc}
 :root[data-theme=dark]{--logo-faint:#393e44}
+/* Older copies of the HTML still need the size here until they refresh. */
 a.brand svg.ef-logo{height:1.32em;width:auto;flex:none;color:var(--ink)}
 .launch .launch-link{align-self:center;padding-inline:4px;gap:8px;font-size:15px}
 @media(max-width:560px){.launch .launch-link{font-size:13.5px}}
