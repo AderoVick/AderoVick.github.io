@@ -67,11 +67,22 @@
   <meta name="citation_technical_report_institution" content="AderoVick working papers">
   <meta name="citation_language" content="en">
   <link rel="stylesheet" href="assets/style.css">
+  <style media="screen">
+    p a, p code { overflow-wrap: anywhere; white-space: normal; }
+    nav.top .wide { flex-wrap: wrap; row-gap: .45rem; padding-block: .625rem; }
+    nav.top .links { min-width: 0; row-gap: .3rem; }
+    nav.top .ef-home { flex: none; max-width: 100%; color: #17191c; --ef-faint: #d3d2cc; --ef-dot: #f65020; }
+    @media (prefers-color-scheme: dark) {
+      nav.top .ef-home { color: #faf8f3; --ef-faint: #393e44; --ef-dot: #ff8057; }
+    }
+  </style>
 </head>
 <body>
 <nav class="top" aria-label="Site">
   <div class="wide">
-    <a href="https://aderovick.github.io/">AderoVick · Victor Odhiambo Adero</a>
+    <a href="https://aderovick.github.io/" class="ef-home" aria-label="Evenfield Analytics home" title="Evenfield Analytics · Victor Odhiambo Adero">
+      <svg class="ef-logo" viewBox="-2 -2 409.3 64" width="225" height="35" style="display:block;width:clamp(180px,25vw,225px);max-width:100%;height:auto" aria-hidden="true" focusable="false"><circle cx="3.48" cy="3.48" r="3.48" fill="currentColor"/><circle cx="16.74" cy="3.48" r="3.48" fill="currentColor"/><circle cx="30" cy="3.48" r="3.48" fill="currentColor"/><circle cx="43.26" cy="3.48" r="3.48" fill="currentColor"/><circle cx="56.52" cy="3.48" r="3.48" fill="currentColor"/><circle cx="3.48" cy="16.74" r="3.48" fill="currentColor"/><circle cx="16.74" cy="16.74" r="3.48" fill="var(--ef-faint)"/><circle cx="30" cy="16.74" r="3.48" fill="var(--ef-faint)"/><circle cx="43.26" cy="16.74" r="3.48" fill="var(--ef-faint)"/><circle cx="56.52" cy="16.74" r="3.48" fill="var(--ef-faint)"/><circle cx="3.48" cy="30" r="3.48" fill="currentColor"/><circle cx="16.74" cy="30" r="3.48" fill="currentColor"/><circle cx="30" cy="30" r="3.48" fill="var(--ef-dot)"/><circle cx="43.26" cy="30" r="3.48" fill="var(--ef-faint)"/><circle cx="56.52" cy="30" r="3.48" fill="var(--ef-faint)"/><circle cx="3.48" cy="43.26" r="3.48" fill="currentColor"/><circle cx="16.74" cy="43.26" r="3.48" fill="var(--ef-faint)"/><circle cx="30" cy="43.26" r="3.48" fill="var(--ef-faint)"/><circle cx="43.26" cy="43.26" r="3.48" fill="var(--ef-faint)"/><circle cx="56.52" cy="43.26" r="3.48" fill="var(--ef-faint)"/><circle cx="3.48" cy="56.52" r="3.48" fill="currentColor"/><circle cx="16.74" cy="56.52" r="3.48" fill="currentColor"/><circle cx="30" cy="56.52" r="3.48" fill="currentColor"/><circle cx="43.26" cy="56.52" r="3.48" fill="currentColor"/><circle cx="56.52" cy="56.52" r="3.48" fill="currentColor"/><path transform="translate(75 0)" d="M37.2 40A16.7 16.7 0 1 0 32.91 51.17M3.8 40H37.2M48 23.8L63.6 56.2L79.2 23.8M123.4 40A16.7 16.7 0 1 0 119.11 51.17M90 40H123.4M137.4 56.2V23.8M137.4 40A16.7 16.7 0 0 1 170.8 40V56.2M192.4 56.2V15.3A11.5 11.5 0 0 1 203.9 3.8M182.8 23.8H203M217.1 56.2V23.8M264.7 40A16.7 16.7 0 1 0 260.41 51.17M231.3 40H264.7M278.9 56.2V3.8M326.5 40A16.7 16.7 0 1 0 293.1 40A16.7 16.7 0 1 0 326.5 40M326.5 56.2V3.8" fill="none" stroke="currentColor" stroke-width="7.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="292.1" cy="8.9" r="4.48" fill="var(--ef-dot)"/></svg>
+    </a>
     <div class="links"><a href="paper.html">Paper</a><a href="paper.pdf">PDF</a><a href="#demo">Demo</a><a href="#results">Results</a><a href="brief.html">Brief</a><a href="source.zip" download>Code (ZIP)</a><a href="https://aderovick.github.io/research/">All research</a></div>
   </div>
 </nav>

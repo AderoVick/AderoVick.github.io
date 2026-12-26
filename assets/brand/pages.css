@@ -1,0 +1,33 @@
+/* Shared home link on profiles, guides and tools. Keep it out of legacy icon rules. */
+.ef-home{display:inline-flex;align-items:center;flex:none;width:225px;min-height:44px;max-width:100%;line-height:1}
+.ef-home img{display:block;width:100%;height:auto}
+.ef-home:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.mast .nav{gap:16px}
+.mast .page-nav,.foot .wrap{display:flex;align-items:center;flex-wrap:wrap;gap:12px 24px}
+.mast .page-nav{font-size:.95rem;justify-content:flex-end;font-weight:550}
+.mast .page-nav a{white-space:nowrap}
+.foot .wrap{padding-block:28px;font-size:.9rem;border-top:1px solid #c7cecd}
+.foot .wrap span{margin-right:auto}
+.foot .wrap a:hover,.page-nav a:not(.contactbtn):hover{text-decoration:underline;text-underline-offset:.2em}
+@media(max-width:850px){.top .ef-home{width:189px}.top .top-tools{flex:none}}
+@media(max-width:740px){
+ .ef-home{width:189px}
+ .editorial .mast .nav{height:auto;padding-block:9px 12px;align-items:flex-start;flex-direction:column;gap:5px}
+ .mast .page-nav{width:100%;justify-content:space-between;gap:6px 12px;font-size:14px}
+ .mast .page-nav .contactbtn{padding:.52rem .8rem;font-size:13px}
+ .foot .wrap{gap:14px 20px}.foot .wrap span{flex-basis:100%}
+}
+@media(max-width:620px){
+ .top:has(.top-tools #storage){--top:64px}
+ .top .top-tools #storage{font-size:0;gap:0;width:35px;padding:0;margin:0 2px}
+}
+@media(max-width:480px){
+ :root:has(.top-tools #storage){--top:104px}
+ .top:has(.top-tools #storage){height:var(--top,104px);--top:104px;display:grid;grid-template-columns:1fr auto;grid-template-rows:50px 45px;gap:0 6px}
+ .top .product{display:inline-block;padding:0;border:0;font-size:12px;letter-spacing:0}
+ .top .top-tools{grid-column:1/-1;margin:0;justify-content:space-between;gap:6px}
+ .top .top-tools #storage{width:auto;padding-inline:6px;gap:4px;font-size:12px;margin-inline:auto 0}
+}
+@media(max-width:379px){.ef-home,.top .ef-home{width:180px}.mast .page-nav{font-size:13px;gap:6px}.mast .page-nav .contactbtn{padding:.45rem .55rem}}
+@media(max-width:355px){.top .product{display:none}.top .top-tools #storage{font-size:0;gap:0;width:30px}}
+@media print{.ef-home{display:none}}

@@ -8,7 +8,6 @@ window.ADEROVICK_CONFIG = Object.freeze({
   researchGateUrl: "https://www.researchgate.net/profile/Victor-Odhiambo-Adero",
   email: "bornfacevictor@gmail.com",
   clientWorkspace: "https://aderovick-clients.lush-bear-8096.chatgpt.site/",
-  phone: "+254 768 624 915",
   location: "Kenya · Remote worldwide",
   currency: "USD",
   exchangeRateKesPerUsd: 130,

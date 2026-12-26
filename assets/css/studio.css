@@ -200,7 +200,7 @@ summary{letter-spacing:-.025em}
  .tools .solid svg{display:none}
 }
 @media(max-width:379px){
- .brand{font-size:18px}.brand svg{width:26px}
+ .brand{font-size:20px}.foot-grid .brand{font-size:20px}.brand svg{width:26px}
  .launch .btn{padding:0 10px;font-size:12.5px;gap:6px}
  .launch{gap:7px}
  .modelbar{gap:6px}

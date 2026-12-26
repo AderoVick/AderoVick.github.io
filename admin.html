@@ -5,13 +5,14 @@
   <title>Admin Centre | Evenfield Analytics</title>
   <meta name="description" content="Evenfield Analytics administration dashboard for projects, orders, payments and social publishing.">
   <meta name="robots" content="noindex,nofollow">
-  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/css/styles.css">
+<link rel="stylesheet" href="assets/brand/utility.css?v=1">
 </head>
 <body>
 <header class="site-header"><div class="container navbar">
-  <a class="brand" href="index.html"><span class="brand-mark">EF</span><span class="brand-text">Evenfield <small>Admin Centre</small></span></a>
+  <a class="ef-home" href="./" aria-label="Evenfield Analytics home"><img src="assets/brand/evenfield-logo-compact-dark.svg" width="225" height="35" alt="Evenfield Analytics"></a>
   <nav class="nav-links" id="mainNav"><a href="#overview">Overview</a><a href="#orders">Orders</a><a href="#publisher">Publisher</a><a href="#projects">Projects</a></nav>
-  <div class="nav-actions"><a class="btn btn-ghost desktop-only" href="index.html">View public hub</a><button class="menu-btn" id="menuButton">☰</button></div>
+  <div class="nav-actions"><a class="btn btn-ghost desktop-only" href="index.html">View website</a><button class="menu-btn" id="menuButton" aria-label="Toggle navigation">☰</button></div>
 </div></header>
 <main>
 <section class="page-hero"><div class="container"><span class="eyebrow">Private workspace</span><h1>Run the platform from one place.</h1><p class="section-copy">Review orders, monitor payments, update project links and publish approved posts. Production actions require an authenticated admin account.</p><div id="adminStatus" class="notice warning mt-2">Demo dashboard. Connect Supabase and assign the admin role before enabling production actions.</div></div></section>
@@ -36,5 +37,5 @@
 
 <div class="modal" id="orderModal" role="dialog" aria-modal="true" aria-labelledby="orderModalTitle"><div class="modal-card"><div class="modal-head"><div><span class="eyebrow">Order management</span><h2 id="orderModalTitle">Update order</h2></div><button class="icon-btn" type="button" id="closeOrderModal" aria-label="Close">×</button></div><form id="orderUpdateForm"><input type="hidden" id="updateOrderId"><div class="form-grid"><div class="field"><label for="updateStatus">Status</label><select class="select" id="updateStatus"><option>Submitted</option><option>Under review</option><option>Quoted</option><option>In progress</option><option>Review</option><option>Completed</option><option>Cancelled</option></select></div><div class="field"><label for="updateCurrency">Quote currency</label><select class="select" id="updateCurrency"><option>USD</option><option>KES</option><option>GBP</option><option>EUR</option></select></div><div class="field"><label for="updateAmount">Approved quote</label><input class="input" id="updateAmount" type="number" min="1" step="0.01"></div><div class="field full"><label for="updateNotes">Private admin notes</label><textarea class="textarea" id="updateNotes"></textarea></div></div><div id="updateMessage" class="notice hidden mt-2"></div><button class="btn btn-primary btn-block mt-2" type="submit">Save order update</button></form></div></div>
 <div class="toast-stack" id="toastStack"></div>
-<script src="assets/js/config.js"></script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script type="module" src="assets/js/admin.js"></script>
+<script src="assets/js/config.js?v=public-1"></script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script type="module" src="assets/js/admin.js"></script>
 </body></html>

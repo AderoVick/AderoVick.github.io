@@ -1,0 +1,22 @@
+/* The utility pages have a dark header. The two workspace fallbacks use a light page. */
+.ef-home {
+  display: flex;
+  align-items: center;
+  width: 225px;
+  max-width: 100%;
+  min-height: 44px;
+  flex: none;
+}
+.ef-home img { display: block; width: 100%; height: auto; }
+main .ef-home { margin: 0 auto 1.25rem; }
+main.band .ef-home { margin-inline: 0; }
+.navbar { flex-wrap: wrap; }
+.navbar > .btn { white-space: nowrap; }
+@media (max-width: 740px) {
+  .ef-home { width: 189px; }
+  .navbar { gap: .5rem; }
+  .navbar > .btn { padding: .5rem .75rem; font-size: .875rem; }
+}
+@media (max-width: 379px) {
+  .ef-home { width: 180px; }
+}
