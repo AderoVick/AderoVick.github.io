@@ -1,26 +1,5 @@
 [
   {
-    "repo": "audit-retention-lab",
-    "title": "Audit Reserve",
-    "summary": "Choose which shift logs to keep in a simulated audit. Compare 243 archive plans across 32 possible recorder histories and see how waiting to resolve uncertainty changes the result.",
-    "category": "Decision analytics",
-    "language": "JavaScript",
-    "topics": [
-      "Decision analytics",
-      "Optimisation",
-      "Data quality",
-      "Simulation",
-      "JavaScript"
-    ],
-    "websiteUrl": "",
-    "appUrl": "https://aderovick.github.io/audit-retention-lab/",
-    "repoUrl": "https://github.com/AderoVick/audit-retention-lab",
-    "updatedAt": "2026-12-26T11:16:06Z",
-    "status": "Live",
-    "featured": true,
-    "stars": 0
-  },
-  {
     "repo": "beyond-accuracy",
     "title": "Beyond accuracy",
     "summary": "Does rewording a problem affect a model’s chance of getting it right? Explore a 7,000-prompt benchmark, separate wording sensitivity from sampling noise and check how well confidence matches accuracy in your browser.",
@@ -37,7 +16,7 @@
     "websiteUrl": "https://aderovick.github.io/beyond-accuracy/",
     "appUrl": "https://aderovick.github.io/beyond-accuracy/#demo",
     "repoUrl": "https://github.com/AderoVick/beyond-accuracy",
-    "updatedAt": "2026-12-26T11:15:25Z",
+    "updatedAt": "2026-12-26T11:59:07Z",
     "status": "Working paper",
     "featured": true,
     "stars": 0
@@ -59,8 +38,29 @@
     "websiteUrl": "https://aderovick.github.io/target-trial-emulation/",
     "appUrl": "https://aderovick.github.io/target-trial-emulation/#demo",
     "repoUrl": "https://github.com/AderoVick/target-trial-emulation",
-    "updatedAt": "2026-12-26T10:33:27Z",
+    "updatedAt": "2026-12-26T11:56:25Z",
     "status": "Working paper",
+    "featured": true,
+    "stars": 0
+  },
+  {
+    "repo": "audit-retention-lab",
+    "title": "Audit Reserve",
+    "summary": "Choose which shift logs to keep in a simulated audit. Compare 243 archive plans across 32 possible recorder histories and see how waiting to resolve uncertainty changes the result.",
+    "category": "Decision analytics",
+    "language": "JavaScript",
+    "topics": [
+      "Decision analytics",
+      "Optimisation",
+      "Data quality",
+      "Simulation",
+      "JavaScript"
+    ],
+    "websiteUrl": "",
+    "appUrl": "https://aderovick.github.io/audit-retention-lab/",
+    "repoUrl": "https://github.com/AderoVick/audit-retention-lab",
+    "updatedAt": "2026-12-26T11:16:06Z",
+    "status": "Live",
     "featured": true,
     "stars": 0
   },
