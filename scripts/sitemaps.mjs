@@ -35,7 +35,9 @@ const projects = [
   'ai-datacenter-energy/', 'ai-datacenter-energy/paper.html',
   'ai-datacenter-energy/paper.pdf', 'ai-datacenter-energy/brief.html',
   'target-trial-emulation/', 'target-trial-emulation/paper.html',
-  'target-trial-emulation/paper.pdf', 'target-trial-emulation/brief.html'
+  'target-trial-emulation/paper.pdf', 'target-trial-emulation/brief.html',
+  'beyond-accuracy/', 'beyond-accuracy/paper.html',
+  'beyond-accuracy/paper.pdf', 'beyond-accuracy/brief.html'
 ];
 const home = read('index.html');
 const urls = [...pages, ...projects].map(route => base + route);

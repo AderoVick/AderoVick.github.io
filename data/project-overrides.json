@@ -96,5 +96,15 @@
     "status": "Working paper",
     "summary": "Emulate a target trial of when to intensify treatment from simulated health records. Compare five estimators across 1,000 simulated cohorts, check for hidden confounding with a negative-control outcome, and re-weight a cohort in the browser.",
     "topics": ["Causal Inference", "Target Trial Emulation", "Targeted Learning", "Real-World Evidence", "Health Records", "Python"]
+  },
+  "beyond-accuracy": {
+    "title": "Beyond accuracy",
+    "category": "Research",
+    "websiteUrl": "https://aderovick.github.io/beyond-accuracy/",
+    "appUrl": "https://aderovick.github.io/beyond-accuracy/#demo",
+    "featured": true,
+    "status": "Working paper",
+    "summary": "Two models with the same accuracy can differ sharply in how often a reworded problem flips their answer. An original 7,000-prompt twin-problem benchmark, estimators with problem-level error bars for the flips, instability and calibration error that accuracy hides, and a scorer that runs in the browser.",
+    "topics": ["LLM Evaluation", "Benchmarks", "Robustness", "Calibration", "Mixed Models", "Python"]
   }
 }

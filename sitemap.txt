@@ -47,3 +47,7 @@ https://aderovick.github.io/target-trial-emulation/
 https://aderovick.github.io/target-trial-emulation/paper.html
 https://aderovick.github.io/target-trial-emulation/paper.pdf
 https://aderovick.github.io/target-trial-emulation/brief.html
+https://aderovick.github.io/beyond-accuracy/
+https://aderovick.github.io/beyond-accuracy/paper.html
+https://aderovick.github.io/beyond-accuracy/paper.pdf
+https://aderovick.github.io/beyond-accuracy/brief.html

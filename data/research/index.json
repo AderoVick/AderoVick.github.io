@@ -1,4 +1,11 @@
 {
+  "pub-flip": {
+    "file": "flips.csv",
+    "label": "Estimator performance",
+    "source": "https://github.com/AderoVick/beyond-accuracy/blob/670f82626e8e878a0dcec819633c08746b1ec61f/results/summary.csv",
+    "reproduce": "https://github.com/AderoVick/beyond-accuracy/blob/670f82626e8e878a0dcec819633c08746b1ec61f/README.md#reproduce-the-study",
+    "description": "Truth, mean estimate, bias, empirical and model standard errors, coverage and rejection rates of every estimator (accuracy, disagreement, pass^k, excess flip rate, hidden sensitivity, stale answers, calibration error and the mixed model's variances), by simulated model and run size."
+  },
   "pub-trial": {
     "file": "trials.csv",
     "label": "Estimator performance",
