@@ -1,6 +1,6 @@
 window.ADEROVICK_CONFIG = Object.freeze({
-  brandName: "AderoVick",
-  productName: "Digital Hub",
+  brandName: "Evenfield Analytics",
+  productName: "Analytics",
   ownerName: "Victor Odhiambo Adero",
   githubUser: "AderoVick",
   githubUrl: "https://github.com/AderoVick",

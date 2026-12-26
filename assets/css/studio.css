@@ -206,3 +206,9 @@ summary{letter-spacing:-.025em}
 @media(prefers-reduced-motion:reduce){
  .artwork canvas{transition:none}
 }
+/* Evenfield Analytics logo: ink follows the text colour, the orange and the faint points follow the theme */
+:root{--logo-faint:#d3d2cc}
+:root[data-theme=dark]{--logo-faint:#393e44}
+a.brand svg.ef-logo{height:1.32em;width:auto;flex:none;color:var(--ink)}
+.launch .launch-link{align-self:center;padding-inline:4px;gap:8px;font-size:15px}
+@media(max-width:560px){.launch .launch-link{font-size:13.5px}}

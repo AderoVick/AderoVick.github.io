@@ -1,14 +1,14 @@
 {
-  "name": "AderoVick | Victor Odhiambo Adero",
-  "short_name": "AderoVick",
+  "name": "Evenfield Analytics",
+  "short_name": "Evenfield",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#07111f",
-  "theme_color": "#07111f",
-  "description": "Statistics, research and analytical applications by Victor Odhiambo Adero, statistician and data analyst in Kenya.",
+  "background_color": "#17191c",
+  "theme_color": "#17191c",
+  "description": "Independent statistical consulting, research and analytical tools by Victor Odhiambo Adero, statistician.",
   "icons": [
-    {"src": "assets/icons/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"},
+    {"src": "assets/brand/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"},
     {"src": "assets/img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
     {"src": "assets/img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
   ]
