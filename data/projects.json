@@ -1,5 +1,50 @@
 [
   {
+    "repo": "audit-retention-lab",
+    "title": "Audit Reserve",
+    "summary": "Choose which shift logs to keep in a simulated audit. Compare 243 archive plans across 32 possible recorder histories and see how waiting to resolve uncertainty changes the result.",
+    "category": "Decision analytics",
+    "language": "JavaScript",
+    "topics": [
+      "Decision analytics",
+      "Optimisation",
+      "Data quality",
+      "Simulation",
+      "JavaScript"
+    ],
+    "websiteUrl": "",
+    "appUrl": "https://aderovick.github.io/audit-retention-lab/",
+    "paperUrl": "https://aderovick.github.io/audit-reserve-paper/paper.html",
+    "repoUrl": "https://github.com/AderoVick/audit-retention-lab",
+    "updatedAt": "2026-12-27T14:52:23Z",
+    "status": "Live",
+    "featured": true,
+    "stars": 0
+  },
+  {
+    "repo": "stem-arma-lab",
+    "title": "TextPulse Forecast Lab",
+    "summary": "Count topic words in dated text and forecast them with automatic ARIMA. A working paper checks the forecasts and their intervals against known truth and shows how an unfinished final week biases them.",
+    "category": "Data Science",
+    "language": "Python",
+    "topics": [
+      "NLP",
+      "Forecasting",
+      "ARIMA",
+      "Forecast Evaluation",
+      "Count Time Series",
+      "Streamlit"
+    ],
+    "websiteUrl": "https://aderovick.github.io/stem-arma-lab/",
+    "appUrl": "https://textpulse-forecast-lab.streamlit.app/",
+    "paperUrl": "https://aderovick.github.io/stem-arma-lab/paper.html",
+    "repoUrl": "https://github.com/AderoVick/stem-arma-lab",
+    "updatedAt": "2026-12-27T14:52:14Z",
+    "status": "Working paper",
+    "featured": true,
+    "stars": 2
+  },
+  {
     "repo": "beyond-accuracy",
     "title": "Beyond accuracy",
     "summary": "Does rewording a problem affect a model’s chance of getting it right? Explore a 7,000-prompt benchmark, separate wording sensitivity from sampling noise and check how well confidence matches accuracy in your browser.",
@@ -40,28 +85,6 @@
     "repoUrl": "https://github.com/AderoVick/target-trial-emulation",
     "updatedAt": "2026-12-26T11:56:25Z",
     "status": "Working paper",
-    "featured": true,
-    "stars": 0
-  },
-  {
-    "repo": "audit-retention-lab",
-    "title": "Audit Reserve",
-    "summary": "Choose which shift logs to keep in a simulated audit. Compare 243 archive plans across 32 possible recorder histories and see how waiting to resolve uncertainty changes the result.",
-    "category": "Decision analytics",
-    "language": "JavaScript",
-    "topics": [
-      "Decision analytics",
-      "Optimisation",
-      "Data quality",
-      "Simulation",
-      "JavaScript"
-    ],
-    "websiteUrl": "",
-    "appUrl": "https://aderovick.github.io/audit-retention-lab/",
-    "paperUrl": "https://aderovick.github.io/audit-reserve-paper/paper.html",
-    "repoUrl": "https://github.com/AderoVick/audit-retention-lab",
-    "updatedAt": "2026-12-26T11:16:06Z",
-    "status": "Live",
     "featured": true,
     "stars": 0
   },
@@ -174,29 +197,6 @@
     "status": "Working paper",
     "featured": true,
     "stars": 0
-  },
-  {
-    "repo": "stem-arma-lab",
-    "title": "TextPulse Forecast Lab",
-    "summary": "Count topic words in dated text and forecast them with automatic ARIMA. A working paper checks the forecasts and their intervals against known truth and shows how an unfinished final week biases them.",
-    "category": "Data Science",
-    "language": "Python",
-    "topics": [
-      "NLP",
-      "Forecasting",
-      "Streamlit",
-      "ARIMA",
-      "arma",
-      "data-analysis"
-    ],
-    "websiteUrl": "https://aderovick.github.io/stem-arma-lab/",
-    "appUrl": "https://textpulse-forecast-lab.streamlit.app/",
-    "paperUrl": "https://aderovick.github.io/stem-arma-lab/paper.html",
-    "repoUrl": "https://github.com/AderoVick/stem-arma-lab",
-    "updatedAt": "2026-12-24T03:13:34Z",
-    "status": "Working paper",
-    "featured": true,
-    "stars": 2
   },
   {
     "repo": "urban-analytics-suite",
