@@ -1,72 +1,5 @@
 [
   {
-    "repo": "stem-arma-lab",
-    "title": "TextPulse Forecast Lab",
-    "summary": "Count topic words in dated text and forecast them with automatic ARIMA. A working paper checks the forecasts and their intervals against known truth and shows how an unfinished final week biases them.",
-    "category": "Data Science",
-    "language": "Python",
-    "topics": [
-      "NLP",
-      "Forecasting",
-      "ARIMA",
-      "Forecast Evaluation",
-      "Count Time Series",
-      "Streamlit"
-    ],
-    "websiteUrl": "https://aderovick.github.io/stem-arma-lab/",
-    "appUrl": "https://textpulse-forecast-lab.streamlit.app/",
-    "paperUrl": "https://aderovick.github.io/stem-arma-lab/paper.html",
-    "repoUrl": "https://github.com/AderoVick/stem-arma-lab",
-    "updatedAt": "2026-12-27T15:18:27Z",
-    "status": "Working paper",
-    "featured": true,
-    "stars": 2
-  },
-  {
-    "repo": "audit-retention-lab",
-    "title": "Audit Reserve",
-    "summary": "Choose which shift logs to keep in a simulated audit. Compare 243 archive plans across 32 possible recorder histories and see how waiting to resolve uncertainty changes the result.",
-    "category": "Decision analytics",
-    "language": "JavaScript",
-    "topics": [
-      "Decision analytics",
-      "Optimisation",
-      "Data quality",
-      "Simulation",
-      "JavaScript"
-    ],
-    "websiteUrl": "",
-    "appUrl": "https://aderovick.github.io/audit-retention-lab/",
-    "paperUrl": "https://aderovick.github.io/audit-reserve-paper/paper.html",
-    "repoUrl": "https://github.com/AderoVick/audit-retention-lab",
-    "updatedAt": "2026-12-27T14:52:23Z",
-    "status": "Live",
-    "featured": true,
-    "stars": 0
-  },
-  {
-    "repo": "beyond-accuracy",
-    "title": "Beyond accuracy",
-    "summary": "Does rewording a problem affect a model’s chance of getting it right? Explore a 7,000-prompt benchmark, separate wording sensitivity from sampling noise and check how well confidence matches accuracy in your browser.",
-    "category": "Research",
-    "language": "Python",
-    "topics": [
-      "LLM Evaluation",
-      "Benchmarks",
-      "Robustness",
-      "Calibration",
-      "Mixed Models",
-      "Python"
-    ],
-    "websiteUrl": "https://aderovick.github.io/beyond-accuracy/",
-    "appUrl": "https://aderovick.github.io/beyond-accuracy/#demo",
-    "repoUrl": "https://github.com/AderoVick/beyond-accuracy",
-    "updatedAt": "2026-12-26T11:59:07Z",
-    "status": "Working paper",
-    "featured": true,
-    "stars": 0
-  },
-  {
     "repo": "target-trial-emulation",
     "title": "Emulating the trial that was never run",
     "summary": "Emulate a target trial of when to intensify treatment from simulated health records. Compare five estimators across 1,000 simulated cohorts, check for hidden confounding with a negative-control outcome, and re-weight a cohort in the browser.",
@@ -83,29 +16,7 @@
     "websiteUrl": "https://aderovick.github.io/target-trial-emulation/",
     "appUrl": "https://aderovick.github.io/target-trial-emulation/#demo",
     "repoUrl": "https://github.com/AderoVick/target-trial-emulation",
-    "updatedAt": "2026-12-26T11:56:25Z",
-    "status": "Working paper",
-    "featured": true,
-    "stars": 0
-  },
-  {
-    "repo": "ai-datacenter-energy",
-    "title": "Same work, less carbon?",
-    "summary": "Compare six ways to schedule AI training in a simulated data centre. Replay a week of electricity prices, emissions and power limits, then test how to measure savings.",
-    "category": "Research",
-    "language": "Python",
-    "topics": [
-      "Data Centres",
-      "Carbon-Aware Computing",
-      "Model Predictive Control",
-      "Stochastic Programming",
-      "Causal Inference",
-      "Python"
-    ],
-    "websiteUrl": "https://aderovick.github.io/ai-datacenter-energy/",
-    "appUrl": "https://aderovick.github.io/ai-datacenter-energy/#demo",
-    "repoUrl": "https://github.com/AderoVick/ai-datacenter-energy",
-    "updatedAt": "2026-12-25T15:48:19Z",
+    "updatedAt": "2026-12-27T21:30:09Z",
     "status": "Working paper",
     "featured": true,
     "stars": 0
@@ -127,7 +38,7 @@
     "websiteUrl": "https://aderovick.github.io/small-area-nowcasting/",
     "appUrl": "https://aderovick.github.io/small-area-nowcasting/#demo",
     "repoUrl": "https://github.com/AderoVick/small-area-nowcasting",
-    "updatedAt": "2026-12-25T12:01:29Z",
+    "updatedAt": "2026-12-27T21:30:03Z",
     "status": "Working paper",
     "featured": true,
     "stars": 0
@@ -149,10 +60,33 @@
     "websiteUrl": "https://aderovick.github.io/synthetic-microdata-privacy/",
     "appUrl": "https://aderovick.github.io/synthetic-microdata-privacy/#demo",
     "repoUrl": "https://github.com/AderoVick/synthetic-microdata-privacy",
-    "updatedAt": "2026-12-24T19:37:35Z",
+    "updatedAt": "2026-12-27T21:30:03Z",
     "status": "Working paper",
     "featured": true,
     "stars": 0
+  },
+  {
+    "repo": "stem-arma-lab",
+    "title": "TextPulse Forecast Lab",
+    "summary": "Count topic words in dated text and forecast them with automatic ARIMA. A working paper checks the forecasts and their intervals against known truth and shows how an unfinished final week biases them.",
+    "category": "Data Science",
+    "language": "Python",
+    "topics": [
+      "NLP",
+      "Forecasting",
+      "ARIMA",
+      "Forecast Evaluation",
+      "Count Time Series",
+      "Streamlit"
+    ],
+    "websiteUrl": "https://aderovick.github.io/stem-arma-lab/",
+    "appUrl": "https://textpulse-forecast-lab.streamlit.app/",
+    "paperUrl": "https://aderovick.github.io/stem-arma-lab/paper.html",
+    "repoUrl": "https://github.com/AderoVick/stem-arma-lab",
+    "updatedAt": "2026-12-27T21:30:03Z",
+    "status": "Working paper",
+    "featured": true,
+    "stars": 2
   },
   {
     "repo": "mule-network-detection",
@@ -171,75 +105,10 @@
     "websiteUrl": "https://aderovick.github.io/mule-network-detection/",
     "appUrl": "https://aderovick.github.io/mule-network-detection/#followup",
     "repoUrl": "https://github.com/AderoVick/mule-network-detection",
-    "updatedAt": "2026-12-24T07:40:50Z",
+    "updatedAt": "2026-12-27T21:29:58Z",
     "status": "Working paper",
     "featured": true,
     "stars": 0
-  },
-  {
-    "repo": "index-insurance-basis-risk",
-    "title": "Paying When It Hurts",
-    "summary": "Reducing basis risk in agricultural index insurance: a hierarchical Bayesian model that fuses weather-station, satellite rainfall, water-stress and greenness signals with crop cuts, plus audits farmers can trigger, compared with classic index contracts on a simulated region where every farm's loss is known.",
-    "category": "Research",
-    "language": "Python",
-    "topics": [
-      "Index Insurance",
-      "Climate Risk",
-      "Bayesian Inference",
-      "Remote Sensing",
-      "Survey Sampling",
-      "Python"
-    ],
-    "websiteUrl": "https://aderovick.github.io/index-insurance-basis-risk/",
-    "appUrl": "https://aderovick.github.io/index-insurance-basis-risk/#demo",
-    "repoUrl": "https://github.com/AderoVick/index-insurance-basis-risk",
-    "updatedAt": "2026-12-24T03:36:07Z",
-    "status": "Working paper",
-    "featured": true,
-    "stars": 0
-  },
-  {
-    "repo": "urban-analytics-suite",
-    "title": "Urban Analytics Suite",
-    "summary": "A complete analytics stack combining a FastAPI backend, Streamlit dashboard and reusable time-series utilities.",
-    "category": "Full-stack Analytics",
-    "language": "Python",
-    "topics": [
-      "FastAPI",
-      "Streamlit",
-      "APIs",
-      "Time Series",
-      "Python",
-      "Full-stack Analytics"
-    ],
-    "websiteUrl": "https://aderovick.github.io/urban-analytics-suite/",
-    "appUrl": "",
-    "repoUrl": "https://github.com/AderoVick/urban-analytics-suite",
-    "updatedAt": "2026-12-24T03:02:18Z",
-    "status": "Live",
-    "featured": true,
-    "stars": 1
-  },
-  {
-    "repo": "city-insights-platform",
-    "title": "City Insights Platform",
-    "summary": "Urban mobility and air-quality analytics with data processing, machine learning and an interactive interface.",
-    "category": "Urban Analytics",
-    "language": "Python",
-    "topics": [
-      "FastAPI",
-      "Machine Learning",
-      "Analytics",
-      "Urban Analytics",
-      "Python"
-    ],
-    "websiteUrl": "https://aderovick.github.io/city-insights-platform/",
-    "appUrl": "",
-    "repoUrl": "https://github.com/AderoVick/city-insights-platform",
-    "updatedAt": "2026-12-24T02:57:48Z",
-    "status": "Live",
-    "featured": true,
-    "stars": 1
   },
   {
     "repo": "reasoning-reliability",
@@ -258,7 +127,7 @@
     "websiteUrl": "https://aderovick.github.io/reasoning-reliability/",
     "appUrl": "https://aderovick.github.io/reasoning-reliability/#demo",
     "repoUrl": "https://github.com/AderoVick/reasoning-reliability",
-    "updatedAt": "2026-12-23T19:57:44Z",
+    "updatedAt": "2026-12-27T21:29:58Z",
     "status": "Working paper",
     "featured": true,
     "stars": 0
@@ -280,8 +149,139 @@
     "websiteUrl": "https://aderovick.github.io/panel-linkage-uncertainty/",
     "appUrl": "https://aderovick.github.io/panel-linkage-uncertainty/#demo",
     "repoUrl": "https://github.com/AderoVick/panel-linkage-uncertainty",
-    "updatedAt": "2026-12-23T19:56:03Z",
+    "updatedAt": "2026-12-27T21:29:58Z",
     "status": "Working paper",
+    "featured": true,
+    "stars": 0
+  },
+  {
+    "repo": "beyond-accuracy",
+    "title": "Beyond accuracy",
+    "summary": "Does rewording a problem affect a model’s chance of getting it right? Explore a 7,000-prompt benchmark, separate wording sensitivity from sampling noise and check how well confidence matches accuracy in your browser.",
+    "category": "Research",
+    "language": "Python",
+    "topics": [
+      "LLM Evaluation",
+      "Benchmarks",
+      "Robustness",
+      "Calibration",
+      "Mixed Models",
+      "Python"
+    ],
+    "websiteUrl": "https://aderovick.github.io/beyond-accuracy/",
+    "appUrl": "https://aderovick.github.io/beyond-accuracy/#demo",
+    "repoUrl": "https://github.com/AderoVick/beyond-accuracy",
+    "updatedAt": "2026-12-27T21:29:49Z",
+    "status": "Working paper",
+    "featured": true,
+    "stars": 0
+  },
+  {
+    "repo": "index-insurance-basis-risk",
+    "title": "Paying When It Hurts",
+    "summary": "Reducing basis risk in agricultural index insurance: a hierarchical Bayesian model that fuses weather-station, satellite rainfall, water-stress and greenness signals with crop cuts, plus audits farmers can trigger, compared with classic index contracts on a simulated region where every farm's loss is known.",
+    "category": "Research",
+    "language": "Python",
+    "topics": [
+      "Index Insurance",
+      "Climate Risk",
+      "Bayesian Inference",
+      "Remote Sensing",
+      "Survey Sampling",
+      "Python"
+    ],
+    "websiteUrl": "https://aderovick.github.io/index-insurance-basis-risk/",
+    "appUrl": "https://aderovick.github.io/index-insurance-basis-risk/#demo",
+    "repoUrl": "https://github.com/AderoVick/index-insurance-basis-risk",
+    "updatedAt": "2026-12-27T21:29:49Z",
+    "status": "Working paper",
+    "featured": true,
+    "stars": 0
+  },
+  {
+    "repo": "ai-datacenter-energy",
+    "title": "Same work, less carbon?",
+    "summary": "Compare six ways to schedule AI training in a simulated data centre. Replay a week of electricity prices, emissions and power limits, then test how to measure savings.",
+    "category": "Research",
+    "language": "Python",
+    "topics": [
+      "Data Centres",
+      "Carbon-Aware Computing",
+      "Model Predictive Control",
+      "Stochastic Programming",
+      "Causal Inference",
+      "Python"
+    ],
+    "websiteUrl": "https://aderovick.github.io/ai-datacenter-energy/",
+    "appUrl": "https://aderovick.github.io/ai-datacenter-energy/#demo",
+    "repoUrl": "https://github.com/AderoVick/ai-datacenter-energy",
+    "updatedAt": "2026-12-27T21:29:39Z",
+    "status": "Working paper",
+    "featured": true,
+    "stars": 0
+  },
+  {
+    "repo": "urban-analytics-suite",
+    "title": "Urban Analytics Suite",
+    "summary": "A complete analytics stack combining a FastAPI backend, Streamlit dashboard and reusable time-series utilities.",
+    "category": "Full-stack Analytics",
+    "language": "Python",
+    "topics": [
+      "FastAPI",
+      "Streamlit",
+      "APIs",
+      "Time Series",
+      "Python",
+      "Full-stack Analytics"
+    ],
+    "websiteUrl": "https://aderovick.github.io/urban-analytics-suite/",
+    "appUrl": "",
+    "repoUrl": "https://github.com/AderoVick/urban-analytics-suite",
+    "updatedAt": "2026-12-27T21:29:39Z",
+    "status": "Live",
+    "featured": true,
+    "stars": 1
+  },
+  {
+    "repo": "city-insights-platform",
+    "title": "City Insights Platform",
+    "summary": "Urban mobility and air-quality analytics with data processing, machine learning and an interactive interface.",
+    "category": "Urban Analytics",
+    "language": "Python",
+    "topics": [
+      "FastAPI",
+      "Machine Learning",
+      "Analytics",
+      "Urban Analytics",
+      "Python"
+    ],
+    "websiteUrl": "https://aderovick.github.io/city-insights-platform/",
+    "appUrl": "",
+    "repoUrl": "https://github.com/AderoVick/city-insights-platform",
+    "updatedAt": "2026-12-27T21:29:31Z",
+    "status": "Live",
+    "featured": true,
+    "stars": 1
+  },
+  {
+    "repo": "audit-retention-lab",
+    "title": "Audit Reserve",
+    "summary": "Choose which shift logs to keep in a simulated audit. Compare 243 archive plans across 32 possible recorder histories and see how waiting to resolve uncertainty changes the result.",
+    "category": "Decision analytics",
+    "language": "JavaScript",
+    "topics": [
+      "Decision analytics",
+      "Optimisation",
+      "Data quality",
+      "Simulation",
+      "JavaScript"
+    ],
+    "websiteUrl": "",
+    "appUrl": "https://aderovick.github.io/audit-retention-lab/",
+    "paperUrl": "https://aderovick.github.io/audit-reserve-paper/paper.html",
+    "repoUrl": "https://github.com/AderoVick/audit-retention-lab",
+    "updatedAt": "2026-12-27T21:29:30Z",
+    "status": "Live",
     "featured": true,
     "stars": 0
   },
@@ -305,28 +305,6 @@
     "stars": 1
   },
   {
-    "repo": "survey-data-check",
-    "title": "Survey Data Check",
-    "summary": "A free data quality report for survey exports that runs entirely in the browser: duplicates, missing-value codes, outliers, rushed interviews, straightlining, GPS, weights and interviewer effects, with row numbers and a generated cleaning script.",
-    "category": "Data quality",
-    "language": "Python",
-    "topics": [
-      "Data Quality",
-      "Survey Methods",
-      "Interviewer Effects",
-      "Data Cleaning",
-      "Privacy",
-      "JavaScript"
-    ],
-    "websiteUrl": "https://aderovick.github.io/survey-data-check/",
-    "appUrl": "https://aderovick.github.io/survey-data-check/?sample",
-    "repoUrl": "https://github.com/AderoVick/survey-data-check",
-    "updatedAt": "2026-12-26T14:22:48Z",
-    "status": "Live",
-    "featured": false,
-    "stars": 0
-  },
-  {
     "repo": "audit-reserve-paper",
     "title": "Keep now or wait?",
     "summary": "Reproduce the Audit Reserve simulation and test how the best archive plan changes when channel swaps are more likely in some test bays than in others.",
@@ -343,7 +321,7 @@
     "websiteUrl": "https://aderovick.github.io/audit-reserve-paper/",
     "appUrl": "https://aderovick.github.io/audit-retention-lab/",
     "repoUrl": "https://github.com/AderoVick/audit-reserve-paper",
-    "updatedAt": "2026-12-26T12:37:29Z",
+    "updatedAt": "2026-12-27T21:29:49Z",
     "status": "Working paper",
     "featured": false,
     "stars": 0
@@ -365,9 +343,31 @@
     "websiteUrl": "https://aderovick.github.io/victor-analytics-portfolio/",
     "appUrl": "",
     "repoUrl": "https://github.com/AderoVick/victor-analytics-portfolio",
-    "updatedAt": "2026-12-24T03:07:07Z",
+    "updatedAt": "2026-12-27T21:29:39Z",
     "status": "Live",
     "featured": false,
     "stars": 2
+  },
+  {
+    "repo": "survey-data-check",
+    "title": "Survey Data Check",
+    "summary": "A free data quality report for survey exports that runs entirely in the browser: duplicates, missing-value codes, outliers, rushed interviews, straightlining, GPS, weights and interviewer effects, with row numbers and a generated cleaning script.",
+    "category": "Data quality",
+    "language": "Python",
+    "topics": [
+      "Data Quality",
+      "Survey Methods",
+      "Interviewer Effects",
+      "Data Cleaning",
+      "Privacy",
+      "JavaScript"
+    ],
+    "websiteUrl": "https://aderovick.github.io/survey-data-check/",
+    "appUrl": "https://aderovick.github.io/survey-data-check/?sample",
+    "repoUrl": "https://github.com/AderoVick/survey-data-check",
+    "updatedAt": "2026-12-27T21:29:30Z",
+    "status": "Live",
+    "featured": false,
+    "stars": 0
   }
 ]
