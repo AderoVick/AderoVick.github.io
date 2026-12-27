@@ -1,5 +1,28 @@
 [
   {
+    "repo": "stem-arma-lab",
+    "title": "TextPulse Forecast Lab",
+    "summary": "Count topic words in dated text and forecast them with automatic ARIMA. A working paper checks the forecasts and their intervals against known truth and shows how an unfinished final week biases them.",
+    "category": "Data Science",
+    "language": "Python",
+    "topics": [
+      "NLP",
+      "Forecasting",
+      "ARIMA",
+      "Forecast Evaluation",
+      "Count Time Series",
+      "Streamlit"
+    ],
+    "websiteUrl": "https://aderovick.github.io/stem-arma-lab/",
+    "appUrl": "https://textpulse-forecast-lab.streamlit.app/",
+    "paperUrl": "https://aderovick.github.io/stem-arma-lab/paper.html",
+    "repoUrl": "https://github.com/AderoVick/stem-arma-lab",
+    "updatedAt": "2026-12-27T15:12:24Z",
+    "status": "Working paper",
+    "featured": true,
+    "stars": 2
+  },
+  {
     "repo": "audit-retention-lab",
     "title": "Audit Reserve",
     "summary": "Choose which shift logs to keep in a simulated audit. Compare 243 archive plans across 32 possible recorder histories and see how waiting to resolve uncertainty changes the result.",
@@ -20,29 +43,6 @@
     "status": "Live",
     "featured": true,
     "stars": 0
-  },
-  {
-    "repo": "stem-arma-lab",
-    "title": "TextPulse Forecast Lab",
-    "summary": "Count topic words in dated text and forecast them with automatic ARIMA. A working paper checks the forecasts and their intervals against known truth and shows how an unfinished final week biases them.",
-    "category": "Data Science",
-    "language": "Python",
-    "topics": [
-      "NLP",
-      "Forecasting",
-      "ARIMA",
-      "Forecast Evaluation",
-      "Count Time Series",
-      "Streamlit"
-    ],
-    "websiteUrl": "https://aderovick.github.io/stem-arma-lab/",
-    "appUrl": "https://textpulse-forecast-lab.streamlit.app/",
-    "paperUrl": "https://aderovick.github.io/stem-arma-lab/paper.html",
-    "repoUrl": "https://github.com/AderoVick/stem-arma-lab",
-    "updatedAt": "2026-12-27T14:52:14Z",
-    "status": "Working paper",
-    "featured": true,
-    "stars": 2
   },
   {
     "repo": "beyond-accuracy",
