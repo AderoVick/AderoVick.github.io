@@ -178,7 +178,7 @@
   {
     "repo": "stem-arma-lab",
     "title": "TextPulse Forecast Lab",
-    "summary": "NLP and time-series forecasting platform for tracking topic activity and comparing models.",
+    "summary": "Count topic words in dated text and forecast them with automatic ARIMA. A working paper checks the forecasts and their intervals against known truth and shows how an unfinished final week biases them.",
     "category": "Data Science",
     "language": "Python",
     "topics": [
@@ -191,9 +191,10 @@
     ],
     "websiteUrl": "https://aderovick.github.io/stem-arma-lab/",
     "appUrl": "https://textpulse-forecast-lab.streamlit.app/",
+    "paperUrl": "https://aderovick.github.io/stem-arma-lab/paper.html",
     "repoUrl": "https://github.com/AderoVick/stem-arma-lab",
     "updatedAt": "2026-12-24T03:13:34Z",
-    "status": "Live",
+    "status": "Working paper",
     "featured": true,
     "stars": 2
   },

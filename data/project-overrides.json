@@ -50,9 +50,10 @@
     "category": "Data Science",
     "websiteUrl": "https://aderovick.github.io/stem-arma-lab/",
     "appUrl": "https://textpulse-forecast-lab.streamlit.app/",
+    "paperUrl": "https://aderovick.github.io/stem-arma-lab/paper.html",
     "featured": true,
-    "status": "Live",
-    "summary": "NLP and time-series forecasting platform for tracking topic activity and comparing models."
+    "status": "Working paper",
+    "summary": "Count topic words in dated text and forecast them with automatic ARIMA. A working paper checks the forecasts and their intervals against known truth and shows how an unfinished final week biases them."
   },
   "city-insights-platform": {
     "title": "City Insights Platform",
