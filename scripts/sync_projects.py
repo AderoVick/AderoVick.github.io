@@ -9,6 +9,7 @@ from __future__ import annotations
 import json
 import os
 import sys
+import time
 import urllib.error
 import urllib.request
 from pathlib import Path
@@ -20,8 +21,41 @@ GITHUB_USER = os.getenv("GITHUB_USER", "AderoVick")
 TOKEN = os.getenv("GITHUB_TOKEN", "")
 API_VERSION = os.getenv("GITHUB_API_VERSION", "2022-11-28")
 
+# GitHub occasionally answers with a rate limit or a server error for a few
+# seconds. Retry those instead of failing the whole scheduled sync.
+MAX_ATTEMPTS = max(1, int(os.getenv("SYNC_MAX_ATTEMPTS", "4")))
+RETRY_BASE_SECONDS = float(os.getenv("SYNC_RETRY_BASE_SECONDS", "2"))
+MAX_RETRY_WAIT_SECONDS = 60.0
+RETRYABLE_STATUS = {408, 429, 500, 502, 503, 504}
+
+
+def retry_wait(attempt: int, exc: Exception) -> float | None:
+    """Seconds to wait before the next attempt, or None if the error is permanent."""
+    if isinstance(exc, urllib.error.HTTPError):
+        retry_after = exc.headers.get("Retry-After") if exc.headers else None
+        # A 403 is only temporary when GitHub says when to come back
+        # (secondary rate limit); otherwise it is a real permission error.
+        if exc.code not in RETRYABLE_STATUS and not (exc.code == 403 and retry_after):
+            return None
+        if retry_after and retry_after.strip().isdigit():
+            return min(float(retry_after), MAX_RETRY_WAIT_SECONDS)
+    return min(RETRY_BASE_SECONDS * 2 ** (attempt - 1), MAX_RETRY_WAIT_SECONDS)
+
+
+def describe(exc: Exception) -> str:
+    if isinstance(exc, urllib.error.HTTPError):
+        return f"HTTP {exc.code}"
+    if isinstance(exc, urllib.error.URLError):
+        return str(exc.reason)
+    return f"{type(exc).__name__}: {exc}"
+
 
 def request_json(url: str, *, optional: bool = False) -> Any:
+    """Fetch JSON from GitHub, retrying temporary failures.
+
+    With optional=True a 404, or a failure that persists after every retry,
+    returns None so the caller can keep the previous catalogue entry.
+    """
     headers = {
         "Accept": "application/vnd.github+json",
         "User-Agent": "aderovick-project-sync/1.0",
@@ -30,17 +64,26 @@ def request_json(url: str, *, optional: bool = False) -> Any:
     if TOKEN:
         headers["Authorization"] = f"Bearer {TOKEN}"
     request = urllib.request.Request(url, headers=headers)
-    try:
-        with urllib.request.urlopen(request, timeout=25) as response:
-            return json.load(response)
-    except urllib.error.HTTPError as exc:
-        if optional and exc.code == 404:
-            return None
-        raise RuntimeError(f"GitHub request failed ({exc.code}) for {url}") from exc
-    except urllib.error.URLError as exc:
-        if optional:
-            return None
-        raise RuntimeError(f"Could not reach GitHub for {url}: {exc.reason}") from exc
+    for attempt in range(1, MAX_ATTEMPTS + 1):
+        try:
+            with urllib.request.urlopen(request, timeout=25) as response:
+                return json.load(response)
+        except (urllib.error.URLError, TimeoutError, ConnectionError) as exc:
+            if optional and isinstance(exc, urllib.error.HTTPError) and exc.code == 404:
+                return None
+            wait = retry_wait(attempt, exc)
+            if wait is not None and attempt < MAX_ATTEMPTS:
+                print(f"{describe(exc)} for {url}; retrying in {wait:.0f}s "
+                      f"(attempt {attempt + 1} of {MAX_ATTEMPTS})", file=sys.stderr)
+                time.sleep(wait)
+                continue
+            if optional:
+                print(f"::warning::Skipped {url} after {attempt} attempt(s): {describe(exc)}. "
+                      "Keeping the previous catalogue entry.", file=sys.stderr)
+                return None
+            raise RuntimeError(f"GitHub request failed ({describe(exc)}) for {url} "
+                               f"after {attempt} attempt(s)") from exc
+    raise AssertionError("unreachable")
 
 
 def list_repositories() -> list[dict[str, Any]]:
