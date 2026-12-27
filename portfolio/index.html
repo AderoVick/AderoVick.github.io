@@ -35,7 +35,7 @@
   "url": "https://aderovick.github.io/portfolio/",
   "name": "Victor Odhiambo Adero — Statistician & Research Consultant",
   "isPartOf": {"@id":"https://aderovick.github.io/#website"},
-  "dateModified": "2026-12-23",
+  "dateModified": "2026-12-27",
   "mainEntity": {
     "@type": "Person",
     "@id": "https://aderovick.github.io/portfolio/#victor",
@@ -60,6 +60,20 @@
       "https://orcid.org/0009-0004-9707-9954"
     ],
     "subjectOf": [
+      {
+        "@type": "ScholarlyArticle",
+        "@id": "https://aderovick.github.io/stem-arma-lab/paper.html#paper",
+        "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.5281/zenodo.25690395"},
+        "sameAs": "https://zenodo.org/records/25690395",
+        "headline": "Counting words, forecasting trends: a known-truth evaluation of automatic ARIMA forecasts for topic counts in dated text",
+        "author": {"@type": "Person", "@id": "https://aderovick.github.io/portfolio/#victor", "name": "Victor Odhiambo Adero"},
+        "datePublished": "2026-12-27",
+        "url": "https://aderovick.github.io/stem-arma-lab/paper.html",
+        "encoding": {"@type": "MediaObject", "contentUrl": "https://aderovick.github.io/stem-arma-lab/paper.pdf", "encodingFormat": "application/pdf"},
+        "isBasedOn": "https://github.com/AderoVick/stem-arma-lab",
+        "creativeWorkStatus": "Working paper",
+        "license": "https://creativecommons.org/licenses/by/4.0/"
+      },
       {
         "@type": "ScholarlyArticle",
         "@id": "https://aderovick.github.io/audit-reserve-paper/#paper",
@@ -300,7 +314,7 @@
 <article data-kinds="data app">
 <button class="project" type="button" data-project="pulse" aria-haspopup="dialog">
 <span class="cover pulse" aria-hidden="true"><svg viewBox="0 0 480 275" preserveAspectRatio="xMidYMid slice" id="wave"></svg></span>
-<span class="project-info"><span class="type">Time series &amp; NLP</span><strong>TextPulse Forecast Lab</strong><span class="description">Testing whether ARIMA forecasts of topic mentions in dated text beat a simple baseline.</span></span>
+<span class="project-info"><span class="type">Time series &amp; NLP</span><strong>TextPulse Forecast Lab</strong><span class="description">Count topic mentions and test whether a four-week average predicts the next count better than the last week alone.</span></span>
 <span class="peek" aria-hidden="true"><svg class="icon"><use href="#plus"/></svg></span></button>
 <a class="textlink" href="https://aderovick.github.io/stem-arma-lab/">Explore TextPulse</a>
 </article>
@@ -364,6 +378,14 @@
 <div class="bars" aria-live="polite" aria-atomic="true"></div>
 <p class="small">Mean success probability across synthetic rosters. Each strategy uses four reviews, except the baseline.</p>
 </div>
+</div>
+<div class="published" id="textpulse-paper">
+<div><p class="type">Working paper · 2026 · Time series</p>
+<h3>Counting words, forecasting trends</h3>
+<p class="small">Victor Odhiambo Adero · <a class="textlink" href="https://doi.org/10.5281/zenodo.25690395" rel="noopener">DOI 10.5281/zenodo.25690395</a> · <a class="textlink" href="https://zenodo.org/records/25690395" rel="noopener">View on Zenodo</a> · <a class="textlink" href="https://github.com/AderoVick/stem-arma-lab" rel="noopener">Code and data on GitHub</a></p>
+<p>I tested how accurately TextPulse predicts topic mentions across 40 synthetic datasets. For weekly counts, automatic ARIMA reduced mean absolute error by about 17% compared with repeating the last count. For daily counts, repeating the last count was more accurate on that measure.</p>
+<p class="small"><a class="textlink" href="../stem-arma-lab/paper.html">Read the paper</a> · <a class="textlink" href="../stem-arma-lab/paper.pdf">PDF</a> · <a class="textlink" href="../stem-arma-lab/brief.html">Brief</a> · <a class="textlink" href="../research/#pub-textpulse">Citation and results</a></p></div>
+<a class="btn outline" href="../stem-arma-lab/#explorer"><svg class="icon" aria-hidden="true"><use href="#doc"/></svg>Explore topics</a>
 </div>
 <div class="published" id="audit-reserve-paper">
 <div><p class="type">Working paper · 2026 · Decision analysis</p>

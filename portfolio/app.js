@@ -49,7 +49,7 @@ const projects={
   title:'TextPulse Forecast Lab',repo:'stem-arma-lab',
   question:'Are mentions of a topic rising, or did a few unusually busy days change the picture?',
   method:'TextPulse cleans dated text, removes duplicate records and groups topic mentions by day, week or month. Users can match exact words or group related word forms.',
-  value:'A backtest compares ARIMA forecasts with a simple baseline that carries forward the last observed count. Error measures, prediction intervals and residual plots help analysts decide which forecasts to use.',
+  value:'The browser explorer compares a moving average with the last count. In a separate study of 40 synthetic datasets, automatic ARIMA cut weekly mean absolute error by about 17% relative to the last count.',
   link:'https://aderovick.github.io/stem-arma-lab/',tools:'Python · Streamlit · NLP · ARIMA'
  },
  city:{

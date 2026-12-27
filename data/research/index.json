@@ -1,4 +1,11 @@
 {
+  "pub-textpulse": {
+    "file": "textpulse.csv",
+    "label": "Topic forecast errors and interval coverage",
+    "source": "https://github.com/AderoVick/stem-arma-lab/blob/main/results/summary_main.csv",
+    "reproduce": "https://github.com/AderoVick/stem-arma-lab/blob/main/README.md#reproduce-the-study",
+    "description": "Each row summarises one forecasting method at a daily, weekly or monthly frequency across 40 synthetic datasets. Read rel_mae as the mean absolute error divided by the last-value baseline error. Values below 1 favour the method. The cov95 column gives the share of counts covered by the 95% prediction interval."
+  },
   "pub-reserve": {
     "file": "reserve.csv",
     "label": "Archive plans by swap probability",

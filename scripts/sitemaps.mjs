@@ -19,8 +19,8 @@ const pages = [
 const projects = [
   'audit-retention-lab/',
   'audit-reserve-paper/', 'audit-reserve-paper/paper.html', 'audit-reserve-paper/paper.pdf',
-  'stem-arma-lab/', 'stem-arma-lab/DEPLOYMENT.html', 'stem-arma-lab/CHANGELOG.html',
-  'stem-arma-lab/UPGRADE_SUMMARY.html', 'city-insights-platform/', 'urban-analytics-suite/',
+  'stem-arma-lab/', 'stem-arma-lab/paper.html', 'stem-arma-lab/paper.pdf',
+  'stem-arma-lab/brief.html', 'city-insights-platform/', 'urban-analytics-suite/',
   'victor-analytics-portfolio/', 'victor-analytics-portfolio/powerbi/',
   'panel-linkage-uncertainty/', 'panel-linkage-uncertainty/paper.html',
   'panel-linkage-uncertainty/paper.pdf',
