@@ -1,6 +1,15 @@
-# AderoVick Digital Hub
+# Evenfield Analytics
 
-A complete upgrade of the original one-page portfolio into an interactive business and applications platform.
+[Victor Odhiambo Adero](https://aderovick.github.io/portfolio/) provides [statistical consulting](https://aderovick.github.io/statistical-consulting/) and [research data analysis](https://aderovick.github.io/research-data-analysis/) for international teams.
+
+- [Read the research and reproduce the results](https://aderovick.github.io/research/)
+- [Check survey data in your browser](https://aderovick.github.io/survey-data-check/) or [request a documented audit](https://aderovick.github.io/survey-data-audit/)
+- [Plan a paired AI evaluation](https://aderovick.github.io/guides/ai-evaluation-plan/) or [review survey quality](https://aderovick.github.io/guides/survey-data-quality-checklist/)
+- [Compare consulting packages](https://aderovick.github.io/services/)
+
+## Updating the public pages
+
+Edit the specialist copy in `scripts/specialisms.py`. After editing packages or the services shell, run `python scripts/prerender.py` followed by `python scripts/build_consulting.py`. Check reproducibility with `python scripts/build_consulting.py --check`. Run `npm run sitemap` and `npm run check` before deployment. The XML sitemap is the primary submission. The text version remains available for existing links.
 
 ## What the platform includes
 

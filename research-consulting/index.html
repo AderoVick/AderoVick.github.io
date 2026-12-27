@@ -12,7 +12,7 @@
 <meta property="og:description" content="Choose the survey, analysis or reporting support your team needs and see what to include in a project brief.">
 <link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../portfolio/style.css">
-<link rel="stylesheet" href="../assets/css/research.css">
+<link rel="stylesheet" href="../assets/css/guide.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -31,6 +31,23 @@
 }
 </script>
 <link rel="stylesheet" href="../assets/brand/pages.css?v=1">
+<style>
+#main .split{display:grid;grid-template-columns:1fr 1fr;align-items:start;gap:clamp(28px,5vw,84px)}
+#consulting h1{font-size:clamp(2.45rem,4.5vw,4.6rem);letter-spacing:-.048em}
+#consulting .actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.6rem}
+#main .spotlight{background:white;border:1px solid var(--line);border-radius:16px;padding:clamp(18px,3vw,42px)}
+#main .spotlight svg{width:100%;height:auto}
+#main .spotlight figure{margin:1.3rem 0}
+#main .spotlight h2{font-size:clamp(1.6rem,2.4vw,2.4rem)}
+#main .service-row{display:grid;grid-template-columns:1fr 2fr;gap:1rem 3rem;padding:2rem 0;border-top:1px solid var(--line)}
+#main .service-row h3{font-size:1.35rem}
+#main .service-row .read{display:inline;font-size:inherit}
+#main .service-row p,#main .prose p,#main .spotlight p,#main .prose li,#main .aside-copy{font-size:1.06rem;line-height:1.65;margin:0 0 .8rem}
+#main .wash{background:#faf8f1}
+#main .prose ol{padding-left:1.3rem}
+#main .section h2{margin-bottom:1.6rem}
+@media(max-width:860px){#main .split,#main .service-row{grid-template-columns:minmax(0,1fr)}}
+</style>
 </head>
 <body class="editorial">
 <a class="skip" href="#main">Skip to content</a>
@@ -82,17 +99,17 @@
     <p class="kicker">Services and deliverables</p>
     <h2>Where is your study now?</h2>
     <div class="service-row">
-      <h3>Survey design and sampling</h3>
+      <h3><a class="read" href="../survey-sampling/">Survey design and sampling →</a></h3>
       <div><p>Before fieldwork, I check who the survey needs to represent, how you’ll reach them and which comparisons the sample can support. For a multi-site study, I check whether each site asks and codes the same question consistently.</p>
       <p><strong>Deliverables</strong> include a sampling plan, questionnaire with skip instructions, codebook and pilot checklist.</p></div>
     </div>
     <div class="service-row" id="analysis">
-      <h3>Data cleaning and statistical analysis</h3>
+      <h3><a class="read" href="../survey-data-audit/">Data cleaning</a> and <a class="read" href="../research-data-analysis/">statistical analysis →</a></h3>
       <div><p>If your team has already collected data, I check for duplicates, missing responses and inconsistent units before fitting a model. I document which records enter each analysis so a collaborator can reproduce the reported numbers.</p>
       <p><strong>Deliverables</strong> can include a cleaning log, analysis scripts, regression tables with uncertainty estimates and a short interpretation of findings and limitations.</p></div>
     </div>
     <div class="service-row">
-      <h3>Dashboards and forecasting</h3>
+      <h3><a class="read" href="../monitoring-evaluation/">Monitoring and reporting →</a></h3>
       <div><p>For recurring reports, I define each indicator and its denominator, then build views by site or period. When you need a forecast, I test it on historical periods that the model did not see during training.</p>
       <p><strong>Deliverables</strong> can include an interactive dashboard, data refresh instructions and a comparison with a simple forecast. See <a class="read" href="../portfolio/#work">TextPulse and other projects</a>.</p></div>
     </div>
@@ -103,6 +120,7 @@
       <div class="prose">
         <p>I’ve collaborated remotely with researchers in Peru on data preparation, regression analysis and methods for manuscripts. My earlier fieldwork in Kenya included census administration and checking survey returns.</p>
         <p>We can agree on the file format, review dates and time zone for each handover. I work with R, Python, Stata, SPSS and SQL. Tell me which software your team uses so you can rerun the analysis.</p>
+        <p>For independent methods advice, see <a class="read" href="../statistical-consulting/">statistical consulting</a>. For model comparisons, see <a class="read" href="../ai-evaluation/">AI evaluation</a>.</p>
         <a class="read" href="../portfolio/#experience">See my experience and CV <span aria-hidden="true">→</span></a>
       </div>
     </div>

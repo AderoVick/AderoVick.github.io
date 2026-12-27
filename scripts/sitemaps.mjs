@@ -13,11 +13,20 @@ const write = process.argv[1] && resolve(process.argv[1]) === fileURLToPath(impo
 // Only public content belongs here. Keep demo flows, errors and admin out.
 const pages = [
   '', 'services/', 'apps/', 'contact/', 'portfolio/', 'research/', 'research-consulting/', 'guides/survey-response-rates/',
+  'statistical-consulting/',
+  'survey-data-audit/',
+  'research-data-analysis/',
+  'ai-evaluation/',
+  'monitoring-evaluation/',
+  'survey-sampling/',
+  'fraud-analytics/',
+  'guides/survey-data-quality-checklist/',
+  'guides/ai-evaluation-plan/',
   'privacy.html', 'terms.html', 'security.html', 'liftscope/', 'resume-builder/'
 ];
 // Public study URLs, including the local mirror of the AI scheduling study.
 const projects = [
-  'audit-retention-lab/',
+  'survey-data-check/', 'audit-retention-lab/',
   'audit-reserve-paper/', 'audit-reserve-paper/paper.html', 'audit-reserve-paper/paper.pdf',
   'stem-arma-lab/', 'stem-arma-lab/paper.html', 'stem-arma-lab/paper.pdf',
   'stem-arma-lab/brief.html', 'city-insights-platform/', 'urban-analytics-suite/',
@@ -70,7 +79,7 @@ const xml = [
 ].join('\n');
 const robots = read('robots.txt').split('\n');
 for (const [file, content] of [['sitemap.xml', xml], ['sitemap.txt', urls.join('\n') + '\n']]) {
-  assert.ok(robots.includes('Sitemap: ' + base + file), 'Missing robots.txt entry for ' + file);
+  if (file === 'sitemap.xml') assert.ok(robots.includes('Sitemap: ' + base + file), 'Missing robots.txt entry for ' + file);
   if (write) writeFileSync(resolve(root, file), content, 'utf8');
   else assert.equal(read(file), content, file + ' is stale. Run npm run sitemap.');
 }

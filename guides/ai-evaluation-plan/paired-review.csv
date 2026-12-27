@@ -1,0 +1,5 @@
+case_id,request,reference_route,current_route,candidate_route,paired_outcome,review_note
+EX01,My parcel arrived today. Why did you charge me twice?,billing,billing,delivery,regression,Duplicate charge takes priority
+EX02,The courier left my parcel at the wrong address.,delivery,returns,delivery,fix,Delivery to another address
+EX03,How can I send these boots back?,returns,returns,returns,both correct,Return instructions
+EX04,Please send a copy of the invoice for my last order.,billing,delivery,returns,both incorrect,Invoice request

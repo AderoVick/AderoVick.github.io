@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Survey Data Quality Checklist and Sample CSV | Evenfield Analytics</title>
+<meta name="description" content="Use a sample CSV to spot duplicate interviews, skipped questions and missing codes. See how each cleaning decision changes the average journey time.">
+<link rel="canonical" href="https://aderovick.github.io/guides/survey-data-quality-checklist/">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://aderovick.github.io/guides/survey-data-quality-checklist/">
+<meta property="og:title" content="Survey Data Quality Checklist and Sample CSV">
+<meta property="og:description" content="Use a sample CSV to spot duplicate interviews, skipped questions and missing codes. See how each cleaning decision changes the average journey time.">
+<meta property="og:image" content="https://aderovick.github.io/assets/img/og-card.png">
+<meta property="og:image:alt" content="Evenfield Analytics">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../portfolio/style.css">
+<link rel="stylesheet" href="../../assets/css/guide.css">
+<link rel="stylesheet" href="../../assets/brand/pages.css?v=1">
+<script src="example.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "A survey data quality checklist before analysis",
+  "url": "https://aderovick.github.io/guides/survey-data-quality-checklist/",
+  "mainEntityOfPage": "https://aderovick.github.io/guides/survey-data-quality-checklist/",
+  "inLanguage": "en",
+  "description": "Use a sample CSV to spot duplicate interviews, skipped questions and missing codes. See how each cleaning decision changes the average journey time.",
+  "image": "https://aderovick.github.io/assets/img/og-card.png",
+  "author": {
+    "@type": "Person",
+    "@id": "https://aderovick.github.io/portfolio/#victor",
+    "name": "Victor Odhiambo Adero",
+    "url": "https://aderovick.github.io/portfolio/"
+  }
+}
+</script>
+</head>
+<body class="editorial">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+  <div class="wrap nav">
+    <a class="ef-home" href="../../" aria-label="Evenfield Analytics home"><img src="../../assets/brand/evenfield-logo-compact.svg" width="225" height="35" alt="Evenfield Analytics"></a>
+    <nav class="page-nav" aria-label="Main navigation">
+      <a href="../../portfolio/">Portfolio</a><a href="../../research/">Research</a><a class="contactbtn" href="../../research-consulting/">Consulting</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<article>
+  <header class="lead">
+    <div class="reading">
+      <p class="kicker">Survey methods · Field guide</p>
+      <h1>A survey data quality checklist <span>before analysis</span></h1>
+      <p class="dek">A training team wants to know how long it took participants to reach a workshop. Their spreadsheet says 14 minutes. Two checks raise the average to 36.</p>
+      <p class="byline">By <a class="read" rel="author" href="../../portfolio/">Victor Odhiambo Adero</a> · Statistician and research consultant</p>
+    </div>
+  </header>
+  <div class="reading prose guide">
+    <p>Start with the question the team wants to answer. Here it is the average one-way travel time among people who attended in person and reported a journey time. Each person gets one entry, even if their form appears twice.</p>
+    <p><a class="read" href="workshop-travel.csv" download>Download the eight-row practice CSV</a> or use the example below. All records are fictional.</p>
+    <h2>Check the records against the questionnaire</h2>
+    <table>
+      <caption>Workshop survey · One response expected per participant</caption>
+      <thead><tr><th scope="col">ID</th><th scope="col">Attendance</th><th scope="col">Minutes</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">A01</th><td>In person</td><td>12</td></tr>
+        <tr><th scope="row">A02</th><td>In person</td><td>18</td></tr>
+        <tr><th scope="row">A02</th><td>In person</td><td>18</td></tr>
+        <tr><th scope="row">A03</th><td>In person</td><td>−99</td></tr>
+        <tr><th scope="row">A04</th><td>Online</td><td>Blank</td></tr>
+        <tr><th scope="row">A05</th><td>In person</td><td>25</td></tr>
+        <tr><th scope="row">A06</th><td>In person</td><td>95</td></tr>
+        <tr><th scope="row">A07</th><td>In person</td><td>30</td></tr>
+      </tbody>
+    </table>
+    <p>The spreadsheet averages seven numbers, including the negative value. They add up to 99 minutes. Dividing by seven gives 14.14 minutes, rounded to two decimals.</p>
+    <ol>
+      <li><strong>Verify duplicate IDs.</strong> Check the original form and submission log. In this exercise the export repeated A02. Keep one copy. In a follow-up survey, the same ID in two different rounds could be correct.</li>
+      <li><strong>Read the missing-value labels.</strong> This questionnaire uses −99 for “can’t recall”. Preserve the reason for A03’s missing answer in a separate field and leave its minutes empty in the analysis copy.</li>
+      <li><strong>Trace the skip rule.</strong> Only in-person participants saw the travel question. A04’s blank is expected. Five of the six eligible people supplied a time.</li>
+      <li><strong>Check unusual values.</strong> A06’s 95 minutes could reflect a long journey, a round trip or a typing error. Here the original interview confirms 95 minutes each way. Keep it and show how much it affects the average.</li>
+    </ol>
+    <figure class="lab" aria-labelledby="experiment-title">
+      <p class="type">Worked example</p>
+      <h3 id="experiment-title">Which decisions change the average?</h3>
+      <noscript><p>Count A02 once and omit −99 to obtain the corrected average of 36 minutes. The starting calculation appears below.</p></noscript>
+      <div class="controls options" hidden>
+        <p>Select the first two checks for the corrected result. Use the third to see what would happen if the longest trip were left out.</p>
+        <label><input type="checkbox" id="duplicate"> Count A02 once</label>
+        <label><input type="checkbox" id="missing"> Treat −99 as missing</label>
+        <label><input type="checkbox" id="long-trip"> Exclude the confirmed 95-minute trip</label>
+      </div>
+      <div role="status" aria-atomic="true">
+        <div class="measure">Mean travel time <strong id="mean">14.14 min</strong></div>
+        <div class="track" id="mean-scale" aria-hidden="true"><div id="mean-bar" style="margin-left:20%;width:28.29%"></div></div>
+        <p class="numbers" id="math">99 minutes ÷ 7 entries</p>
+        <p id="verdict">The duplicate and missing code are still in the calculation.</p>
+      </div>
+      <button type="button" id="reset-example" hidden>Reset example</button>
+      <figcaption>The scale runs from −10 to 40 minutes, with a line at zero. A negative result means the missing code is still in the average.</figcaption>
+    </figure>
+    <h2>Write down what changed</h2>
+    <p>The five recorded journeys took 12, 18, 25, 30 and 95 minutes. Their mean is <strong>180 ÷ 5 = 36 minutes</strong>. The median is 25 minutes. Excluding A06 would lower the mean to 21.25 minutes and erase a real participant’s experience.</p>
+    <p>For a programme report, I’d give the team both the mean and the median, the five valid responses, and the one missing time. We can’t tell how long the sixth person travelled.</p>
+    <h2>Use the checklist on your own survey</h2>
+    <ul>
+      <li>Preserve the raw export. Record the questionnaire version, collection dates, units and the fields that uniquely identify an interview.</li>
+      <li>Count duplicate records, missing answers and legitimate skips separately. Break the counts down by site, interviewer and survey round to locate problems.</li>
+      <li>For each correction, log the record ID, field, original value, new value, supporting evidence and reviewer. Keep unresolved items visible.</li>
+      <li>Rerun the main table from the raw export using the saved rules. Compare the eligible count, valid responses and estimate before and after cleaning.</li>
+    </ul>
+    <p>Run the practice file through <a class="read" href="../../survey-data-check/">free Survey Data Check</a> to find the repeated row. You still need the codebook to interpret −99. For a separate check on who responded, try the <a class="read" href="../survey-response-rates/">survey weighting example</a>.</p>
+    <div class="guide-end">
+      <h2>Preparing a dataset for a report?</h2>
+      <p>A survey data audit can help your team agree which records to use, document corrections and explain changes in the results.</p>
+      <a class="btn primary" href="../../survey-data-audit/">Explore the survey data audit</a>
+    </div>
+  </div>
+</article>
+</main>
+<footer class="foot"><div class="wrap"><span>© Victor Odhiambo Adero</span><a href="../../">Evenfield Analytics</a><a href="../../portfolio/">Portfolio</a><a href="../../research/">Research</a><a href="../../contact/">Contact Victor</a></div></footer>
+</body>
+</html>

@@ -1,0 +1,9 @@
+participant_id,attendance,travel_minutes
+A01,In person,12
+A02,In person,18
+A02,In person,18
+A03,In person,-99
+A04,Online,
+A05,In person,25
+A06,In person,95
+A07,In person,30

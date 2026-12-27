@@ -2,4 +2,3 @@ User-agent: *
 Allow: /
 Disallow: /admin.html
 Sitemap: https://aderovick.github.io/sitemap.xml
-Sitemap: https://aderovick.github.io/sitemap.txt

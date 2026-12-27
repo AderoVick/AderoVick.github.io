@@ -1,0 +1,58 @@
+/* Shared field guide layout, on top of the portfolio type and brand navigation. */
+html { scroll-padding-top: 8rem; }
+.reading { width: min(90%, 46rem); margin-inline: auto; }
+.lead { padding: clamp(2.4rem, 6vw, 5rem) 0 2rem; background: #faf8f1; border-bottom: 1px solid var(--line); }
+.lead h1 { font-size: clamp(2.6rem, 6.2vw, 4.85rem); line-height: 1.03; margin-block: 1.3rem; }
+.dek { font-size: clamp(1.1rem, 2vw, 1.32rem); line-height: 1.55; letter-spacing: -.018em; }
+.byline { margin-top: 1.5rem; font-size: .9rem; color: var(--gray); }
+.read { color: var(--blue); font-weight: 620; text-decoration: underline; text-decoration-color: #8eada5; text-underline-offset: .2em; }
+.read:hover { text-decoration-color: var(--blue); }
+.guide { font-size: 1.075rem; line-height: 1.72; padding-block: 2rem 4rem; overflow-wrap: anywhere; }
+.guide h2 { margin: 2.5rem 0 .9rem; font-size: clamp(1.9rem, 4vw, 2.6rem); }
+.guide > h2:first-child, .guide-end h2 { margin-top: 0; }
+.guide h3 { font-size: clamp(1.3rem, 3vw, 1.6rem); margin-block: .55rem .8rem; }
+.guide p + p, .guide .measure, .guide #gap { margin-top: 1rem; }
+.guide :is(ul, ol) { padding-left: 1.35rem; }
+.guide li { margin-block: .9rem; padding-left: .3rem; }
+.guide li::marker { font-weight: 650; color: var(--blue); }
+.guide table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; margin-block: 1.6rem; font-size: .96rem; }
+.guide caption, .lab figcaption { text-align: left; font-size: .875rem; color: var(--gray); line-height: 1.5; }
+.guide caption { padding-bottom: .7rem; }
+.guide th, .guide td { text-align: right; padding: .55rem .65rem; border-bottom: 1px solid var(--line); }
+.guide th:first-child { text-align: left; }
+.guide thead, .guide tfoot { font-weight: 620; background: var(--pale); }
+.guide .formula { background: var(--pale); border-left: 3px solid #dc612b; padding: 1rem; }
+.lab { background: #f2f6f1; padding: clamp(1rem, 4vw, 2rem); margin-block: 2.25rem; border: 1px solid #cbdcd1; border-radius: 14px; }
+.lab .controls { padding-block: 1.25rem; margin-top: 1rem; border-block: 1px solid #cbdcd1; }
+.lab label, .lab .measure { display: flex; gap: 1rem; align-items: center; justify-content: space-between; font-weight: 550; line-height: 1.4; }
+.lab output, .lab .measure strong { font-variant-numeric: tabular-nums; color: var(--blue); font-weight: 750; }
+.lab input { accent-color: var(--blue); }
+.lab input[type=range] { display: block; width: 100%; height: 1.8rem; margin: .75rem 0 0; }
+.lab input[type=checkbox] { flex: none; width: 1.2rem; height: 1.2rem; margin: 0; }
+.lab .options label { justify-content: flex-start; cursor: pointer; gap: .75rem; padding-block: .55rem; }
+.lab .options p { margin-bottom: .55rem; }
+.lab .numbers { font-size: .94rem; font-variant-numeric: tabular-nums; margin-top: 1.1rem; }
+.lab .track { height: .7rem; margin: .5rem 0; background: #d9e6de; overflow: hidden; border-radius: .34rem; }
+.lab .track div { height: 100%; background: var(--blue); }
+.lab .track .weighted { background: #b44b20; }
+#mean-scale { position: relative; }
+#mean-scale::after { content: ""; position: absolute; inset: 0 auto 0 20%; width: 2px; background: #122925; }
+.lab button { font-size: .9rem; font-weight: 600; margin-top: 1rem; padding: .55rem 1rem; background: white; border: 1px solid #91a9a2; border-radius: 8px; }
+.lab button:hover { border-color: var(--ink); }
+.lab figcaption { margin-top: 1rem; }
+.guide-end { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--line); }
+.guide-end .btn { margin-top: 1.3rem; text-align: center; max-width: 100%; }
+@media (max-width: 520px) {
+  .guide { font-size: 1rem; }
+  .guide table { font-size: clamp(.75rem, 3.4vw, .875rem); line-height: 1.4; }
+  .guide th, .guide td { padding: .6rem .18rem; }
+  .lab .measure { font-size: .93rem; }
+}
+@media print {
+  .mast, .foot, .lab button, .actions, .guide-end .btn { display: none; }
+  .reading { width: 100%; }
+  .guide, .lead { padding-block: 1rem; font-size: 11pt; }
+  .lead h1 { font-size: 30pt; }
+  .guide h2 { margin-top: 1rem; font-size: 20pt; break-after: avoid; }
+  .lab, table { break-inside: avoid; }
+}

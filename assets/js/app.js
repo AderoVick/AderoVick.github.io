@@ -145,6 +145,15 @@ function commandItems() {
     { title: 'Victor Odhiambo Adero', subtitle: 'Portfolio and CV', url: 'portfolio/', icon: 'VO' },
     { title: 'Research and publications', subtitle: 'Working papers, a journal article and guides', url: 'research/', icon: 'RP' },
     { title: 'Survey response rates', subtitle: 'Interactive guide to weighting', url: 'guides/survey-response-rates/', icon: '01' },
+    { title: 'Statistical consulting for research teams', subtitle: 'Two teams, one headline number', url: 'statistical-consulting/', icon: '↗' },
+    { title: 'Survey data quality audit', subtitle: 'A repeated ID is a question', url: 'survey-data-audit/', icon: '↗' },
+    { title: 'Research data analysis', subtitle: 'When the tables disagree', url: 'research-data-analysis/', icon: '↗' },
+    { title: 'Independent AI model evaluation', subtitle: 'A release review beyond accuracy', url: 'ai-evaluation/', icon: '↗' },
+    { title: 'Monitoring and evaluation', subtitle: 'An improvement or a different group?', url: 'monitoring-evaluation/', icon: '↗' },
+    { title: 'Survey design and sampling', subtitle: 'Planning for the smallest group', url: 'survey-sampling/', icon: '↗' },
+    { title: 'Fraud detection analytics', subtitle: 'When the first review misses a loss', url: 'fraud-analytics/', icon: '↗' },
+    { title: 'Survey data quality checklist', subtitle: 'Interactive guide with CSV', url: 'guides/survey-data-quality-checklist/', icon: '↗' },
+    { title: 'How to plan an AI model evaluation', subtitle: 'Interactive guide with CSV', url: 'guides/ai-evaluation-plan/', icon: '↗' },
     ...hubApps.map(app => ({ title: app.title, subtitle: app.category, keywords: [app.summary, ...app.topics].join(' '), url: app.appUrl, icon: 'AP' })),
     { title: 'Contact Victor', subtitle: 'Write your own email', keywords: 'email contact', url: `mailto:${config.email}`, icon: '@' }
   ];

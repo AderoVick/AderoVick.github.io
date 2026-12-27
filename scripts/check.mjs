@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import './sitemaps.mjs';
+import './check-consulting.mjs';
 import './check-studio.mjs';
 
 const root = path.resolve(import.meta.dirname, '..');
@@ -25,6 +26,7 @@ function walk(dir) {
 walk(path.join(root,'assets','js'));
 walk(path.join(root,'functions'));
 walk(path.join(root,'scripts'));
+walk(path.join(root,'guides'));
 walk(path.join(root,'workers'));
 walk(path.join(root,'resume-builder'));
 for (const file of jsFiles) execFileSync(process.execPath,['--check',file],{stdio:'pipe'});

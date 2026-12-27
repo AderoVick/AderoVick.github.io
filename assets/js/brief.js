@@ -14,6 +14,9 @@ function initBrief(dialog) {
     ['Analysis and report', 'Did our training programme improve employment outcomes after six months?'],
     ['Dashboards and reporting', 'Our field managers need a weekly dashboard showing which sites need support.'],
     ['AI model evaluation', 'How often does our model give a correct answer for the wrong reason?'],
+    ['Statistical consulting', 'Can we estimate district results precisely enough to guide the next funding round?'],
+    ['Monitoring and evaluation', 'Which indicators can we compare reliably between sites and reporting periods?'],
+    ['Fraud detection analytics', 'How should we measure missed fraud after delayed confirmations?'],
     ['Analytical web tool', 'We want an interactive calculator for comparing insurance payouts.']
   ]);
   dialog.innerHTML = `

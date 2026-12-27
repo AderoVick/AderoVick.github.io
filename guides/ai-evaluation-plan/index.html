@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Evaluation Plan for Comparing Two Models | Evenfield Analytics</title>
+<meta name="description" content="Compare two models on the same requests, count regressions and decide when to pause a rollout. Includes a worked example and a downloadable scoring sheet.">
+<link rel="canonical" href="https://aderovick.github.io/guides/ai-evaluation-plan/">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://aderovick.github.io/guides/ai-evaluation-plan/">
+<meta property="og:title" content="AI Evaluation Plan for Comparing Two Models">
+<meta property="og:description" content="Compare two models on the same requests, count regressions and decide when to pause a rollout. Includes a worked example and a downloadable scoring sheet.">
+<meta property="og:image" content="https://aderovick.github.io/assets/img/og-card.png">
+<meta property="og:image:alt" content="Evenfield Analytics">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../portfolio/style.css">
+<link rel="stylesheet" href="../../assets/css/guide.css">
+<link rel="stylesheet" href="../../assets/brand/pages.css?v=1">
+<script src="example.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to plan an AI model evaluation",
+  "url": "https://aderovick.github.io/guides/ai-evaluation-plan/",
+  "mainEntityOfPage": "https://aderovick.github.io/guides/ai-evaluation-plan/",
+  "inLanguage": "en",
+  "description": "Compare two models on the same requests, count regressions and decide when to pause a rollout. Includes a worked example and a downloadable scoring sheet.",
+  "image": "https://aderovick.github.io/assets/img/og-card.png",
+  "author": {
+    "@type": "Person",
+    "@id": "https://aderovick.github.io/portfolio/#victor",
+    "name": "Victor Odhiambo Adero",
+    "url": "https://aderovick.github.io/portfolio/"
+  }
+}
+</script>
+</head>
+<body class="editorial">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+  <div class="wrap nav">
+    <a class="ef-home" href="../../" aria-label="Evenfield Analytics home"><img src="../../assets/brand/evenfield-logo-compact.svg" width="225" height="35" alt="Evenfield Analytics"></a>
+    <nav class="page-nav" aria-label="Main navigation">
+      <a href="../../portfolio/">Portfolio</a><a href="../../research/">Research</a><a class="contactbtn" href="../../research-consulting/">Consulting</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<article>
+  <header class="lead">
+    <div class="reading">
+      <p class="kicker">AI evaluation · Field guide</p>
+      <h1>How to plan an <span>AI model evaluation</span></h1>
+      <p class="dek">A new support model routes 84 of 100 requests correctly. The current model gets 80 right. Before switching, the team needs to know which requests the new model gets wrong.</p>
+      <p class="byline">By <a class="read" rel="author" href="../../portfolio/">Victor Odhiambo Adero</a> · Statistician and research consultant</p>
+    </div>
+  </header>
+  <div class="reading prose guide">
+    <p>The four extra correct routes could mean four fixes and no new mistakes. They could also mean 20 fixes and 16 new mistakes. You can distinguish those outcomes by keeping both predictions next to each other for every request.</p>
+    <p><a class="read" href="paired-review.csv" download>Download the paired scoring sheet</a> with four fictional examples. The calculations below use a separate, simulated set of 100 requests.</p>
+    <h2>Define a pass before testing</h2>
+    <p>Suppose a help desk routes messages to billing, delivery or returns. The team agrees that an order billed twice goes to billing, even when the message also mentions the delivery date.</p>
+    <p class="formula">“My parcel arrived today. Why did you charge me twice?”</p>
+    <p>The reference answer is <strong>billing</strong>. If the current model picks billing and the candidate picks delivery, that is one regression. A reviewer records it even if the candidate fixes a different problem elsewhere.</p>
+    <ol>
+      <li><strong>Choose the test cases.</strong> Draw a fresh sample from the requests the model would see. Keep messages from the same ticket together. Set aside a separate challenge set for rare cases you especially care about.</li>
+      <li><strong>Agree on the labels.</strong> Give reviewers the same routing policy. Have them label cases without seeing either prediction. Record disagreements and settle them before scoring.</li>
+      <li><strong>Make the comparison fair.</strong> Run both systems on the same saved requests. Record the model version, prompt, settings and date. Decide how to score timeouts, refusals and ambiguous cases in advance.</li>
+      <li><strong>Specify a decision rule.</strong> For this exercise the team wants an accuracy gain and will pause for review if more than five of the 100 requests go from correct to incorrect. Choose your own limits based on the cost of mistakes.</li>
+    </ol>
+    <h2>Count the cases that changed</h2>
+    <p>In the starting example, both models route 72 requests correctly. The new model fixes 12 mistakes and loses eight previously correct routes. Both fail on the remaining eight requests.</p>
+    <figure class="lab" aria-labelledby="experiment-title">
+      <p class="type">Paired comparison · 100 requests</p>
+      <h3 id="experiment-title">How many earlier successes did the new model lose?</h3>
+      <p>The two accuracy scores stay at 80% and 84%. Only the overlap between their successes changes.</p>
+      <div class="controls" hidden>
+        <label for="losses">Previously correct routes now missed <output for="losses" id="count">8</output></label>
+        <input type="range" id="losses" min="0" max="16" step="1" value="8">
+      </div>
+      <div role="status" aria-atomic="true">
+        <div class="measure">Fixes <strong id="fixes">12</strong></div>
+        <div class="track" aria-hidden="true"><div id="fix-bar" style="width:60%"></div></div>
+        <div class="measure">Regressions <strong id="regressions">8</strong></div>
+        <div class="track" aria-hidden="true"><div class="weighted" id="loss-bar" style="width:40%"></div></div>
+        <p id="rest" class="numbers">72 correct on both · 8 incorrect on both</p>
+        <p id="decision"><strong id="rule">Pause for review.</strong> The candidate gains four correct routes overall.</p>
+      </div>
+      <button type="button" id="reset-example" hidden>Reset example</button>
+      <figcaption>Both bars run from 0 to 20 requests. At most 16 earlier successes can be lost because the candidate misses only 16 requests in total.</figcaption>
+    </figure>
+    <h2>Read the result in context</h2>
+    <p>For the initial scores, report <strong>eight regressions among 80 earlier successes</strong>. That is 10% of the tickets the current model got right, or 8% of all 100 tickets. Report both denominators so the team knows which rate it is discussing.</p>
+    <p>Inspect the eight regressions. If they all involve repeated charges, check the policy wording and look for similar cases in a fresh sample. Keep the original test results, even after changing the prompt.</p>
+    <h2>What belongs in the evaluation report?</h2>
+    <ul>
+      <li>Give the test period, case selection rules, model versions, scoring policy and any unresolved labels. Report the ordinary sample and challenge set separately.</li>
+      <li>Show both accuracy scores, all four paired counts and examples of consequential errors. Break out results by language or queue and include the number of cases in each group.</li>
+      <li>Explain uncertainty. A four-point gain on this sample may disappear on another. If you resample to estimate uncertainty, keep both predictions together and resample whole tickets when a ticket contains multiple messages.</li>
+      <li>Record the decision, the person responsible for reviewing regressions and the conditions for retesting. Passing the sample rule alone cannot establish performance on future requests.</li>
+    </ul>
+    <p>To test a related problem, try the <a class="read" href="../../beyond-accuracy/#demo">Beyond Accuracy interactive demo</a>. It explores how a model’s answer can change when the same problem is phrased differently. The <a class="read" href="../../reasoning-reliability/#demo">reasoning audit demo</a> looks at correct answers supported by faulty working.</p>
+    <div class="guide-end">
+      <h2>Comparing models for a release?</h2>
+      <p>I help teams define review criteria, choose an audit sample and interpret disagreements between models.</p>
+      <a class="btn primary" href="../../ai-evaluation/">Explore AI evaluation services</a>
+    </div>
+  </div>
+</article>
+</main>
+<footer class="foot"><div class="wrap"><span>© Victor Odhiambo Adero</span><a href="../../">Evenfield Analytics</a><a href="../../portfolio/">Portfolio</a><a href="../../research/">Research</a><a href="../../contact/">Contact Victor</a></div></footer>
+</body>
+</html>

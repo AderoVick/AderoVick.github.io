@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Independent AI Model Evaluation &amp; Reliability Testing | Evenfield Analytics</title>
+  <meta name="description" content="Compare model versions on paired tasks, investigate unstable answers and measure costly failures. See a worked evaluation plan for an AI release.">
+  <meta name="author" content="Victor Odhiambo Adero">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#fbfaf7">
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://aderovick.github.io/ai-evaluation/">
+  <meta property="og:site_name" content="Evenfield Analytics">
+  <meta property="og:title" content="Independent AI Model Evaluation &amp; Reliability Testing | Evenfield Analytics">
+  <meta property="og:description" content="Compare model versions on paired tasks, investigate unstable answers and measure costly failures. See a worked evaluation plan for an AI release.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://aderovick.github.io/ai-evaluation/">
+  <meta property="og:image" content="https://aderovick.github.io/assets/img/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Evenfield Analytics: data you can trust, decisions you can defend">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Independent AI Model Evaluation &amp; Reliability Testing | Evenfield Analytics">
+  <meta name="twitter:description" content="Compare model versions on paired tasks, investigate unstable answers and measure costly failures. See a worked evaluation plan for an AI release.">
+  <meta name="twitter:image" content="https://aderovick.github.io/assets/img/og-card.png">
+  <link rel="manifest" href="../site.webmanifest">
+  <link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../favicon.ico" sizes="48x48">
+  <link rel="apple-touch-icon" href="../assets/brand/apple-touch-icon.png">
+  <link rel="preload" as="font" href="../portfolio/fonts/inter.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/css/home.css">
+  <link rel="stylesheet" href="../assets/css/studio.css?v=evenfield-2">
+  <link rel="stylesheet" href="../assets/css/brief.css">
+  <link rel="stylesheet" href="../assets/css/layout.css?v=2">
+  <script>try {if (localStorage.getItem('aderovick-theme') === 'dark') document.documentElement.dataset.theme = 'dark'} catch {}</script>
+  <script>['pageswap','pagereveal'].forEach(function(n){addEventListener(n,function(e){var t=e.viewTransition;if(t)['ready','finished','updateCallbackDone'].forEach(function(p){if(t[p])t[p].catch(function(){})})})})</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Service", "@id": "https://aderovick.github.io/ai-evaluation/#service", "url": "https://aderovick.github.io/ai-evaluation/", "name": "Independent AI model evaluation", "description": "Compare model versions on paired tasks, investigate unstable answers and measure costly failures. See a worked evaluation plan for an AI release.", "areaServed": "Worldwide", "serviceType": "AI model evaluation", "provider": {"@type": "Organization", "@id": "https://aderovick.github.io/#service", "name": "Evenfield Analytics", "url": "https://aderovick.github.io/", "founder": {"@type": "Person", "@id": "https://aderovick.github.io/portfolio/#victor", "name": "Victor Odhiambo Adero", "url": "https://aderovick.github.io/portfolio/"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://aderovick.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Services", "item": "https://aderovick.github.io/services/"}, {"@type": "ListItem", "position": 3, "name": "Independent AI model evaluation", "item": "https://aderovick.github.io/ai-evaluation/"}]}]}</script>
+<noscript><style>.tools #commandButton,#menuButton,#themeButton,.tools .solid{display:none!important}#mainNav{display:flex;position:static;flex-direction:row;flex-wrap:wrap;padding:0;box-shadow:none;gap:8px 16px}#mainNav a{font-size:13px}.bar{height:auto;flex-wrap:wrap;padding-block:12px}</style></noscript>
+<link rel="stylesheet" href="../assets/css/consulting.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true" width="0" height="0">
+  <defs>
+    <symbol id="ef-logo" viewBox="0 0 405.3 60"><circle cx="3.48" cy="3.48" r="3.48" style="fill:currentColor"/><circle cx="16.74" cy="3.48" r="3.48" style="fill:currentColor"/><circle cx="30" cy="3.48" r="3.48" style="fill:currentColor"/><circle cx="43.26" cy="3.48" r="3.48" style="fill:currentColor"/><circle cx="56.52" cy="3.48" r="3.48" style="fill:currentColor"/><circle cx="3.48" cy="16.74" r="3.48" style="fill:currentColor"/><circle cx="16.74" cy="16.74" r="3.48" style="fill:var(--logo-faint,#d3d2cc)"/><circle cx="30" cy="16.74" r="3.48" style="fill:var(--logo-faint,#d3d2cc)"/><circle cx="43.26" cy="16.74" r="3.48" style="fill:var(--logo-faint,#d3d2cc)"/><circle cx="56.52" cy="16.74" r="3.48" style="fill:var(--logo-faint,#d3d2cc)"/><circle cx="3.48" cy="30" r="3.48" style="fill:currentColor"/><circle cx="16.74" cy="30" r="3.48" style="fill:currentColor"/><circle cx="30" cy="30" r="3.48" style="fill:var(--orange,#f65020)"/><circle cx="43.26" cy="30" r="3.48" style="fill:var(--logo-faint,#d3d2cc)"/><circle cx="56.52" cy="30" r="3.48" style="fill:var(--logo-faint,#d3d2cc)"/><circle cx="3.48" cy="43.26" r="3.48" style="fill:currentColor"/><circle cx="16.74" cy="43.26" r="3.48" style="fill:var(--logo-faint,#d3d2cc)"/><circle cx="30" cy="43.26" r="3.48" style="fill:var(--logo-faint,#d3d2cc)"/><circle cx="43.26" cy="43.26" r="3.48" style="fill:var(--logo-faint,#d3d2cc)"/><circle cx="56.52" cy="43.26" r="3.48" style="fill:var(--logo-faint,#d3d2cc)"/><circle cx="3.48" cy="56.52" r="3.48" style="fill:currentColor"/><circle cx="16.74" cy="56.52" r="3.48" style="fill:currentColor"/><circle cx="30" cy="56.52" r="3.48" style="fill:currentColor"/><circle cx="43.26" cy="56.52" r="3.48" style="fill:currentColor"/><circle cx="56.52" cy="56.52" r="3.48" style="fill:currentColor"/><path transform="translate(75 0)" d="M37.2 40A16.7 16.7 0 1 0 32.91 51.17M3.8 40H37.2M48 23.8L63.6 56.2L79.2 23.8M123.4 40A16.7 16.7 0 1 0 119.11 51.17M90 40H123.4M137.4 56.2V23.8M137.4 40A16.7 16.7 0 0 1 170.8 40V56.2M192.4 56.2V15.3A11.5 11.5 0 0 1 203.9 3.8M182.8 23.8H203M217.1 56.2V23.8M264.7 40A16.7 16.7 0 1 0 260.41 51.17M231.3 40H264.7M278.9 56.2V3.8M326.5 40A16.7 16.7 0 1 0 293.1 40A16.7 16.7 0 1 0 326.5 40M326.5 56.2V3.8" fill="none" stroke="currentColor" stroke-width="7.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="292.1" cy="8.9" r="4.48" style="fill:var(--orange,#f65020)"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5.5 5H19v13.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="lens" viewBox="0 0 24 24"><circle cx="10.3" cy="10.3" r="7.3"/><path d="m16 16 5.1 5.1"/></symbol>
+  </defs>
+</svg>
+<header class="mast"><div class="wrap bar">
+<a class="brand" href="../" aria-label="Evenfield Analytics home"><svg class="ef-logo" style="width:auto;height:1.32em;flex:none" viewBox="0 0 405.3 60" width="230" height="34" aria-hidden="true"><use href="#ef-logo"/></svg></a>
+<nav id="mainNav" aria-label="Primary navigation">
+  <a href="../">Home</a>
+  <a href="../services/" aria-current="location">Services</a>
+  <a href="../research/">Research</a>
+  <a href="../apps/">Apps &amp; tools</a>
+  <a href="../portfolio/">About</a>
+  <a href="https://aderovick-clients.lush-bear-8096.chatgpt.site/">Client workspace</a>
+  <a class="nav-start" href="../contact/">Start a project</a>
+</nav><div class="tools">
+<button class="icon" id="commandButton" aria-label="Search site" title="Search (Ctrl+K)" aria-haspopup="dialog"><svg class="lens" width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><use href="#lens"/></svg></button>
+<a href="../contact/" class="btn solid">Start a project <svg class="arrow ne" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a><button class="icon" id="menuButton" aria-controls="mainNav" aria-expanded="false" aria-label="Open navigation"><span></span><span></span></button></div>
+</div></header>
+<main id="main">
+<!-- Generated from scripts/specialisms.py by scripts/build_consulting.py -->
+<section class="page-hero specialist">
+  <div class="wrap hero-grid">
+    <div>
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Home</a> / <a href="../services/">Services</a></nav>
+      <h1>Independent AI <em>model evaluation</em></h1>
+      <p class="lead-copy">A higher benchmark score can hide regressions on the tasks your users depend on. I help AI teams compare versions, audit disagreements and decide where human review matters.</p>
+      <div class="launch"><a class="btn solid" href="../contact/?service=AI%20model%20evaluation">Discuss this project ↗</a><a class="text-link" href="#example">See an example ↓</a></div>
+      <p class="launch-note">Custom quote · Scope agreed in advance</p>
+    </div>
+    <aside class="scenario" data-scenario="ai-evaluation" aria-labelledby="question">
+      <p class="eyeline">Illustrative calculation</p>
+      <h2 id="question">How many answers changed?</h2>
+      <div class="scenario-answer"><output for="amount" id="answer">18 changes</output></div>
+      <p class="scenario-note">Both models answer the same 100 tasks. The first gets 80 right and the second gets 82. Each loss requires another gain to keep that two-point improvement.</p>
+      <div class="scenario-row"><label for="amount">Correct answers lost</label><b id="reading">8</b></div>
+      <input type="range" id="amount" min="0" max="18" step="1" value="8" data-unit="" disabled>
+    </aside>
+  </div>
+</section>
+<section class="wrap band scope-example" id="example">
+  <div>
+    <p class="eyeline">Worked example</p>
+    <h2>A release review beyond accuracy</h2>
+    <p>A candidate model gains two correct answers overall. If it loses eight earlier successes and gains ten, the team has 18 cases to inspect. I would separate changes involving critical instructions from lower-cost wording differences and review ambiguous reference answers.</p>
+    <div class="example-links">
+      <a class="text-link" href="../beyond-accuracy/">Explore answer changes in Beyond Accuracy →</a>
+      <a class="text-link" href="../beyond-accuracy/paper.html">Read the research paper →</a><a class="text-link" href="../guides/ai-evaluation-plan/">Build a model evaluation plan →</a>
+    </div>
+  </div>
+  <div><h2>What you’ll receive</h2><ol class="scope-steps"><li><h3>Define a failure</h3><p>Agree on task categories, the scoring rubric, unacceptable errors and how to handle abstentions.</p></li>
+<li><h3>Compare like with like</h3><p>Pair answers on the same tasks. Check disagreement by group, uncertainty and sensitivity to the scoring rules.</p></li>
+<li><h3>Plan the release review</h3><p>Receive a comparison table, an error taxonomy and a prioritised set of cases for human review.</p></li></ol></div>
+</section>
+<section class="tint">
+  <div class="wrap band scope-example">
+    <div>
+      <h2>Request a quote</h2>
+      <p>Describe the intended users, model versions, evaluation set size and most consequential failure. Keep model keys and private prompts out of the brief. Leave out personal records and confidential files.</p>
+      <div class="launch"><a class="btn solid" href="../contact/?service=AI%20model%20evaluation">Start a brief ↗</a><a class="text-link" href="../services/#packages">Compare packages →</a></div>
+    </div>
+    <div>
+      <p>Work remotely with <a class="text-link" href="../portfolio/">Victor Odhiambo Adero</a>. Agree on the scope, timing and handover format before work begins.</p>
+      <div class="specialty-links"><a href="../statistical-consulting/">Statistical consulting for research teams <span aria-hidden="true">↗</span></a><a href="../research-data-analysis/">Research data analysis <span aria-hidden="true">↗</span></a></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="wrap">
+  <div class="foot-grid">
+    <div><a class="brand" href="../" aria-label="Evenfield Analytics home"><svg class="ef-logo" style="width:auto;height:1.32em;flex:none" viewBox="0 0 405.3 60" width="230" height="34" aria-hidden="true"><use href="#ef-logo"/></svg></a><p>Independent statistical consulting<br>Victor Odhiambo Adero, statistician</p></div>
+    <div><h3>Explore</h3><a href="../apps/#experiments">Experiments</a><a href="../apps/#directory">All projects</a><a href="../resume-builder/">Résumé builder</a><a href="../portfolio/">Portfolio &amp; CV</a><a href="../research/">Publications</a></div>
+    <div><h3>Connect</h3><a href="https://github.com/AderoVick" target="_blank" rel="noopener me">GitHub</a><a href="https://www.linkedin.com/in/victor-odhiambo-b35946183" target="_blank" rel="noopener me">LinkedIn</a><a href="https://www.researchgate.net/profile/Victor-Odhiambo-Adero" target="_blank" rel="noopener me">ResearchGate</a><a href="https://scholar.google.com/citations?user=EAvuqPQAAAAJ&amp;hl=en" target="_blank" rel="noopener me">Google Scholar</a><a href="https://orcid.org/0009-0004-9707-9954" target="_blank" rel="noopener me">ORCID</a></div>
+    <div><h3>Work with me</h3><a href="../contact/">Start a project</a><a href="../services/">Services and prices</a><a href="../survey-data-check/">Free data check</a><a href="../research-consulting/">How consulting works</a><a href="https://aderovick-clients.lush-bear-8096.chatgpt.site/">Client workspace</a></div>
+  </div>
+  <div class="fine"><span>© <span id="year">2026</span> Victor Odhiambo Adero</span><a href="../privacy.html">Privacy</a><a href="../terms.html">Terms</a><a href="../security.html">Security</a><button id="themeButton" type="button">Dark mode</button></div>
+</footer>
+<dialog id="briefDialog" aria-labelledby="briefTitle"></dialog>
+<dialog id="commandModal" aria-labelledby="commandTitle">
+  <div class="search-bar">
+    <h2 id="commandTitle" class="sr-only">Search this site</h2>
+    <svg class="lens" width="21" height="21" aria-hidden="true"><use href="#lens"/></svg>
+    <input id="commandInput" aria-label="Search this site" type="search" placeholder="Search projects, services and research" autocomplete="off" autofocus>
+    <button id="closeSearch" aria-label="Close search">Esc</button>
+  </div>
+  <div id="commandResults"></div>
+</dialog>
+<div class="toast-stack" id="toastStack" aria-live="polite"></div>
+<!-- prerender:hub-apps:start -->
+<script id="hubApps" type="application/json">
+[
+  {
+    "title": "Résumé builder",
+    "category": "Free career tool",
+    "summary": "Start with a LinkedIn PDF or Facebook profile export. Write with an optional on-device AI assistant and save your résumé as a Word document or PDF.",
+    "topics": [
+      "AI résumé builder",
+      "CV builder",
+      "Writing assistant",
+      "Job applications",
+      "DOCX"
+    ],
+    "status": "Live",
+    "appUrl": "resume-builder/",
+    "repoUrl": "https://github.com/AderoVick/AderoVick.github.io/tree/main/resume-builder",
+    "inHub": true
+  },
+  {
+    "title": "LiftScope",
+    "category": "Marketing analytics",
+    "summary": "Estimate incremental orders with a synthetic control. Try simulated data or import a CSV, compare placebo results and download a report.",
+    "topics": [
+      "Marketing analytics",
+      "Synthetic control",
+      "JavaScript"
+    ],
+    "status": "Live",
+    "appUrl": "liftscope/",
+    "repoUrl": "https://github.com/AderoVick/AderoVick.github.io/tree/main/liftscope",
+    "inHub": true
+  }
+]
+</script>
+<!-- prerender:hub-apps:end -->
+<script src="../assets/js/config.js?v=public-1"></script>
+<script type="module" src="../assets/js/app.js"></script>
+<script type="module" src="../assets/js/brief.js"></script>
+<script type="module" src="../assets/js/scenarios.js"></script>
+</body>
+</html>
