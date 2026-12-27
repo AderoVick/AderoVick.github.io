@@ -5,6 +5,11 @@
 }
 .studio-hero h1#intro em,.specialist h1 em { line-height:1; color:var(--hover) }
 .studio-hero .lead-in,.specialist .hero-grid>* {min-width:0}
+/* Keep reset and expand with the controls when the desktop chart is narrow. */
+@media(min-width:941px) and (max-width:1500px) {
+  .studio-hero .modelfoot .modelbar {column-gap:7px}
+  .studio-hero .modelfoot .modelControl input {width:clamp(64px,5.5vw,82px)}
+}
 .specialist h1 {font-size:clamp(42px,5vw,82px); line-height:1.045; text-wrap:balance}
 .specialist .hero-grid {grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(36px,6vw,98px)}
 .specialist .launch,.scope-example .launch {align-items:center}
