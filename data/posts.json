@@ -5,7 +5,8 @@
     "excerpt": "In 40 synthetic datasets, TextPulse’s ARIMA forecasts cut weekly mean absolute error by about 17% compared with repeating the last count. Find out why daily counts gave a different answer.",
     "date": "2026-12-27",
     "category": "Research",
-    "url": "https://aderovick.github.io/stem-arma-lab/paper.html"
+    "url": "https://aderovick.github.io/stem-arma-lab/paper.html",
+    "demoUrl": "stem-arma-lab/#explorer"
   },
   {
     "id": "linkage-ambiguity-paper",
@@ -13,7 +14,8 @@
     "excerpt": "Twins, same-band siblings and rounded ages make panel record linkage ambiguous. The paper counts the ties exactly and shows how a joint model keeps employment flows unbiased.",
     "date": "2026-12-23",
     "category": "Research",
-    "url": "https://aderovick.github.io/panel-linkage-uncertainty/"
+    "url": "https://aderovick.github.io/panel-linkage-uncertainty/",
+    "demoUrl": "panel-linkage-uncertainty/#demo"
   },
   {
     "id": "reproducible-analysis",

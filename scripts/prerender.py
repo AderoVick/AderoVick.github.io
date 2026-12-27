@@ -185,12 +185,15 @@ def services_ld(services: list[dict[str, Any]]) -> str:
 
 
 def post_card(p: dict[str, Any]) -> str:
+    # A post about a study with an in-browser demo also links to the demo.
+    demo = (f'<a class="btn btn-ghost btn-sm post-demo" href="{esc(p["demoUrl"])}">Try the demo →</a>'
+            if p.get("demoUrl") else "")
     return "\n".join([
         '        <article class="post-card">',
         f'          <div><span class="category">{esc(p["category"])}</span> · <time datetime="{esc(p["date"])}">{format_date(p["date"])}</time></div>',
         f'          <h3>{esc(p["title"])}</h3>',
         f'          <p>{esc(p["excerpt"])}</p>',
-        f'          <a class="btn btn-ghost btn-sm" href="{esc(p["url"])}">Read more →</a>',
+        f'          <a class="btn btn-ghost btn-sm" href="{esc(p["url"])}">Read more →</a>{demo}',
         "        </article>",
     ])
 

@@ -60,7 +60,7 @@ function initializeReveal() {
       const steps = item.dataset.reveal === 'stagger' ? Math.min(item.children.length, 8) : 1;
       setTimeout(() => item.classList.add('reveal-done'), 800 + steps * 85);
     }
-  }, { rootMargin: '0px 0px -8% 0px', threshold: 0 });
+  }, { rootMargin: '0px 0px 8% 0px', threshold: 0 }); // start just below the fold, so fast scrolling shows no blank sections
   for (const item of items) {
     if (item.dataset.reveal === 'stagger') [...item.children].forEach((child, i) => child.style.setProperty('--i', Math.min(i, 7)));
     observer.observe(item);

@@ -128,7 +128,7 @@ function renderPosts() {
       <div><span class="category">${escapeHtml(post.category)}</span> · <time datetime="${escapeHtml(post.date)}">${formatDate(post.date)}</time></div>
       <h3>${escapeHtml(post.title)}</h3>
       <p>${escapeHtml(post.excerpt)}</p>
-      <a class="btn btn-ghost btn-sm" href="${escapeHtml(href(post.url))}">Read more →</a>
+      <a class="btn btn-ghost btn-sm" href="${escapeHtml(href(post.url))}">Read more →</a>${post.demoUrl ? `<a class="btn btn-ghost btn-sm post-demo" href="${escapeHtml(href(post.demoUrl))}">Try the demo →</a>` : ''}
     </article>
   `).join('');
 }

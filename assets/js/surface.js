@@ -1,55 +1,95 @@
-// Orthographic projection of a normalized mixture of three independent bivariate normals.
+// Orthographic projection of a mixture of three independent bivariate normals.
+// The surface is a simulated survey of 1,000 people in three groups. It shows the density of
+// the people who reply when only part of group C answers. A person would answer yes when their
+// first coordinate is above zero, so each group's yes share is a normal probability, and the
+// survey's estimate is the yes share among the people who replied.
 const canvas = document.querySelector('#surface');
 const ctx = canvas.getContext('2d');
 const figure = canvas.closest('figure');
 const stage = figure.parentNode;
 const zoom = document.querySelector('#modelDialog');
-const peak = document.querySelector('#peak');
-const tag = peak.parentNode;
+const tag = document.querySelector('#groupTag');
 const spread = document.querySelector('#spread');
+const replies = document.querySelector('#replies');
 const motion = document.querySelector('#motion');
 const less = matchMedia('(prefers-reduced-motion: reduce)');
 const theme = document.documentElement;
+const share = new Intl.NumberFormat('en', {style: 'percent', minimumFractionDigits: 1, maximumFractionDigits: 1});
+const people = new Intl.NumberFormat('en');
 let playing = !less.matches, visible = true, dark, width, height, frame, previous = 0;
 let baseline = .62, angle = .62, phase = 0, dragging = null;
 const turn = a => { angle = a; draw(); };
 const n = 88, points = [], p = (i,j) => points[i*(n+1)+j];
+// weight, mean x, mean y, sd x, sd y
 const groups = [
   [ .50, -.40, -1.10, 1.28, 1.09 ],
   [ .29, -2.52, 1.88, 1.16, 1.34 ],
   [ .21,  2.90, -.04, 1.03, 1.52 ]
 ];
-let top;
+const names = ['A', 'B', 'C'];
+const target = 2; // The visitor sets how many people in group C reply.
+let top, modes = [], tagWidth = 0, side = 1;
 const palettes = new Map();
+// Standard normal distribution function (Abramowitz and Stegun 7.1.26, error below 1.5e-7).
+function phi(x) {
+  const t = 1/(1+.3275911*Math.abs(x)/Math.SQRT2);
+  const tail = (((((1.061405429*t-1.453152027)*t)+1.421413741)*t-.284496736)*t+.254829592)*t*Math.exp(-x*x/2);
+  return x >= 0 ? 1-tail/2 : tail/2;
+}
+function density(x, y, factor, weights) {
+  let z = 0;
+  groups.forEach(([, mx, my, sx, sy], k) => {
+    const u=(x-mx)/(sx*factor), v=(y-my)/(sy*factor);
+    z += weights[k]*Math.exp(-.5*(u*u+v*v))/(2*Math.PI*sx*sy*factor*factor);
+  });
+  return z;
+}
 function calculate() {
-  const factor = +spread.value / 100;
+  const factor = +spread.value / 100, rate = +replies.value / 100;
   document.querySelector('#spreadLabel').value = factor.toFixed(2) + '×';
-  spread.style.setProperty('--pct', (spread.value - spread.min) / (spread.max - spread.min) * 100 + '%');
+  document.querySelector('#repliesLabel').value = replies.value + '%';
+  for (const input of [spread, replies]) {
+    input.style.setProperty('--pct', (input.value - input.min) / (input.max - input.min) * 100 + '%');
+  }
+  // Share of the population in each group who reply.
+  const weights = groups.map(([weight], k) => weight * (k === target ? rate : 1));
   palettes.clear();
   top = {z: -1};
   for (let i=0; i<=n; i++) {
     const x = (i/n - .5)*12;
     for (let j=0; j<=n; j++) {
       const y = (j/n - .5)*12;
-      let z = 0;
-      for (const [weight, mx, my, sx, sy] of groups) {
-        const u=(x-mx)/(sx*factor), v=(y-my)/(sy*factor);
-        z += weight*Math.exp(-.5*(u*u+v*v))/(2*Math.PI*sx*sy*factor*factor);
-      }
       // Subtle falloff on the outer rows of the plotted domain.
-      const point={x,y,z,edge:Math.min(1,Math.min(i,n-i,j,n-j)/9)};
+      const point={x,y,z:density(x,y,factor,weights),edge:Math.min(1,Math.min(i,n-i,j,n-j)/9)};
       points[i*(n+1)+j]=point;
-      if (z>top.z) top=point;
+      if (point.z>top.z) top=point;
     }
   }
-  peak.value = top.z.toFixed(3);
+  modes = groups.map(([, mx, my]) => ({x: mx, y: my, z: density(mx, my, factor, weights)}));
+  const yes = groups.map(([, mx, , sx]) => phi(mx / (sx * factor)));
+  const truth = groups.reduce((sum, [weight], k) => sum + weight * yes[k], 0);
+  const replied = weights.reduce((sum, weight) => sum + weight, 0);
+  const said = weights.reduce((sum, weight, k) => sum + weight * yes[k], 0) / replied;
+  report(Math.round(replied * 1000), said, truth);
+  tag.querySelector('output').value = replies.value + '% reply';
+  tagWidth = tag.offsetWidth;
+}
+function report(count, said, truth) {
+  const surveyText = share.format(said), truthText = share.format(truth);
+  const lead = count === 1000 ? 'All 1,000 people replied, so the survey' : people.format(count) + ' of 1,000 people replied, yet the survey';
+  document.querySelector('#replyCount').textContent = lead;
+  document.querySelector('#surveyShare').textContent = surveyText;
+  document.querySelector('#trueShare').textContent = truthText;
+  const summary = 'The survey says ' + surveyText + ' answer yes. The true share is ' + truthText + '.';
+  replies.setAttribute('aria-valuetext', replies.value + '% of group C reply. ' + summary);
+  spread.setAttribute('aria-valuetext', 'Spread ' + (spread.value / 100).toFixed(2) + ' times. ' + summary);
 }
 function resize() {
   width=canvas.clientWidth; height=canvas.clientHeight;
   if(!width || !height) return;
   const scale = Math.min(2.5, Math.max(1.5, devicePixelRatio));
   canvas.width = Math.round(width*scale); canvas.height = Math.round(height*scale);
-  ctx.setTransform(scale,0,0,scale,0,0); draw();
+  ctx.setTransform(scale,0,0,scale,0,0); tagWidth = tag.offsetWidth; draw();
 }
 function line(x,y,u,v) {
   ctx.beginPath(); ctx.moveTo(x,y); ctx.lineTo(u,v); ctx.stroke();
@@ -134,13 +174,23 @@ function draw() {
     }
     ctx.stroke();
   }
-  // Inspect the peak without anchoring the readout to the page.
-  const dir = top.u>width*.60?-1:1;
-  const ax = top.u + dir*width*.043, ay = Math.max(24,top.v-height*.092);
+  // Name the other two groups above their modes.
+  for(const mode of modes) project(mode);
+  ctx.font='600 '+(width<480?'10':'11.5')+'px ui-monospace,Consolas,monospace';
+  ctx.fillStyle='rgba('+ink+',.82)';
+  ctx.textBaseline='bottom';
+  modes.forEach((mode,k)=>{ if(k!==target) ctx.fillText(names[k],mode.u,mode.v-7); });
+  // Point the label at group C's mode. It keeps its side while it fits there, so it does not
+  // jump across the peak as the plot turns, and moves only to a side with more room.
+  const mark=modes[target], reach=width*.087+6;
+  const room=dir=>dir>0?width-(mark.u+reach+tagWidth):mark.u-reach-tagWidth;
+  if(room(side)<2 && room(-side)>room(side)) side=-side;
+  const dir=side;
+  const ax = mark.u + dir*width*.043, ay = Math.max(24,mark.v-height*.092);
   const end = ax+dir*width*.044;
   ctx.strokeStyle=dark?'#ddd':'#31302f';ctx.lineWidth=.9;
-  ctx.beginPath();ctx.moveTo(top.u,top.v);ctx.lineTo(ax,ay);ctx.lineTo(end,ay);ctx.stroke();
-  ctx.beginPath();ctx.arc(top.u,top.v,4.3,0,2*Math.PI);ctx.fillStyle='#ff5727';ctx.fill();ctx.strokeStyle='#fff';ctx.lineWidth=1.8;ctx.stroke();
+  ctx.beginPath();ctx.moveTo(mark.u,mark.v);ctx.lineTo(ax,ay);ctx.lineTo(end,ay);ctx.stroke();
+  ctx.beginPath();ctx.arc(mark.u,mark.v,4.3,0,2*Math.PI);ctx.fillStyle='#ff5727';ctx.fill();ctx.strokeStyle='#fff';ctx.lineWidth=1.8;ctx.stroke();
   tag.style.transform='translate('+ (end+dir*6) +'px,'+ay+'px) translate('+(dir===1?'0':'-100%')+',-50%)';
 }
 function tick(time) {
@@ -160,8 +210,8 @@ function sync() {
   if(playing && visible && !document.hidden) frame=requestAnimationFrame(tick);
 }
 motion.onclick=()=>{ if(!playing){baseline=angle;phase=0} playing=!playing;sync(); };
-spread.oninput=()=>{calculate();draw()};
-document.querySelector('#resetModel').onclick=()=>{spread.value='100';phase=0;baseline=.62;calculate();turn(.62)};
+spread.oninput=replies.oninput=()=>{calculate();draw()};
+document.querySelector('#resetModel').onclick=()=>{spread.value='100';replies.value=replies.defaultValue;phase=0;baseline=.62;calculate();turn(.62)};
 canvas.tabIndex=0;
 canvas.addEventListener('pointerdown',event=>{
   if(event.button!==0) return;
