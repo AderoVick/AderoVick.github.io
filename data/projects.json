@@ -1,5 +1,49 @@
 [
   {
+    "repo": "synthetic-microdata-privacy",
+    "title": "Safe to Share, Still True",
+    "summary": "Explore how differential privacy affects survey estimates. Compare interval coverage, precision and disclosure risk across synthetic data methods.",
+    "category": "Research",
+    "language": "Python",
+    "topics": [
+      "Differential Privacy",
+      "Synthetic Data",
+      "Bayesian Inference",
+      "Survey Sampling",
+      "Disclosure Control",
+      "Python"
+    ],
+    "websiteUrl": "https://aderovick.github.io/synthetic-microdata-privacy/",
+    "appUrl": "https://aderovick.github.io/synthetic-microdata-privacy/#demo",
+    "repoUrl": "https://github.com/AderoVick/synthetic-microdata-privacy",
+    "updatedAt": "2026-12-28T01:42:26Z",
+    "status": "Working paper",
+    "featured": true,
+    "stars": 0
+  },
+  {
+    "repo": "mule-network-detection",
+    "title": "Following the Money",
+    "summary": "Test six ways to spot money-mule networks in simulated mobile payments. Compare rankings with and without handset links and revisit the same 400 accounts after 30 and 60 days.",
+    "category": "Research",
+    "language": "Python",
+    "topics": [
+      "Fraud Detection",
+      "Graph Models",
+      "Bayesian Inference",
+      "Survey Sampling",
+      "Python",
+      "Research"
+    ],
+    "websiteUrl": "https://aderovick.github.io/mule-network-detection/",
+    "appUrl": "https://aderovick.github.io/mule-network-detection/#followup",
+    "repoUrl": "https://github.com/AderoVick/mule-network-detection",
+    "updatedAt": "2026-12-28T01:42:18Z",
+    "status": "Working paper",
+    "featured": true,
+    "stars": 0
+  },
+  {
     "repo": "target-trial-emulation",
     "title": "Emulating the trial that was never run",
     "summary": "Emulate a target trial of when to intensify treatment from simulated health records. Compare five estimators across 1,000 simulated cohorts, check for hidden confounding with a negative-control outcome, and re-weight a cohort in the browser.",
@@ -44,28 +88,6 @@
     "stars": 0
   },
   {
-    "repo": "synthetic-microdata-privacy",
-    "title": "Safe to Share, Still True",
-    "summary": "Explore how differential privacy affects survey estimates. Compare interval coverage, precision and disclosure risk across synthetic data methods.",
-    "category": "Research",
-    "language": "Python",
-    "topics": [
-      "Differential Privacy",
-      "Synthetic Data",
-      "Bayesian Inference",
-      "Survey Sampling",
-      "Disclosure Control",
-      "Python"
-    ],
-    "websiteUrl": "https://aderovick.github.io/synthetic-microdata-privacy/",
-    "appUrl": "https://aderovick.github.io/synthetic-microdata-privacy/#demo",
-    "repoUrl": "https://github.com/AderoVick/synthetic-microdata-privacy",
-    "updatedAt": "2026-12-27T21:30:03Z",
-    "status": "Working paper",
-    "featured": true,
-    "stars": 0
-  },
-  {
     "repo": "stem-arma-lab",
     "title": "TextPulse Forecast Lab",
     "summary": "Count topic words in dated text and forecast them with automatic ARIMA. A working paper checks the forecasts and their intervals against known truth and shows how an unfinished final week biases them.",
@@ -87,28 +109,6 @@
     "status": "Working paper",
     "featured": true,
     "stars": 2
-  },
-  {
-    "repo": "mule-network-detection",
-    "title": "Following the Money",
-    "summary": "Test six ways to spot money-mule networks in simulated mobile payments. Compare rankings with and without handset links and revisit the same 400 accounts after 30 and 60 days.",
-    "category": "Research",
-    "language": "Python",
-    "topics": [
-      "Fraud Detection",
-      "Graph Models",
-      "Bayesian Inference",
-      "Survey Sampling",
-      "Python",
-      "Research"
-    ],
-    "websiteUrl": "https://aderovick.github.io/mule-network-detection/",
-    "appUrl": "https://aderovick.github.io/mule-network-detection/#followup",
-    "repoUrl": "https://github.com/AderoVick/mule-network-detection",
-    "updatedAt": "2026-12-27T21:29:58Z",
-    "status": "Working paper",
-    "featured": true,
-    "stars": 0
   },
   {
     "repo": "reasoning-reliability",
