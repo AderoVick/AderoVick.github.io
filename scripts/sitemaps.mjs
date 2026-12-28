@@ -71,14 +71,19 @@ for (const route of projects) {
     }
   }
 }
-const xml = [
+const xmlFor = entries => [
   '<?xml version="1.0" encoding="UTF-8"?>',
   '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
-  ...urls.map(url => '  <url><loc>' + url.replaceAll('&', '&amp;') + '</loc></url>'),
+  ...entries.map(url => '  <url><loc>' + url.replaceAll('&', '&amp;') + '</loc></url>'),
   '</urlset>', ''
 ].join('\n');
+// This subset lets Search Console report consulting discovery separately from papers and PDFs.
+const consulting = [...pages.filter(page => !['apps/', 'portfolio/', 'research/', 'privacy.html',
+  'terms.html', 'security.html', 'liftscope/', 'resume-builder/'].includes(page)), 'survey-data-check/']
+  .map(route => base + route);
+assert.ok(consulting.every(url=>urls.includes(url)), 'Only canonical public pages belong in the consulting sitemap');
 const robots = read('robots.txt').split('\n');
-for (const [file, content] of [['sitemap.xml', xml], ['sitemap.txt', urls.join('\n') + '\n']]) {
+for (const [file, content] of [['sitemap.xml', xmlFor(urls)], ['consulting-sitemap.xml', xmlFor(consulting)], ['sitemap.txt', urls.join('\n') + '\n']]) {
   if (file === 'sitemap.xml') assert.ok(robots.includes('Sitemap: ' + base + file), 'Missing robots.txt entry for ' + file);
   if (write) writeFileSync(resolve(root, file), content, 'utf8');
   else assert.equal(read(file), content, file + ' is stale. Run npm run sitemap.');
