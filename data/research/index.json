@@ -1,4 +1,11 @@
 {
+  "pub-bitcoin": {
+    "file": "bitcoin-nasdaq.csv",
+    "label": "Daily return correlations and weekly volatility spillovers by period",
+    "source": "https://github.com/AderoVick/bitcoin-nasdaq-spillover/blob/main/results/results.json",
+    "reproduce": "https://github.com/AderoVick/bitcoin-nasdaq-spillover/blob/main/README.md#reproduce",
+    "description": "Each row covers one period. The daily correlation measures how closely returns moved together. The spillover index measures the percentage of ten-week forecast error variance attributed to shocks in the other market. It does not establish causation."
+  },
   "pub-textpulse": {
     "file": "textpulse.csv",
     "label": "Topic forecast errors and interval coverage",

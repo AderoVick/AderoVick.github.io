@@ -26,6 +26,7 @@ const pages = [
 ];
 // Public study URLs, including the local mirror of the AI scheduling study.
 const projects = [
+  'bitcoin-nasdaq-spillover/', 'bitcoin-nasdaq-spillover/manuscript.pdf',
   'survey-data-check/', 'audit-retention-lab/',
   'audit-reserve-paper/', 'audit-reserve-paper/paper.html', 'audit-reserve-paper/paper.pdf',
   'stem-arma-lab/', 'stem-arma-lab/paper.html', 'stem-arma-lab/paper.pdf',

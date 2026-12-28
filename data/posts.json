@@ -1,5 +1,13 @@
 [
   {
+    "id": "bitcoin-nasdaq-spillover",
+    "title": "Does Bitcoin volatility lead the NASDAQ-100?",
+    "excerpt": "I compared 2,992 daily returns and 620 weeks of volatility. The two markets moved together more closely after 2019, with little evidence that either consistently led the other.",
+    "date": "2026-12-28",
+    "category": "Research",
+    "url": "https://aderovick.github.io/bitcoin-nasdaq-spillover/"
+  },
+  {
     "id": "textpulse-study",
     "title": "How often should you count topic mentions?",
     "excerpt": "In 40 synthetic datasets, TextPulse’s ARIMA forecasts cut weekly mean absolute error by about 17% compared with repeating the last count. Find out why daily counts gave a different answer.",

@@ -20,6 +20,8 @@ https://aderovick.github.io/terms.html
 https://aderovick.github.io/security.html
 https://aderovick.github.io/liftscope/
 https://aderovick.github.io/resume-builder/
+https://aderovick.github.io/bitcoin-nasdaq-spillover/
+https://aderovick.github.io/bitcoin-nasdaq-spillover/manuscript.pdf
 https://aderovick.github.io/survey-data-check/
 https://aderovick.github.io/audit-retention-lab/
 https://aderovick.github.io/audit-reserve-paper/

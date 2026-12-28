@@ -241,7 +241,8 @@ def render_page(page: str, blocks: dict[str, str], count: int | None = None) -> 
     for name, content in blocks.items():
         text = replace_block(text, name, content, page)
     if count is not None:
-        text = re.sub(r"(<strong data-project-count>)[^<]*(</strong>)", rf"\g<1>{count}\g<2>", text)
+        text = re.sub(r"<(strong|b) data-project-count>[^<]*</\1>",
+                      lambda m: f"<{m[1]} data-project-count>{count}</{m[1]}>", text)
     if text != before:
         path.write_text(text, encoding="utf-8", newline="\n")
         return True

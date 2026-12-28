@@ -305,6 +305,29 @@
     "stars": 1
   },
   {
+    "repo": "bitcoin-nasdaq-spillover",
+    "title": "Connected but not leading",
+    "summary": "Compare Bitcoin and NASDAQ-100 returns and volatility across four periods from 2015 to 2026. Examine the evidence for a lead in either direction.",
+    "category": "Research",
+    "language": "Python",
+    "topics": [
+      "Bitcoin",
+      "NASDAQ-100",
+      "Volatility spillovers",
+      "DCC-GARCH",
+      "Python",
+      "Research"
+    ],
+    "websiteUrl": "",
+    "appUrl": "https://aderovick.github.io/bitcoin-nasdaq-spillover/",
+    "paperUrl": "https://aderovick.github.io/bitcoin-nasdaq-spillover/manuscript.pdf",
+    "repoUrl": "https://github.com/AderoVick/bitcoin-nasdaq-spillover",
+    "updatedAt": "2026-12-28T07:02:22Z",
+    "status": "Preprint",
+    "featured": false,
+    "stars": 0
+  },
+  {
     "repo": "audit-reserve-paper",
     "title": "Keep now or wait?",
     "summary": "Reproduce the Audit Reserve simulation and test how the best archive plan changes when channel swaps are more likely in some test bays than in others.",

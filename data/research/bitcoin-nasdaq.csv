@@ -1,0 +1,5 @@
+start_year,end_year,daily_return_pairs,daily_return_correlation,weekly_spillover_10_week_horizon_pct
+2015,2019,1238,0.018722,0.650782
+2020,2021,504,0.351196,1.973010
+2022,2023,501,0.472760,13.019953
+2024,2026,749,0.229978,8.144646
