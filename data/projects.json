@@ -1,5 +1,28 @@
 [
   {
+    "repo": "urban-analytics-suite",
+    "title": "Urban Analytics Suite",
+    "summary": "Forecast demand for water, waste and road services in a simulated city. Change daily capacity to see the chance of overload. Across 100 simulated cities, the planner’s forecasts were close to a benchmark that knows the true process.",
+    "category": "Research",
+    "language": "Python",
+    "topics": [
+      "Forecasting",
+      "Capacity Planning",
+      "Public Services",
+      "ARMA",
+      "Forecast Evaluation",
+      "Simulation"
+    ],
+    "websiteUrl": "",
+    "appUrl": "https://aderovick.github.io/urban-analytics-suite/",
+    "paperUrl": "https://aderovick.github.io/urban-analytics-suite/paper.html",
+    "repoUrl": "https://github.com/AderoVick/urban-analytics-suite",
+    "updatedAt": "2026-12-30T09:20:41Z",
+    "status": "Working paper",
+    "featured": true,
+    "stars": 1
+  },
+  {
     "repo": "synthetic-microdata-privacy",
     "title": "Safe to Share, Still True",
     "summary": "Explore how differential privacy affects survey estimates. Compare interval coverage, precision and disclosure risk across synthetic data methods.",
@@ -219,29 +242,6 @@
     "status": "Working paper",
     "featured": true,
     "stars": 0
-  },
-  {
-    "repo": "urban-analytics-suite",
-    "title": "Urban Analytics Suite",
-    "summary": "Forecast demand for water, waste and road services in a simulated city. Change daily capacity to see the chance of overload. Across 100 simulated cities, the planner’s forecasts were close to a benchmark that knows the true process.",
-    "category": "Research",
-    "language": "Python",
-    "topics": [
-      "Forecasting",
-      "Capacity Planning",
-      "Public Services",
-      "ARMA",
-      "Forecast Evaluation",
-      "Simulation"
-    ],
-    "websiteUrl": "",
-    "appUrl": "https://aderovick.github.io/urban-analytics-suite/",
-    "paperUrl": "https://aderovick.github.io/urban-analytics-suite/paper.html",
-    "repoUrl": "https://github.com/AderoVick/urban-analytics-suite",
-    "updatedAt": "2026-12-30T08:28:57Z",
-    "status": "Working paper",
-    "featured": true,
-    "stars": 1
   },
   {
     "repo": "city-insights-platform",
