@@ -4,7 +4,7 @@
     "title": "Urban Analytics Suite",
     "summary": "Forecast demand for water, waste and road services in a simulated city. Change daily capacity to see the chance of overload. Across 100 simulated cities, the planner’s forecasts were close to a benchmark that knows the true process.",
     "category": "Research",
-    "language": "Python",
+    "language": "HTML",
     "topics": [
       "Forecasting",
       "Capacity Planning",
