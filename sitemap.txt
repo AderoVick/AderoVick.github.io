@@ -33,6 +33,9 @@ https://aderovick.github.io/stem-arma-lab/paper.pdf
 https://aderovick.github.io/stem-arma-lab/brief.html
 https://aderovick.github.io/city-insights-platform/
 https://aderovick.github.io/urban-analytics-suite/
+https://aderovick.github.io/urban-analytics-suite/paper.html
+https://aderovick.github.io/urban-analytics-suite/paper.pdf
+https://aderovick.github.io/urban-analytics-suite/brief.html
 https://aderovick.github.io/victor-analytics-portfolio/
 https://aderovick.github.io/victor-analytics-portfolio/powerbi/
 https://aderovick.github.io/panel-linkage-uncertainty/

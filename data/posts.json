@@ -1,5 +1,14 @@
 [
   {
+    "id": "urban-capacity-study",
+    "title": "Why do teams fall behind even when forecasts are accurate?",
+    "excerpt": "In 100 simulated cities, teams exceeded capacity on 16.4% of days when they staffed every day for the busiest forecast. Adjusting capacity to each day’s upper 90% bound cut that share to 8.4% with slightly less total capacity.",
+    "date": "2026-12-30",
+    "category": "Research",
+    "url": "https://aderovick.github.io/urban-analytics-suite/paper.html",
+    "demoUrl": "urban-analytics-suite/"
+  },
+  {
     "id": "bitcoin-nasdaq-spillover",
     "title": "Does Bitcoin volatility lead the NASDAQ-100?",
     "excerpt": "I compared 2,992 daily returns and 620 weeks of volatility. The two markets moved together more closely after 2019, with little evidence that either consistently led the other.",

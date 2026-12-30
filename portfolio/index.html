@@ -35,7 +35,7 @@
   "url": "https://aderovick.github.io/portfolio/",
   "name": "Victor Odhiambo Adero — Statistician & Research Consultant",
   "isPartOf": {"@id":"https://aderovick.github.io/#website"},
-  "dateModified": "2026-12-27",
+  "dateModified": "2026-12-30",
   "mainEntity": {
     "@type": "Person",
     "@id": "https://aderovick.github.io/portfolio/#victor",
@@ -60,6 +60,26 @@
       "https://orcid.org/0009-0004-9707-9954"
     ],
     "subjectOf": [
+      {
+        "@type": "ScholarlyArticle",
+        "@id": "https://aderovick.github.io/urban-analytics-suite/paper.html#paper",
+        "headline": "Good forecasts, overloaded teams: a known-truth evaluation of the forecasts, one-week checks and capacity rules of a municipal service planner",
+        "author": {
+          "@type": "Person",
+          "@id": "https://aderovick.github.io/portfolio/#victor",
+          "name": "Victor Odhiambo Adero"
+        },
+        "datePublished": "2026-12-30",
+        "url": "https://aderovick.github.io/urban-analytics-suite/paper.html",
+        "encoding": {
+          "@type": "MediaObject",
+          "contentUrl": "https://aderovick.github.io/urban-analytics-suite/paper.pdf",
+          "encodingFormat": "application/pdf"
+        },
+        "isBasedOn": "https://github.com/AderoVick/urban-analytics-suite",
+        "creativeWorkStatus": "Working paper",
+        "license": "https://creativecommons.org/licenses/by/4.0/"
+      },
       {
         "@type": "ScholarlyArticle",
         "@id": "https://aderovick.github.io/bitcoin-nasdaq-spillover/#paper",
@@ -346,12 +366,12 @@
 <span class="peek" aria-hidden="true"><svg class="icon"><use href="#plus"/></svg></span></button>
 <a class="textlink" href="https://github.com/AderoVick/city-insights-platform">City Insights source code</a>
 </article>
-<article data-kinds="app">
+<article data-kinds="data app">
 <button class="project" type="button" data-project="suite" aria-haspopup="dialog">
 <span class="cover suite" aria-hidden="true"><svg viewBox="0 0 480 275" preserveAspectRatio="xMidYMid slice" id="layers"></svg></span>
-<span class="project-info"><span class="type">Data engineering</span><strong>Urban Analytics Suite</strong><span class="description">Connecting a Python analysis pipeline to an API and an interactive dashboard.</span></span>
+<span class="project-info"><span class="type">Forecasting &amp; capacity planning</span><strong>Urban Analytics Suite</strong><span class="description">Forecast service demand in a simulated city and see which days a team is likely to exceed capacity.</span></span>
 <span class="peek" aria-hidden="true"><svg class="icon"><use href="#plus"/></svg></span></button>
-<a class="textlink" href="https://github.com/AderoVick/urban-analytics-suite">Urban Analytics source code</a>
+<a class="textlink" href="../urban-analytics-suite/">Try the service planner</a>
 </article>
 </div>
 <article class="published" id="audit-retention-lab" data-kinds="data app" aria-labelledby="audit-title">
@@ -400,6 +420,14 @@
 <div class="bars" aria-live="polite" aria-atomic="true"></div>
 <p class="small">Mean success probability across synthetic rosters. Each strategy uses four reviews, except the baseline.</p>
 </div>
+</div>
+<div class="published" id="urban-capacity-paper">
+<div><p class="type">Working paper · 30 December 2026 · Municipal services</p>
+<h3>Good forecasts, overloaded teams: a known-truth evaluation of the forecasts, one-week checks and capacity rules of a municipal service planner</h3>
+<p class="small">Victor Odhiambo Adero · Independent researcher · <a class="textlink" href="https://github.com/AderoVick/urban-analytics-suite">Code and results on GitHub</a></p>
+<p>I compared nine ways to plan service capacity across 100 simulated cities. Setting capacity to the previous 28 days’ average left teams overloaded at least once in 98.6% of weeks. The planner shows how the risk varies by day.</p>
+<p class="small"><a class="textlink" href="../urban-analytics-suite/paper.html">Read the paper</a> · <a class="textlink" href="../urban-analytics-suite/paper.pdf">PDF</a> · <a class="textlink" href="../urban-analytics-suite/brief.html">Brief</a> · <a class="textlink" href="../research/#pub-urban">Citation and results</a></p></div>
+<a class="btn outline" href="../urban-analytics-suite/">Try the planner</a>
 </div>
 <div class="published" id="bitcoin-nasdaq-paper">
 <div><p class="type">Research preprint · 28 December 2026 · Financial time series</p>

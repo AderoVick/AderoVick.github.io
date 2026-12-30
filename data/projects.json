@@ -223,7 +223,7 @@
   {
     "repo": "urban-analytics-suite",
     "title": "Urban Analytics Suite",
-    "summary": "A municipal service capacity planner that forecasts next week's requests by area and service. A known-truth study on synthetic cities shows that its forecasts are close to the best possible, that a one-week check is weak evidence, and that capacity set from point forecasts overloads teams in most weeks; the planner now shows each day's chance of overload.",
+    "summary": "Forecast demand for water, waste and road services in a simulated city. Change daily capacity to see the chance of overload. Across 100 simulated cities, the planner’s forecasts were close to a benchmark that knows the true process.",
     "category": "Research",
     "language": "Python",
     "topics": [
@@ -232,14 +232,13 @@
       "Public Services",
       "ARMA",
       "Forecast Evaluation",
-      "Simulation",
-      "Python"
+      "Simulation"
     ],
-    "websiteUrl": "https://aderovick.github.io/urban-analytics-suite/",
+    "websiteUrl": "",
     "appUrl": "https://aderovick.github.io/urban-analytics-suite/",
     "paperUrl": "https://aderovick.github.io/urban-analytics-suite/paper.html",
     "repoUrl": "https://github.com/AderoVick/urban-analytics-suite",
-    "updatedAt": "2026-12-27T21:29:39Z",
+    "updatedAt": "2026-12-30T08:28:57Z",
     "status": "Working paper",
     "featured": true,
     "stars": 1

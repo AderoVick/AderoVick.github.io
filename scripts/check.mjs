@@ -40,6 +40,12 @@ if (counts.some(count => count !== projects.length)
     || (directory.match(/<article class="project-card">/g) || []).length !== projects.length) {
   throw new Error('Project count or static catalogue is stale. Run python scripts/prerender.py.');
 }
+// A project can gain a paper without changing the size of the catalogue.
+for (const project of projects.filter(item => item.paperUrl)) {
+  if (!directory.includes('href="' + project.paperUrl + '"')) {
+    throw new Error('Missing paper link for ' + project.title + '. Run python scripts/prerender.py.');
+  }
+}
 for (const app of apps) {
   if (!fs.existsSync(path.join(root,app.appUrl,'index.html')) || !home.includes(`href="${app.appUrl}"`)
       || !directory.includes(`href="../${app.appUrl}"`)) {

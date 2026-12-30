@@ -60,11 +60,11 @@ const projects={
   tools:'Python · Random forest · FastAPI · Streamlit'
  },
  suite:{
-  title:'Urban Analytics Suite',repo:'urban-analytics-suite',
-  question:'How can a dashboard and a data service use the same time-series calculations?',
-  method:'The suite separates reusable Python analysis functions from a FastAPI service and a Streamlit dashboard. The service handles requests while the dashboard gives users a way to explore the results.',
-  value:'Keeping the analysis in reusable functions makes it easier to check calculations and update the interface without maintaining two versions of the same logic.',
-  tools:'Python · FastAPI · Streamlit'
+  title:'Urban Analytics Suite',repo:'urban-analytics-suite',link:'../urban-analytics-suite/',
+  question:'How much work can a service team expect next week, and when might it fall behind?',
+  method:'Choose an area and a service in a simulated city. Compare a weekday forecast with last week’s demand, adjust daily capacity and check the chance of overload for each day.',
+  value:'A team can meet average demand and still fall behind on its busiest days. The planner shows where extra capacity might help and lets you export the seven-day plan.',
+  tools:'Forecasting · Python · Simulation'
  }
 };
 const dialog=one('#detail');
