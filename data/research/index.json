@@ -1,6 +1,8 @@
 {
   "pub-urban": {
     "file": "urban-capacity.csv",
+    "doi": "10.5281/zenodo.25786007",
+    "zenodo": "https://zenodo.org/records/25786007",
     "label": "Overload under nine municipal service capacity rules",
     "source": "https://github.com/AderoVick/urban-analytics-suite/blob/main/results/summary_capacity.csv",
     "reproduce": "https://github.com/AderoVick/urban-analytics-suite/blob/main/README.md#reproduce-the-study",
