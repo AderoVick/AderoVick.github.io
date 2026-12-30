@@ -83,11 +83,14 @@
   },
   "urban-analytics-suite": {
     "title": "Urban Analytics Suite",
-    "category": "Full-stack Analytics",
+    "category": "Research",
     "websiteUrl": "https://aderovick.github.io/urban-analytics-suite/",
-    "appUrl": "",
+    "appUrl": "https://aderovick.github.io/urban-analytics-suite/",
+    "paperUrl": "https://aderovick.github.io/urban-analytics-suite/paper.html",
     "featured": true,
-    "status": "Live"
+    "status": "Working paper",
+    "summary": "A municipal service capacity planner that forecasts next week's requests by area and service. A known-truth study on synthetic cities shows that its forecasts are close to the best possible, that a one-week check is weak evidence, and that capacity set from point forecasts overloads teams in most weeks; the planner now shows each day's chance of overload.",
+    "topics": ["Forecasting", "Capacity Planning", "Public Services", "ARMA", "Forecast Evaluation", "Simulation", "Python"]
   },
   "victor-analytics-portfolio": {
     "title": "Analytics Portfolio",
