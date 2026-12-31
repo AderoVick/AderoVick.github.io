@@ -310,7 +310,7 @@
     "title": "Retail Revenue Report",
     "summary": "Did a November promotion bring in enough extra sales to cover the discount? Explore 8,760 simulated sales lines, change the discount cap and see how a drop in units sold would affect net revenue.",
     "category": "Research",
-    "language": "Python",
+    "language": "HTML",
     "topics": [
       "Retail Analytics",
       "Price Promotions",
