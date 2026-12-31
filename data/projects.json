@@ -1,28 +1,5 @@
 [
   {
-    "repo": "urban-analytics-suite",
-    "title": "Urban Analytics Suite",
-    "summary": "Forecast demand for water, waste and road services in a simulated city. Change daily capacity to see the chance of overload. Across 100 simulated cities, the planner’s forecasts were close to a benchmark that knows the true process.",
-    "category": "Research",
-    "language": "HTML",
-    "topics": [
-      "Forecasting",
-      "Capacity Planning",
-      "Public Services",
-      "ARMA",
-      "Forecast Evaluation",
-      "Simulation"
-    ],
-    "websiteUrl": "",
-    "appUrl": "https://aderovick.github.io/urban-analytics-suite/",
-    "paperUrl": "https://aderovick.github.io/urban-analytics-suite/paper.html",
-    "repoUrl": "https://github.com/AderoVick/urban-analytics-suite",
-    "updatedAt": "2026-12-30T09:20:41Z",
-    "status": "Working paper",
-    "featured": true,
-    "stars": 1
-  },
-  {
     "repo": "synthetic-microdata-privacy",
     "title": "Safe to Share, Still True",
     "summary": "Explore how differential privacy affects survey estimates. Compare interval coverage, precision and disclosure risk across synthetic data methods.",
@@ -39,7 +16,7 @@
     "websiteUrl": "https://aderovick.github.io/synthetic-microdata-privacy/",
     "appUrl": "https://aderovick.github.io/synthetic-microdata-privacy/#demo",
     "repoUrl": "https://github.com/AderoVick/synthetic-microdata-privacy",
-    "updatedAt": "2026-12-28T01:42:26Z",
+    "updatedAt": "2026-12-31T20:42:04Z",
     "status": "Working paper",
     "featured": true,
     "stars": 0
@@ -61,7 +38,7 @@
     "websiteUrl": "https://aderovick.github.io/mule-network-detection/",
     "appUrl": "https://aderovick.github.io/mule-network-detection/#followup",
     "repoUrl": "https://github.com/AderoVick/mule-network-detection",
-    "updatedAt": "2026-12-28T01:42:18Z",
+    "updatedAt": "2026-12-31T20:42:04Z",
     "status": "Working paper",
     "featured": true,
     "stars": 0
@@ -83,7 +60,51 @@
     "websiteUrl": "https://aderovick.github.io/target-trial-emulation/",
     "appUrl": "https://aderovick.github.io/target-trial-emulation/#demo",
     "repoUrl": "https://github.com/AderoVick/target-trial-emulation",
-    "updatedAt": "2026-12-27T21:30:09Z",
+    "updatedAt": "2026-12-31T20:38:14Z",
+    "status": "Working paper",
+    "featured": true,
+    "stars": 0
+  },
+  {
+    "repo": "index-insurance-basis-risk",
+    "title": "Paying When It Hurts",
+    "summary": "Reducing basis risk in agricultural index insurance: a hierarchical Bayesian model that fuses weather-station, satellite rainfall, water-stress and greenness signals with crop cuts, plus audits farmers can trigger, compared with classic index contracts on a simulated region where every farm's loss is known.",
+    "category": "Research",
+    "language": "Python",
+    "topics": [
+      "Index Insurance",
+      "Climate Risk",
+      "Bayesian Inference",
+      "Remote Sensing",
+      "Survey Sampling",
+      "Python"
+    ],
+    "websiteUrl": "https://aderovick.github.io/index-insurance-basis-risk/",
+    "appUrl": "https://aderovick.github.io/index-insurance-basis-risk/#demo",
+    "repoUrl": "https://github.com/AderoVick/index-insurance-basis-risk",
+    "updatedAt": "2026-12-31T20:38:07Z",
+    "status": "Working paper",
+    "featured": true,
+    "stars": 0
+  },
+  {
+    "repo": "reasoning-reliability",
+    "title": "Right Answer, Wrong Reasoning",
+    "summary": "How often do AI models reach correct answers through invalid reasoning? An exact step checker, imperfect verifiers and a small two-phase expert audit that estimates the share without bias.",
+    "category": "Research",
+    "language": "Python",
+    "topics": [
+      "AI Evaluation",
+      "Reasoning Reliability",
+      "Latent Class Models",
+      "Survey Sampling",
+      "Python",
+      "Research"
+    ],
+    "websiteUrl": "https://aderovick.github.io/reasoning-reliability/",
+    "appUrl": "https://aderovick.github.io/reasoning-reliability/#demo",
+    "repoUrl": "https://github.com/AderoVick/reasoning-reliability",
+    "updatedAt": "2026-12-31T20:38:07Z",
     "status": "Working paper",
     "featured": true,
     "stars": 0
@@ -105,10 +126,55 @@
     "websiteUrl": "https://aderovick.github.io/small-area-nowcasting/",
     "appUrl": "https://aderovick.github.io/small-area-nowcasting/#demo",
     "repoUrl": "https://github.com/AderoVick/small-area-nowcasting",
-    "updatedAt": "2026-12-27T21:30:03Z",
+    "updatedAt": "2026-12-31T20:37:59Z",
     "status": "Working paper",
     "featured": true,
     "stars": 0
+  },
+  {
+    "repo": "panel-linkage-uncertainty",
+    "title": "Record-Linkage Ambiguity in Panel Surveys",
+    "summary": "Exact counting of optimal record links across survey waves and a joint Bayesian model that removes linkage bias from labour-force gross flows.",
+    "category": "Research",
+    "language": "Python",
+    "topics": [
+      "Record Linkage",
+      "Survey Statistics",
+      "Bayesian Inference",
+      "Monte Carlo",
+      "Python",
+      "Research"
+    ],
+    "websiteUrl": "https://aderovick.github.io/panel-linkage-uncertainty/",
+    "appUrl": "https://aderovick.github.io/panel-linkage-uncertainty/#demo",
+    "repoUrl": "https://github.com/AderoVick/panel-linkage-uncertainty",
+    "updatedAt": "2026-12-31T20:37:59Z",
+    "status": "Working paper",
+    "featured": true,
+    "stars": 0
+  },
+  {
+    "repo": "urban-analytics-suite",
+    "title": "Urban Analytics Suite",
+    "summary": "Forecast demand for water, waste and road services in a simulated city. Change daily capacity to see the chance of overload. Across 100 simulated cities, the planner’s forecasts were close to a benchmark that knows the true process.",
+    "category": "Research",
+    "language": "HTML",
+    "topics": [
+      "Forecasting",
+      "Capacity Planning",
+      "Public Services",
+      "ARMA",
+      "Forecast Evaluation",
+      "Simulation"
+    ],
+    "websiteUrl": "",
+    "appUrl": "https://aderovick.github.io/urban-analytics-suite/",
+    "paperUrl": "https://aderovick.github.io/urban-analytics-suite/paper.html",
+    "repoUrl": "https://github.com/AderoVick/urban-analytics-suite",
+    "updatedAt": "2026-12-30T09:20:41Z",
+    "status": "Working paper",
+    "featured": true,
+    "stars": 1
   },
   {
     "repo": "stem-arma-lab",
@@ -134,50 +200,6 @@
     "stars": 2
   },
   {
-    "repo": "reasoning-reliability",
-    "title": "Right Answer, Wrong Reasoning",
-    "summary": "How often do AI models reach correct answers through invalid reasoning? An exact step checker, imperfect verifiers and a small two-phase expert audit that estimates the share without bias.",
-    "category": "Research",
-    "language": "Python",
-    "topics": [
-      "AI Evaluation",
-      "Reasoning Reliability",
-      "Latent Class Models",
-      "Survey Sampling",
-      "Python",
-      "Research"
-    ],
-    "websiteUrl": "https://aderovick.github.io/reasoning-reliability/",
-    "appUrl": "https://aderovick.github.io/reasoning-reliability/#demo",
-    "repoUrl": "https://github.com/AderoVick/reasoning-reliability",
-    "updatedAt": "2026-12-27T21:29:58Z",
-    "status": "Working paper",
-    "featured": true,
-    "stars": 0
-  },
-  {
-    "repo": "panel-linkage-uncertainty",
-    "title": "Record-Linkage Ambiguity in Panel Surveys",
-    "summary": "Exact counting of optimal record links across survey waves and a joint Bayesian model that removes linkage bias from labour-force gross flows.",
-    "category": "Research",
-    "language": "Python",
-    "topics": [
-      "Record Linkage",
-      "Survey Statistics",
-      "Bayesian Inference",
-      "Monte Carlo",
-      "Python",
-      "Research"
-    ],
-    "websiteUrl": "https://aderovick.github.io/panel-linkage-uncertainty/",
-    "appUrl": "https://aderovick.github.io/panel-linkage-uncertainty/#demo",
-    "repoUrl": "https://github.com/AderoVick/panel-linkage-uncertainty",
-    "updatedAt": "2026-12-27T21:29:58Z",
-    "status": "Working paper",
-    "featured": true,
-    "stars": 0
-  },
-  {
     "repo": "beyond-accuracy",
     "title": "Beyond accuracy",
     "summary": "Does rewording a problem affect a model’s chance of getting it right? Explore a 7,000-prompt benchmark, separate wording sensitivity from sampling noise and check how well confidence matches accuracy in your browser.",
@@ -194,28 +216,6 @@
     "websiteUrl": "https://aderovick.github.io/beyond-accuracy/",
     "appUrl": "https://aderovick.github.io/beyond-accuracy/#demo",
     "repoUrl": "https://github.com/AderoVick/beyond-accuracy",
-    "updatedAt": "2026-12-27T21:29:49Z",
-    "status": "Working paper",
-    "featured": true,
-    "stars": 0
-  },
-  {
-    "repo": "index-insurance-basis-risk",
-    "title": "Paying When It Hurts",
-    "summary": "Reducing basis risk in agricultural index insurance: a hierarchical Bayesian model that fuses weather-station, satellite rainfall, water-stress and greenness signals with crop cuts, plus audits farmers can trigger, compared with classic index contracts on a simulated region where every farm's loss is known.",
-    "category": "Research",
-    "language": "Python",
-    "topics": [
-      "Index Insurance",
-      "Climate Risk",
-      "Bayesian Inference",
-      "Remote Sensing",
-      "Survey Sampling",
-      "Python"
-    ],
-    "websiteUrl": "https://aderovick.github.io/index-insurance-basis-risk/",
-    "appUrl": "https://aderovick.github.io/index-insurance-basis-risk/#demo",
-    "repoUrl": "https://github.com/AderoVick/index-insurance-basis-risk",
     "updatedAt": "2026-12-27T21:29:49Z",
     "status": "Working paper",
     "featured": true,
@@ -306,6 +306,29 @@
     "stars": 1
   },
   {
+    "repo": "bitcoin-nasdaq-spillover",
+    "title": "Connected but not leading",
+    "summary": "Explore Bitcoin and NASDAQ-100 volatility across four periods from 2015 to 2026. Preprint DOI 10.5281/zenodo.25709029",
+    "category": "Research",
+    "language": "Python",
+    "topics": [
+      "Bitcoin",
+      "NASDAQ-100",
+      "Volatility spillovers",
+      "DCC-GARCH",
+      "Python",
+      "Research"
+    ],
+    "websiteUrl": "",
+    "appUrl": "https://aderovick.github.io/bitcoin-nasdaq-spillover/",
+    "paperUrl": "https://aderovick.github.io/bitcoin-nasdaq-spillover/manuscript.pdf",
+    "repoUrl": "https://github.com/AderoVick/bitcoin-nasdaq-spillover",
+    "updatedAt": "2026-12-31T20:37:59Z",
+    "status": "Preprint",
+    "featured": false,
+    "stars": 0
+  },
+  {
     "repo": "survey-data-check",
     "title": "Survey Data Check",
     "summary": "Check your survey for duplicates, missing values and unusually quick interviews in your browser. A study of 57,000 simulated surveys tested how often the tool flags fabricated interviews and mistakes regional differences for interviewer effects.",
@@ -323,7 +346,7 @@
     "appUrl": "https://aderovick.github.io/survey-data-check/?sample",
     "paperUrl": "https://aderovick.github.io/survey-data-check/paper.html",
     "repoUrl": "https://github.com/AderoVick/survey-data-check",
-    "updatedAt": "2026-12-31T18:19:36Z",
+    "updatedAt": "2026-12-31T20:07:53Z",
     "status": "Working paper",
     "featured": false,
     "stars": 0
@@ -350,29 +373,6 @@
     "status": "Working paper",
     "featured": false,
     "stars": 2
-  },
-  {
-    "repo": "bitcoin-nasdaq-spillover",
-    "title": "Connected but not leading",
-    "summary": "Explore Bitcoin and NASDAQ-100 volatility across four periods from 2015 to 2026. Preprint DOI 10.5281/zenodo.25709029",
-    "category": "Research",
-    "language": "Python",
-    "topics": [
-      "Bitcoin",
-      "NASDAQ-100",
-      "Volatility spillovers",
-      "DCC-GARCH",
-      "Python",
-      "Research"
-    ],
-    "websiteUrl": "",
-    "appUrl": "https://aderovick.github.io/bitcoin-nasdaq-spillover/",
-    "paperUrl": "https://aderovick.github.io/bitcoin-nasdaq-spillover/manuscript.pdf",
-    "repoUrl": "https://github.com/AderoVick/bitcoin-nasdaq-spillover",
-    "updatedAt": "2026-12-28T07:33:57Z",
-    "status": "Preprint",
-    "featured": false,
-    "stars": 0
   },
   {
     "repo": "audit-reserve-paper",
