@@ -93,7 +93,17 @@ function refresh(){
  const v=rates[a][k][i];row.querySelector('b').textContent=v.toFixed(2)+'%';row.querySelector('.bar span').style.width=v+'%';
  });
 }
-all('.toggle button').forEach(b=>b.onclick=()=>{select(b);refresh()});refresh();
+for(const b of all('.choices .toggle button'))b.onclick=()=>{select(b);refresh()};refresh();
+// The retail report rounds each of the 84 capped lines to cents. Values match retail-discount.csv.
+const discountPreview=one('#discount-preview');
+if(discountPreview){
+ for(const button of discountPreview.querySelectorAll('[data-change]'))button.onclick=()=>{
+  select(button);
+  one('#discount-loss').textContent=button.textContent;
+  one('#discount-change').textContent=button.dataset.change;
+ };
+ discountPreview.querySelector('fieldset').hidden=false;
+}
 let copyTimer;
 one('#copy').onclick=async()=>{
  const email=one('.mailrow a');

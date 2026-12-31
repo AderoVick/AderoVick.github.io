@@ -34,6 +34,8 @@ const projects = [
   'urban-analytics-suite/', 'urban-analytics-suite/paper.html',
   'urban-analytics-suite/paper.pdf', 'urban-analytics-suite/brief.html',
   'victor-analytics-portfolio/', 'victor-analytics-portfolio/powerbi/',
+  'victor-analytics-portfolio/paper.html', 'victor-analytics-portfolio/paper.pdf',
+  'victor-analytics-portfolio/brief.html',
   'panel-linkage-uncertainty/', 'panel-linkage-uncertainty/paper.html',
   'panel-linkage-uncertainty/paper.pdf',
   'reasoning-reliability/', 'reasoning-reliability/paper.html', 'reasoning-reliability/paper.pdf',

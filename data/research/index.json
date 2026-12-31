@@ -1,4 +1,13 @@
 {
+  "pub-discount": {
+    "file": "retail-discount.csv",
+    "doi": "10.5281/zenodo.25828670",
+    "zenodo": "https://zenodo.org/records/25828670",
+    "label": "Net revenue under a November promotion and a 5% discount cap",
+    "source": "https://github.com/AderoVick/victor-analytics-portfolio/blob/main/results/ledger.json",
+    "reproduce": "https://github.com/AderoVick/victor-analytics-portfolio/blob/main/README.md#reproduce-the-study",
+    "description": "The first two rows compare the November promotion with routine discounts. The next four compare a 5% cap with the original promotion under different assumptions about units lost. Positive values mean higher net revenue in the scenario than in its baseline. All amounts are in simulated currency units."
+  },
   "pub-urban": {
     "file": "urban-capacity.csv",
     "doi": "10.5281/zenodo.25786007",

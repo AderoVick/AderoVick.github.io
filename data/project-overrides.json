@@ -93,12 +93,15 @@
     "topics": ["Forecasting", "Capacity Planning", "Public Services", "ARMA", "Forecast Evaluation", "Simulation"]
   },
   "victor-analytics-portfolio": {
-    "title": "Analytics Portfolio",
-    "category": "Data Portfolio",
-    "websiteUrl": "https://aderovick.github.io/victor-analytics-portfolio/",
-    "appUrl": "",
+    "title": "Retail Revenue Report",
+    "category": "Research",
+    "websiteUrl": "",
+    "appUrl": "https://aderovick.github.io/victor-analytics-portfolio/",
+    "paperUrl": "https://aderovick.github.io/victor-analytics-portfolio/paper.html",
     "featured": false,
-    "status": "Live"
+    "status": "Working paper",
+    "summary": "Did a November promotion bring in enough extra sales to cover the discount? Explore 8,760 simulated sales lines, change the discount cap and see how a drop in units sold would affect net revenue.",
+    "topics": ["Retail Analytics", "Price Promotions", "Causal Inference", "Difference in Differences", "Revenue Reporting", "Simulation"]
   },
   "synthetic-microdata-privacy": {
     "title": "Safe to Share, Still True",

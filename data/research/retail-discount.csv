@@ -1,0 +1,7 @@
+comparison,scenario,baseline,volume_assumption,unit_loss_percent,net_revenue_change_cu
+promotion_effect,November promotion,Routine discounts,Paired simulated sales,,462.55
+promotion_effect,November promotion,Routine discounts,Fixed at promoted volume,,-843.22
+discount_cap,5 percent cap,November promotion,Assumed loss on capped lines,0,549.50
+discount_cap,5 percent cap,November promotion,Assumed loss on capped lines,5,201.49
+discount_cap,5 percent cap,November promotion,Assumed loss on capped lines,8,-7.43
+discount_cap,5 percent cap,November promotion,Assumed loss on capped lines,10,-146.59

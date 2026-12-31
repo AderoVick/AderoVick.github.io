@@ -62,6 +62,28 @@
     "subjectOf": [
       {
         "@type": "ScholarlyArticle",
+        "@id": "https://aderovick.github.io/victor-analytics-portfolio/paper.html#paper",
+        "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.5281/zenodo.25828670"},
+        "sameAs": "https://zenodo.org/records/25828670",
+        "headline": "Did the discount pay? A known-truth test of a retail report's discount scenario and of promotion estimates from its own sales ledger",
+        "author": {
+          "@type": "Person",
+          "@id": "https://aderovick.github.io/portfolio/#victor",
+          "name": "Victor Odhiambo Adero"
+        },
+        "datePublished": "2026-12-31",
+        "url": "https://aderovick.github.io/victor-analytics-portfolio/paper.html",
+        "encoding": {
+          "@type": "MediaObject",
+          "contentUrl": "https://aderovick.github.io/victor-analytics-portfolio/paper.pdf",
+          "encodingFormat": "application/pdf"
+        },
+        "isBasedOn": "https://github.com/AderoVick/victor-analytics-portfolio",
+        "creativeWorkStatus": "Working paper",
+        "license": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "@type": "ScholarlyArticle",
         "@id": "https://aderovick.github.io/urban-analytics-suite/paper.html#paper",
         "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.5281/zenodo.25786007"},
         "sameAs": "https://zenodo.org/records/25786007",
@@ -264,7 +286,7 @@
 <link rel="preload" as="font" type="font/woff2" href="fonts/inter.woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v=0572dfd">
 <script src="graphics.js" defer></script>
-<script src="app.js" defer></script>
+<script src="app.js?v=discount-1" defer></script>
 <link rel="stylesheet" href="../assets/brand/pages.css?v=1">
 </head>
 <body id="top">
@@ -376,6 +398,22 @@
 <a class="textlink" href="../urban-analytics-suite/">Try the service planner</a>
 </article>
 </div>
+<article class="published" id="retail-discount" data-kinds="data app" aria-labelledby="retail-title">
+<div><p class="type">Retail analytics · Interactive report</p>
+<h3 id="retail-title">Would a smaller discount bring in more revenue?</h3>
+<p>Imagine cutting a November discount from 12.5% to 5%. Each sale now brings in more money, but how many sales might you lose?</p>
+<p>Explore 8,760 simulated sales lines. The cap affects 84 of them. Net revenue starts to fall when those lines lose about 7.9% of their units.</p>
+<div class="actions"><a class="btn primary" href="../victor-analytics-portfolio/">Open the retail report</a>
+<a class="textlink" href="#retail-discount-paper">See the study</a>
+<a class="textlink" href="../victor-analytics-portfolio/powerbi/">Power BI guide</a></div></div>
+<figure class="audit-comparison" id="discount-preview">
+<figcaption>5% cap vs original promotion</figcaption>
+<fieldset hidden><legend>Assumed drop in units sold on capped lines</legend>
+<div class="toggle"><button type="button" data-change="+549.50" aria-pressed="true">0%</button><button type="button" data-change="+201.49" aria-pressed="false">5%</button><button type="button" data-change="−7.43" aria-pressed="false">8%</button><button type="button" data-change="−146.59" aria-pressed="false">10%</button></div></fieldset>
+<p aria-live="polite" aria-atomic="true">Net revenue change with <span id="discount-loss">0%</span> fewer units<br><strong id="discount-change">+549.50</strong> currency units</p>
+<a class="textlink" href="../data/research/retail-discount.csv" download>Download comparisons (CSV)</a>
+</figure>
+</article>
 <article class="published" id="audit-retention-lab" data-kinds="data app" aria-labelledby="audit-title">
 <div><p class="type">Decision analytics · Interactive experiment</p>
 <h3 id="audit-title">Audit Reserve</h3>
@@ -422,6 +460,14 @@
 <div class="bars" aria-live="polite" aria-atomic="true"></div>
 <p class="small">Mean success probability across synthetic rosters. Each strategy uses four reviews, except the baseline.</p>
 </div>
+</div>
+<div class="published" id="retail-discount-paper">
+<div><p class="type">Working paper · 31 December 2026 · Retail analytics</p>
+<h3>Did the discount pay? A known-truth test of a retail report's discount scenario and of promotion estimates from its own sales ledger</h3>
+<p class="small">Victor Odhiambo Adero · Independent researcher · <a class="textlink" href="https://doi.org/10.5281/zenodo.25828670" rel="noopener">DOI 10.5281/zenodo.25828670</a> · <a class="textlink" href="https://zenodo.org/records/25828670" rel="noopener">View on Zenodo</a> · <a class="textlink" href="https://github.com/AderoVick/victor-analytics-portfolio">Code and results on GitHub</a></p>
+<p>I compared a simulated November promotion with the same week under routine discounts. Holding the number of units fixed suggested a loss of 843.22 currency units. Once I counted the extra units sold, the promotion added 462.55 in net revenue. I then tested four ways to estimate the effect from sales records.</p>
+<p class="small"><a class="textlink" href="../victor-analytics-portfolio/paper.html">Read the paper</a> · <a class="textlink" href="../victor-analytics-portfolio/paper.pdf">PDF</a> · <a class="textlink" href="../victor-analytics-portfolio/brief.html">Brief</a> · <a class="textlink" href="../research/#pub-discount">Citation and results</a></p></div>
+<a class="btn outline" href="../victor-analytics-portfolio/">Try the report</a>
 </div>
 <div class="published" id="urban-capacity-paper">
 <div><p class="type">Working paper · 30 December 2026 · Municipal services</p>
