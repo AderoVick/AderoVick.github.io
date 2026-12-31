@@ -306,6 +306,29 @@
     "stars": 1
   },
   {
+    "repo": "victor-analytics-portfolio",
+    "title": "Retail Revenue Report",
+    "summary": "Did a November promotion bring in enough extra sales to cover the discount? Explore 8,760 simulated sales lines, change the discount cap and see how a drop in units sold would affect net revenue.",
+    "category": "Research",
+    "language": "Python",
+    "topics": [
+      "Retail Analytics",
+      "Price Promotions",
+      "Causal Inference",
+      "Difference in Differences",
+      "Revenue Reporting",
+      "Simulation"
+    ],
+    "websiteUrl": "",
+    "appUrl": "https://aderovick.github.io/victor-analytics-portfolio/",
+    "paperUrl": "https://aderovick.github.io/victor-analytics-portfolio/paper.html",
+    "repoUrl": "https://github.com/AderoVick/victor-analytics-portfolio",
+    "updatedAt": "2026-12-31T09:47:51Z",
+    "status": "Working paper",
+    "featured": false,
+    "stars": 2
+  },
+  {
     "repo": "bitcoin-nasdaq-spillover",
     "title": "Connected but not leading",
     "summary": "Explore Bitcoin and NASDAQ-100 volatility across four periods from 2015 to 2026. Preprint DOI 10.5281/zenodo.25709029",
@@ -349,29 +372,6 @@
     "status": "Working paper",
     "featured": false,
     "stars": 0
-  },
-  {
-    "repo": "victor-analytics-portfolio",
-    "title": "Retail Revenue Report",
-    "summary": "Did a November promotion bring in enough extra sales to cover the discount? Explore 8,760 simulated sales lines, change the discount cap and see how a drop in units sold would affect net revenue.",
-    "category": "Research",
-    "language": "Python",
-    "topics": [
-      "Retail Analytics",
-      "Price Promotions",
-      "Causal Inference",
-      "Difference in Differences",
-      "Revenue Reporting",
-      "Simulation"
-    ],
-    "websiteUrl": "",
-    "appUrl": "https://aderovick.github.io/victor-analytics-portfolio/",
-    "paperUrl": "https://aderovick.github.io/victor-analytics-portfolio/paper.html",
-    "repoUrl": "https://github.com/AderoVick/victor-analytics-portfolio",
-    "updatedAt": "2026-12-27T21:29:39Z",
-    "status": "Working paper",
-    "featured": false,
-    "stars": 2
   },
   {
     "repo": "survey-data-check",
