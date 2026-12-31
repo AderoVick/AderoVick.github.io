@@ -156,12 +156,12 @@
   "survey-data-check": {
     "title": "Survey Data Check",
     "category": "Research",
-    "websiteUrl": "",
-    "appUrl": "https://aderovick.github.io/survey-data-check/",
+    "websiteUrl": "https://aderovick.github.io/survey-data-check/",
+    "appUrl": "https://aderovick.github.io/survey-data-check/?sample",
     "paperUrl": "https://aderovick.github.io/survey-data-check/paper.html",
     "featured": false,
     "status": "Working paper",
-    "summary": "Check a survey export in your browser: duplicates, missing-value codes, rushed interviews, straightlining, GPS and interviewer effects, with the rows behind each finding. A known-truth study of 57,000 simulated surveys showed that the first interviewer rules missed most interviewers who made up a quarter of their interviews and mistook regional differences for interviewer effects, so the rules were revised.",
+    "summary": "Check your survey for duplicates, missing values and unusually quick interviews in your browser. A study of 57,000 simulated surveys tested how often the tool flags fabricated interviews and mistakes regional differences for interviewer effects.",
     "topics": ["Survey Methods", "Data Quality", "Interviewer Falsification", "Interviewer Effects", "Multiple Testing", "Simulation"]
   }
 }

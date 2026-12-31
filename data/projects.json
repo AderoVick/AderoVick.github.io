@@ -376,7 +376,7 @@
   {
     "repo": "survey-data-check",
     "title": "Survey Data Check",
-    "summary": "Check a survey export in your browser: duplicates, missing-value codes, rushed interviews, straightlining, GPS and interviewer effects, with the rows behind each finding. A known-truth study of 57,000 simulated surveys showed that the first interviewer rules missed most interviewers who made up a quarter of their interviews and mistook regional differences for interviewer effects, so the rules were revised.",
+    "summary": "Check your survey for duplicates, missing values and unusually quick interviews in your browser. A study of 57,000 simulated surveys tested how often the tool flags fabricated interviews and mistakes regional differences for interviewer effects.",
     "category": "Research",
     "language": "Python",
     "topics": [
@@ -387,11 +387,11 @@
       "Multiple Testing",
       "Simulation"
     ],
-    "websiteUrl": "",
-    "appUrl": "https://aderovick.github.io/survey-data-check/",
+    "websiteUrl": "https://aderovick.github.io/survey-data-check/",
+    "appUrl": "https://aderovick.github.io/survey-data-check/?sample",
     "paperUrl": "https://aderovick.github.io/survey-data-check/paper.html",
     "repoUrl": "https://github.com/AderoVick/survey-data-check",
-    "updatedAt": "2026-12-27T21:29:30Z",
+    "updatedAt": "2026-12-31T18:07:02Z",
     "status": "Working paper",
     "featured": false,
     "stars": 0

@@ -1,5 +1,14 @@
 [
   {
+    "id": "survey-interviewer-study",
+    "title": "How often do survey checks catch made-up interviews?",
+    "excerpt": "One interviewer made up 10 out of 40 interviews. In 400 simulations of a 12-person team, the revised checks flagged that interviewer 96% of the time, up from 29%. What happened when everyone was honest?",
+    "date": "2026-12-31",
+    "category": "Research",
+    "url": "https://aderovick.github.io/survey-data-check/paper.html",
+    "demoUrl": "survey-data-check/?sample"
+  },
+  {
     "id": "retail-discount-study",
     "title": "Did the discount pay?",
     "excerpt": "A simulated November promotion raised net revenue by 462.55 currency units. Holding sales volume fixed made it look like a loss of 843.22. Try a 5% discount cap and see how many sales you can afford to lose.",

@@ -23,6 +23,9 @@ https://aderovick.github.io/resume-builder/
 https://aderovick.github.io/bitcoin-nasdaq-spillover/
 https://aderovick.github.io/bitcoin-nasdaq-spillover/manuscript.pdf
 https://aderovick.github.io/survey-data-check/
+https://aderovick.github.io/survey-data-check/paper.html
+https://aderovick.github.io/survey-data-check/paper.pdf
+https://aderovick.github.io/survey-data-check/brief.html
 https://aderovick.github.io/audit-retention-lab/
 https://aderovick.github.io/audit-reserve-paper/
 https://aderovick.github.io/audit-reserve-paper/paper.html

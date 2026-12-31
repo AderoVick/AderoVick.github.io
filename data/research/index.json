@@ -1,4 +1,11 @@
 {
+  "pub-interviewers": {
+    "file": "survey-interviewers.csv",
+    "label": "Interviewer flags in 48,000 simulated surveys",
+    "source": "https://github.com/AderoVick/survey-data-check/blob/main/results/summary_a.csv",
+    "reproduce": "https://github.com/AderoVick/survey-data-check/blob/main/README.md#reproduce-the-study",
+    "description": "Each row summarises 400 simulated surveys. To reproduce the chart, select k = 12, m = 40, varied = True and share = 0.25. Multiply caught by 100 for each rule. For false alarms, set share to 0 and compare survey_any."
+  },
   "pub-discount": {
     "file": "retail-discount.csv",
     "doi": "10.5281/zenodo.25828670",
