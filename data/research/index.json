@@ -37,6 +37,8 @@
   },
   "pub-textpulse": {
     "file": "textpulse.csv",
+    "doi": "10.5281/zenodo.25690395",
+    "zenodo": "https://zenodo.org/records/25690395",
     "label": "Topic forecast errors and interval coverage",
     "source": "https://github.com/AderoVick/stem-arma-lab/blob/main/results/summary_main.csv",
     "reproduce": "https://github.com/AderoVick/stem-arma-lab/blob/main/README.md#reproduce-the-study",
@@ -44,6 +46,8 @@
   },
   "pub-reserve": {
     "file": "reserve.csv",
+    "doi": "10.5281/zenodo.25656701",
+    "zenodo": "https://zenodo.org/records/25656701",
     "label": "Archive plans by swap probability",
     "source": "https://github.com/AderoVick/audit-reserve-paper/blob/main/results/e1_example_q.csv",
     "reproduce": "https://github.com/AderoVick/audit-reserve-paper/blob/main/README.md#reproduce",
@@ -51,6 +55,8 @@
   },
   "pub-flip": {
     "file": "flips.csv",
+    "doi": "10.5281/zenodo.25655799",
+    "zenodo": "https://zenodo.org/records/25655799",
     "label": "Estimator performance",
     "source": "https://github.com/AderoVick/beyond-accuracy/blob/670f82626e8e878a0dcec819633c08746b1ec61f/results/summary.csv",
     "reproduce": "https://github.com/AderoVick/beyond-accuracy/blob/670f82626e8e878a0dcec819633c08746b1ec61f/README.md#reproduce-the-study",
@@ -58,6 +64,8 @@
   },
   "pub-trial": {
     "file": "trials.csv",
+    "doi": "10.5281/zenodo.25655797",
+    "zenodo": "https://zenodo.org/records/25655797",
     "label": "Estimator performance",
     "source": "https://github.com/AderoVick/target-trial-emulation/blob/d2d218ace69bfd11aed676b92781b725d53ca9cb/results/summary_estimators.csv",
     "reproduce": "https://github.com/AderoVick/target-trial-emulation/blob/d2d218ace69bfd11aed676b92781b725d53ca9cb/README.md#reproduce",
@@ -65,6 +73,8 @@
   },
   "pub-energy": {
     "file": "datacenter.csv",
+    "doi": "10.5281/zenodo.25634124",
+    "zenodo": "https://zenodo.org/records/25634124",
     "label": "Controller savings",
     "source": "https://github.com/AderoVick/ai-datacenter-energy/blob/866a1615602337752b0f1c8e0e59344eea50aa39/results/summary_controllers.csv",
     "reproduce": "https://github.com/AderoVick/ai-datacenter-energy/blob/866a1615602337752b0f1c8e0e59344eea50aa39/README.md#reproduce",
@@ -72,6 +82,8 @@
   },
   "pub-nowcast": {
     "file": "nowcast.csv",
+    "doi": "10.5281/zenodo.25635097",
+    "zenodo": "https://zenodo.org/records/25635097",
     "label": "Nowcast accuracy",
     "source": "https://github.com/AderoVick/small-area-nowcasting/blob/e3f0adc87bafff0be0bfa2c53e10c7666f3756d1/results/summary_cells.csv",
     "reproduce": "https://github.com/AderoVick/small-area-nowcasting/blob/e3f0adc87bafff0be0bfa2c53e10c7666f3756d1/README.md#reproduce",
@@ -79,6 +91,8 @@
   },
   "pub-privacy": {
     "file": "privacy.csv",
+    "doi": "10.5281/zenodo.25612445",
+    "zenodo": "https://zenodo.org/records/25612445",
     "label": "Survey releases",
     "source": "https://github.com/AderoVick/synthetic-microdata-privacy/blob/613217e815a109ba995e5b7a3f035582cb39d76a/results/summary_releases.csv",
     "reproduce": "https://github.com/AderoVick/synthetic-microdata-privacy/blob/613217e815a109ba995e5b7a3f035582cb39d76a/README.md#reproduce",
@@ -86,6 +100,8 @@
   },
   "pub-insurance": {
     "file": "insurance.csv",
+    "doi": "10.5281/zenodo.25587439",
+    "zenodo": "https://zenodo.org/records/25587439",
     "label": "Insurance products",
     "source": "https://github.com/AderoVick/index-insurance-basis-risk/blob/74353207550aa21f670bbecc9b068636fbf8ca56/results/summary_products.csv",
     "reproduce": "https://github.com/AderoVick/index-insurance-basis-risk/blob/74353207550aa21f670bbecc9b068636fbf8ca56/README.md#reproduce",
@@ -93,6 +109,12 @@
   },
   "pub-mules": {
     "file": "mules.csv",
+    "version": "2",
+    "paper": "https://aderovick.github.io/mule-network-detection/paper.html",
+    "originalPreprint": {
+      "doi": "10.5281/zenodo.25584795",
+      "zenodo": "https://zenodo.org/records/25584795"
+    },
     "label": "Follow-up audits",
     "source": "https://github.com/AderoVick/mule-network-detection/blob/e62b6795270146543ef2fc937044e6b40c8c9e01/results/summary_followup_audit.csv",
     "reproduce": "https://github.com/AderoVick/mule-network-detection/blob/e62b6795270146543ef2fc937044e6b40c8c9e01/README.md#reproduce",
@@ -100,6 +122,8 @@
   },
   "pub-reasoning": {
     "file": "reasoning.csv",
+    "doi": "10.5281/zenodo.25578292",
+    "zenodo": "https://zenodo.org/records/25578292",
     "label": "Reasoning estimates",
     "source": "https://github.com/AderoVick/reasoning-reliability/blob/c3610f4380ebe3881a71036f5ea6dba13ec8c507/results/summary.csv",
     "reproduce": "https://github.com/AderoVick/reasoning-reliability/blob/c3610f4380ebe3881a71036f5ea6dba13ec8c507/README.md#reproduce",
@@ -107,6 +131,8 @@
   },
   "pub-linkage": {
     "file": "linkage.csv",
+    "doi": "10.13140/RG.2.2.11250.13760",
+    "zenodo": "https://zenodo.org/records/25577861",
     "label": "Record linkage",
     "source": "https://github.com/AderoVick/panel-linkage-uncertainty/blob/efd63b8cf6fb00c8fa4f721224ffc98f3f95413c/results/summary.csv",
     "reproduce": "https://github.com/AderoVick/panel-linkage-uncertainty/blob/efd63b8cf6fb00c8fa4f721224ffc98f3f95413c/README.md#reproducing-the-study",

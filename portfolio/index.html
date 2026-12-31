@@ -217,6 +217,8 @@
       {
         "@type": "ScholarlyArticle",
         "@id": "https://aderovick.github.io/small-area-nowcasting/#paper",
+        "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.5281/zenodo.25635097"},
+        "sameAs": "https://zenodo.org/records/25635097",
         "headline": "Between the surveys: honest monthly small-area nowcasts of poverty and unemployment from surveys and high-frequency signals",
         "author": {"@type": "Person", "@id": "https://aderovick.github.io/portfolio/#victor", "name": "Victor Odhiambo Adero"},
         "datePublished": "2026-12-25",
@@ -254,14 +256,27 @@
       {
         "@type": "ScholarlyArticle",
         "@id": "https://aderovick.github.io/mule-network-detection/#paper",
-        "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.5281/zenodo.25584795"},
-        "sameAs": "https://zenodo.org/records/25584795",
+        "version": "2",
         "headline": "Following the money: collective detection of money-mule networks in mobile-money payments, and how to measure what detection misses",
         "author": {"@type": "Person", "@id": "https://aderovick.github.io/portfolio/#victor", "name": "Victor Odhiambo Adero"},
-        "datePublished": "2026-12-23",
-        "url": "https://aderovick.github.io/mule-network-detection/",
+        "datePublished": "2026-12-24",
+        "url": "https://aderovick.github.io/mule-network-detection/paper.html",
         "encoding": {"@type": "MediaObject", "contentUrl": "https://aderovick.github.io/mule-network-detection/paper.pdf", "encodingFormat": "application/pdf"},
-        "isBasedOn": "https://github.com/AderoVick/mule-network-detection",
+        "isBasedOn": [
+          "https://github.com/AderoVick/mule-network-detection",
+          {
+            "@type": "CreativeWork",
+            "version": "1",
+            "datePublished": "2026-12-23",
+            "identifier": {
+              "@type": "PropertyValue",
+              "propertyID": "DOI",
+              "value": "10.5281/zenodo.25584795"
+            },
+            "sameAs": "https://zenodo.org/records/25584795",
+            "url": "https://doi.org/10.5281/zenodo.25584795"
+          }
+        ],
         "license": "https://creativecommons.org/licenses/by/4.0/"
       },
       {
@@ -286,15 +301,18 @@
         "sameAs": "https://zenodo.org/records/25577861",
         "datePublished": "2026-12-23",
         "url": "https://aderovick.github.io/panel-linkage-uncertainty/",
-        "isBasedOn": "https://github.com/AderoVick/panel-linkage-uncertainty"
+        "encoding": {"@type": "MediaObject", "contentUrl": "https://aderovick.github.io/panel-linkage-uncertainty/paper.pdf", "encodingFormat": "application/pdf"},
+        "isBasedOn": "https://github.com/AderoVick/panel-linkage-uncertainty",
+        "license": "https://creativecommons.org/licenses/by/4.0/"
       },
       {
         "@type": "ScholarlyArticle",
         "@id": "https://doi.org/10.58283/fce.v2i2.143",
         "headline": "The Impact of Free Primary Education in Kenya",
-        "author": [{"@id":"https://aderovick.github.io/portfolio/#victor"}, {"@type":"Person","name":"Happiness Atieno Otieno"}],
+        "author": [{"@type": "Person", "@id": "https://aderovick.github.io/portfolio/#victor", "name": "Victor Odhiambo Adero"}, {"@type": "Person", "name": "Happiness Atieno Otieno"}],
         "datePublished": "2023",
-        "isPartOf": {"@type":"Periodical","name":"Fronteras en Ciencias de la Educación"},
+        "isPartOf": {"@type": "PublicationIssue", "issueNumber": "2", "isPartOf": {"@type": "PublicationVolume", "volumeNumber": "2", "isPartOf": {"@type": "Periodical", "name": "Fronteras en Ciencias de la Educación"}}},
+        "pagination": "1-16",
         "identifier": {"@type":"PropertyValue","propertyID":"DOI","value":"10.58283/fce.v2i2.143"},
         "sameAs": "https://zenodo.org/records/25577798",
         "url": "https://doi.org/10.58283/fce.v2i2.143"
@@ -558,7 +576,7 @@
 <div class="published" id="small-area-nowcasting">
 <div><p class="type">Working paper · 2026 · Official statistics</p>
 <h3>Between the surveys</h3>
-<p class="small">Victor Odhiambo Adero · <a class="textlink" href="https://github.com/AderoVick/small-area-nowcasting" rel="noopener">Code and data on GitHub</a></p>
+<p class="small">Victor Odhiambo Adero · <a class="textlink" href="https://doi.org/10.5281/zenodo.25635097" rel="noopener">DOI 10.5281/zenodo.25635097</a> · <a class="textlink" href="https://zenodo.org/records/25635097" rel="noopener">View on Zenodo</a> · <a class="textlink" href="https://github.com/AderoVick/small-area-nowcasting" rel="noopener">Code and data on GitHub</a></p>
 <p>How soon can a district see a rise in poverty after a drought? I compared six methods across 500 simulation runs. In the 200 base runs, a model combining surveys with mobile money, job searches and satellite data captured half the rise in 2.5 months on average. The surveys-only model took 16.5 months. Across all months, surveys alone gave slightly more accurate poverty estimates.</p>
 <p class="small"><a class="textlink" href="../small-area-nowcasting/paper.html">Read the paper</a> · <a class="textlink" href="../small-area-nowcasting/paper.pdf">PDF</a> · <a class="textlink" href="../small-area-nowcasting/#demo">Try the nowcast demo</a> · <a class="textlink" href="../small-area-nowcasting/brief.html">Brief for statistics offices and funders</a></p></div>
 <a class="btn outline" href="../small-area-nowcasting/"><svg class="icon" aria-hidden="true"><use href="#doc"/></svg>Explore study</a>
@@ -580,11 +598,11 @@
 <a class="btn outline" href="../index-insurance-basis-risk/"><svg class="icon" aria-hidden="true"><use href="#doc"/></svg>Explore study</a>
 </div>
 <div class="published" id="mule-network-detection">
-<div><p class="type">Working paper · 2026 · Payment fraud</p>
+<div><p class="type">Working paper · Revision 2 · 24 December 2026 · Payment fraud</p>
 <h3>Following the money</h3>
-<p class="small">Victor Odhiambo Adero · <a href="https://doi.org/10.5281/zenodo.25584795" rel="noopener">DOI 10.5281/zenodo.25584795</a> · <a class="textlink" href="https://zenodo.org/records/25584795" rel="noopener">View on Zenodo</a> · <a class="textlink" href="https://github.com/AderoVick/mule-network-detection" rel="noopener">Code and data on GitHub</a></p>
+<p class="small">Victor Odhiambo Adero · <a href="https://doi.org/10.5281/zenodo.25584795" rel="noopener">Original preprint DOI 10.5281/zenodo.25584795</a> · <a class="textlink" href="https://zenodo.org/records/25584795" rel="noopener">Original on Zenodo</a> · <a class="textlink" href="https://github.com/AderoVick/mule-network-detection" rel="noopener">Code and data on GitHub</a></p>
 <p>On a simulated mobile-money network, a Markov random field over the payment graph found 90% of the money-mule accounts no victim had reported with 100 investigations a month, against 36% for a rule scorecard. It flagged 1.7 scam victims per 100 investigations, against 18.6 for guilt by association. When the mules changed behaviour, only a random audit of uninvestigated accounts noticed that detection had failed.</p>
-<p class="small"><a class="textlink" href="../mule-network-detection/#demo">Try the network demo</a> · <a class="textlink" href="../mule-network-detection/brief.html">Brief for banks and regulators</a> · <a class="textlink" href="../mule-network-detection/paper.pdf">Download the PDF</a></p></div>
+<p class="small"><a class="textlink" href="../mule-network-detection/#demo">Try the network demo</a> · <a class="textlink" href="../mule-network-detection/brief.html">Brief for banks and regulators</a> · <a class="textlink" href="../mule-network-detection/paper.html">Read revision 2</a> · <a class="textlink" href="../mule-network-detection/paper.pdf">Download the PDF</a></p></div>
 <a class="btn outline" href="../mule-network-detection/"><svg class="icon" aria-hidden="true"><use href="#doc"/></svg>Explore study</a>
 </div>
 <div class="published" id="reasoning-reliability">
@@ -597,7 +615,7 @@
 </div>
 <div class="published" id="record-linkage">
 <div><p class="type">Working paper · 2026 · open code</p>
-<h3>When the best match is not unique: record-linkage ambiguity in panel household surveys</h3>
+<h3>When the best match is not unique: record-linkage ambiguity and labour-force gross flows in panel household surveys</h3>
 <p class="small">Victor Odhiambo Adero and Happiness Atieno Otieno · <a href="https://doi.org/10.13140/RG.2.2.11250.13760" rel="noopener">DOI 10.13140/RG.2.2.11250.13760</a> · <a class="textlink" href="https://zenodo.org/records/25577861" rel="noopener">View on Zenodo</a></p>
 <p>Without names, twins, siblings in the same age band and rounded ages can make several links equally good. The paper counts these ties exactly. It then shows that a joint Bayesian model of links and labour-force transitions removes the bias that ordinary linkage leaves in employment flows.</p>
 <p class="small">Python package, tests, Monte Carlo study and an interactive demo</p></div>

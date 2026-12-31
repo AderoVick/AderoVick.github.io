@@ -4,7 +4,7 @@
 .hub-deck{justify-content:space-between;gap:18px}
 .hub-deck p,.pub-extra p,.prose p,.aside-copy,.code-list span,#noMatch p{color:var(--muted);font-size:16px;letter-spacing:-.012em;line-height:1.62;max-width:64ch}
 .hub-deck p{max-width:55ch;font-size:18px}
-.profile-links{gap:24px}
+.profile-links{gap:12px 24px;flex-wrap:wrap}.profile-links a{white-space:nowrap}
 .profile-links a,.refs a,.prose a{font-weight:560;font-size:14px;color:var(--ink);gap:6px;text-decoration:underline;text-underline-offset:5px;text-decoration-color:var(--rule)}
 .profile-links .arrow{color:var(--orange)}
 .finder{margin-top:35px;gap:20px;justify-content:space-between;flex-wrap:wrap}

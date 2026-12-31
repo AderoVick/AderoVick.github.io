@@ -341,6 +341,8 @@
           "item": {
             "@type": "ScholarlyArticle",
             "@id": "https://aderovick.github.io/small-area-nowcasting/#paper",
+            "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.5281/zenodo.25635097"},
+            "sameAs": "https://zenodo.org/records/25635097",
             "headline": "Between the surveys: honest monthly small-area nowcasts of poverty and unemployment from surveys and high-frequency signals",
             "author": {
               "@type": "Person",
@@ -422,26 +424,35 @@
           "item": {
             "@type": "ScholarlyArticle",
             "@id": "https://aderovick.github.io/mule-network-detection/#paper",
-            "identifier": {
-              "@type": "PropertyValue",
-              "propertyID": "DOI",
-              "value": "10.5281/zenodo.25584795"
-            },
-            "sameAs": "https://zenodo.org/records/25584795",
+            "version": "2",
             "headline": "Following the money: collective detection of money-mule networks in mobile-money payments, and how to measure what detection misses",
             "author": {
               "@type": "Person",
               "@id": "https://aderovick.github.io/portfolio/#victor",
               "name": "Victor Odhiambo Adero"
             },
-            "datePublished": "2026-12-23",
-            "url": "https://aderovick.github.io/mule-network-detection/",
+            "datePublished": "2026-12-24",
+            "url": "https://aderovick.github.io/mule-network-detection/paper.html",
             "encoding": {
               "@type": "MediaObject",
               "contentUrl": "https://aderovick.github.io/mule-network-detection/paper.pdf",
               "encodingFormat": "application/pdf"
             },
-            "isBasedOn": "https://github.com/AderoVick/mule-network-detection",
+            "isBasedOn": [
+              "https://github.com/AderoVick/mule-network-detection",
+              {
+                "@type": "CreativeWork",
+                "version": "1",
+                "datePublished": "2026-12-23",
+                "identifier": {
+                  "@type": "PropertyValue",
+                  "propertyID": "DOI",
+                  "value": "10.5281/zenodo.25584795"
+                },
+                "sameAs": "https://zenodo.org/records/25584795",
+                "url": "https://doi.org/10.5281/zenodo.25584795"
+              }
+            ],
             "license": "https://creativecommons.org/licenses/by/4.0/"
           }
         },
@@ -623,7 +634,7 @@
 <section class="hub-intro">
 <div class="wrap"><p class="signature">Victor Odhiambo Adero</p>
 <h1>Research <em>library.</em></h1>
-<div class="hub-deck"><p>Read the papers, try an experiment or download the simulation results to reproduce an analysis.</p><div class="profile-links"><a href="https://scholar.google.com/citations?user=EAvuqPQAAAAJ&amp;hl=en">Google Scholar <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a><a href="https://orcid.org/0009-0004-9707-9954">ORCID <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a><a href="#code">Open code ↓</a></div></div>
+<div class="hub-deck"><p>Read the papers, try an experiment or download the simulation results to reproduce an analysis.</p><div class="profile-links"><a href="https://scholar.google.com/citations?user=EAvuqPQAAAAJ&amp;hl=en">Google Scholar <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a><a href="https://orcid.org/0009-0004-9707-9954">ORCID <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a><a href="#code">Open code ↓</a><a href="publications.bib" download>All citations (.bib) ↓</a></div></div>
 <div id="find" class="finder" hidden><label class="search-field"><svg class="lens" width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><use href="#lens"/></svg><input type="search" id="filterPubs" placeholder="Search by title, topic, author or DOI" aria-label="Search publications" autocomplete="off"><kbd>Ctrl K</kbd></label><div role="group" class="filters" aria-label="Publication filters"><button data-filter="all" aria-pressed="true">All work</button><button data-filter="paper" aria-pressed="false">Working papers</button><button data-filter="journal" aria-pressed="false">Journal articles</button><button data-filter="demo" aria-pressed="false">Interactive</button><button data-filter="dataset" aria-pressed="false">Datasets</button><button data-filter="guide" aria-pressed="false">Guides</button></div></div>
 </div></section>
 <section class="wrap collection" aria-label="Publications"><div class="result-line" hidden><span role="status" id="resultCount"></span><button id="clearAll" hidden>Clear filters ×</button><label>Sort by <select id="sortResults"><option value="date">Newest first</option><option value="title">Title A–Z</option><option value="old">Oldest first</option></select></label></div>
@@ -691,8 +702,8 @@
   title       = {Did the discount pay? A known-truth test of a retail report's discount scenario and of promotion estimates from its own sales ledger},
   institution = {AderoVick working papers},
   year        = {2026},
-  type        = {Working paper},
   doi         = {10.5281/zenodo.25828670},
+  type        = {Working paper},
   url         = {https://aderovick.github.io/victor-analytics-portfolio/paper.html},
   note        = {Simulation study with synthetic data. Software and data at https://github.com/AderoVick/victor-analytics-portfolio}
 }</code></pre></details></div>
@@ -741,7 +752,8 @@
 <a href="../bitcoin-nasdaq-spillover/">Explore the study</a>
 <a class="download" href="../data/research/bitcoin-nasdaq.csv" download>Results CSV ↓</a><a href="../statistical-consulting/">Statistical consulting →</a></div>
 <div class="pub-extra"><details><summary>Overview &amp; links<span class="plus"></span></summary><p class="pub-abstract">Daily returns moved together more closely after 2019. Across 620 weeks, the tests found little evidence that volatility in either market consistently predicted volatility in the other. The analysis uses 2,992 pairs of daily returns. A separate test drops the first lag to check whether different closing times could explain an apparent lead.</p>
-<div class="refs"><a href="https://zenodo.org/records/25709029" rel="noopener">View on Zenodo</a><a href="https://github.com/AderoVick/bitcoin-nasdaq-spillover">Code and results on GitHub</a></div></details>
+<div class="refs"><a href="https://zenodo.org/records/25709029" rel="noopener">View on Zenodo</a><a href="https://github.com/AderoVick/bitcoin-nasdaq-spillover">Code and results on GitHub</a>
+<a href="../bitcoin-nasdaq-spillover/citation.bib" download>Download BibTeX</a></div></details>
 <details><summary>Reproduce<span class="plus"></span></summary><p>Each row covers one period. The daily correlation measures how closely returns moved together. The spillover index measures the percentage of ten-week forecast error variance attributed to shocks in the other market. It does not establish causation. The CSV contains summary estimates only. The repository explains how to obtain the Coinbase and Nasdaq series via FRED.</p>
 <div class="refs"><a href="https://github.com/AderoVick/bitcoin-nasdaq-spillover/blob/main/README.md#reproduce">Reproduction instructions ↗</a><a href="https://github.com/AderoVick/bitcoin-nasdaq-spillover/blob/main/results/results.json">Full estimates on GitHub ↗</a></div></details>
 <details><summary>Cite<span class="plus"></span></summary><button class="copy-cite" type="button">Copy BibTeX</button><pre><code>@unpublished{adero2026bitcoin,
@@ -824,15 +836,16 @@
 <a href="../beyond-accuracy/brief.html">Brief for buyers, builders, regulators and investors</a>
 <a href="https://doi.org/10.5281/zenodo.25655799" rel="noopener">DOI 10.5281/zenodo.25655799</a>
 <a href="https://zenodo.org/records/25655799" rel="noopener">View on Zenodo</a>
-<a href="https://github.com/AderoVick/beyond-accuracy">Code, benchmark and data on GitHub</a></div></details><details><summary>Reproduce<span class="plus"></span></summary><p>Truth, mean estimate, bias, empirical and model standard errors, coverage and rejection rates of every estimator (accuracy, disagreement, pass^k, excess flip rate, hidden sensitivity, stale answers, calibration error and the mixed model's variances), by simulated model and run size.</p><div class="refs"><a href="https://github.com/AderoVick/beyond-accuracy/blob/670f82626e8e878a0dcec819633c08746b1ec61f/README.md#reproduce-the-study">Reproduction instructions <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a><a href="https://github.com/AderoVick/beyond-accuracy/blob/670f82626e8e878a0dcec819633c08746b1ec61f/results/summary.csv">Original CSV on GitHub <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a></div></details><details><summary>Cite<span class="plus"></span></summary><button class="copy-cite" type="button">Copy BibTeX</button><pre><code>@techreport{adero2026flip,
+<a href="https://github.com/AderoVick/beyond-accuracy">Code, benchmark and data on GitHub</a>
+<a href="../beyond-accuracy/citation.bib" download>Download BibTeX</a></div></details><details><summary>Reproduce<span class="plus"></span></summary><p>Truth, mean estimate, bias, empirical and model standard errors, coverage and rejection rates of every estimator (accuracy, disagreement, pass^k, excess flip rate, hidden sensitivity, stale answers, calibration error and the mixed model's variances), by simulated model and run size.</p><div class="refs"><a href="https://github.com/AderoVick/beyond-accuracy/blob/670f82626e8e878a0dcec819633c08746b1ec61f/README.md#reproduce-the-study">Reproduction instructions <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a><a href="https://github.com/AderoVick/beyond-accuracy/blob/670f82626e8e878a0dcec819633c08746b1ec61f/results/summary.csv">Original CSV on GitHub <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a></div></details><details><summary>Cite<span class="plus"></span></summary><button class="copy-cite" type="button">Copy BibTeX</button><pre><code>@techreport{adero2026flip,
   author      = {Adero, Victor Odhiambo},
-  title       = {Beyond accuracy: a statistical framework for
-                 detecting hidden reasoning failures in large
-                 language models},
+  title       = {Beyond accuracy: a statistical framework for detecting hidden reasoning failures in large language models},
   institution = {AderoVick working papers},
   year        = {2026},
+  type        = {Working paper},
   doi         = {10.5281/zenodo.25655799},
-  url         = {https://aderovick.github.io/beyond-accuracy/paper.html}
+  url         = {https://aderovick.github.io/beyond-accuracy/paper.html},
+  note        = {Simulation study. Benchmark and software at https://github.com/AderoVick/beyond-accuracy}
 }</code></pre></details></div>
 </div>
 </article>
@@ -848,15 +861,15 @@
 <div class="pub-extra"><details><summary>Overview &amp; links<span class="plus"></span></summary><p class="pub-abstract">This study uses 1,000 simulated cohorts to compare five methods for estimating the effect of intensifying treatment at a marker threshold of 7.0% versus 8.0%. The true difference in three-year cardiovascular risk was −1.58 percentage points in four scenarios and −1.05 points in the nonlinear scenario. In the baseline scenario, the cross-fitted targeted estimator had a bias of +0.04 percentage points and 96.5% coverage for nominal 95% intervals. When unrecorded frailty influenced treatment, all five methods overstated the simulated benefit of earlier treatment. A negative-control outcome raised a warning in 97 of 200 such cohorts (48.5%).</p><div class="refs"><a href="../target-trial-emulation/brief.html">Brief for health systems and funders</a>
 <a href="https://doi.org/10.5281/zenodo.25655797" rel="noopener">DOI 10.5281/zenodo.25655797</a>
 <a href="https://zenodo.org/records/25655797" rel="noopener">View on Zenodo</a>
-<a href="https://github.com/AderoVick/target-trial-emulation">Code and data on GitHub</a></div></details><details><summary>Reproduce<span class="plus"></span></summary><p>Bias, empirical and model standard errors, root mean squared error, coverage and interval width of five estimators of each strategy's three-year risk and of their difference, by simulated scenario.</p><div class="refs"><a href="https://github.com/AderoVick/target-trial-emulation/blob/d2d218ace69bfd11aed676b92781b725d53ca9cb/README.md#reproduce">Reproduction instructions <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a><a href="https://github.com/AderoVick/target-trial-emulation/blob/d2d218ace69bfd11aed676b92781b725d53ca9cb/results/summary_estimators.csv">Original CSV on GitHub <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a></div></details><details><summary>Cite<span class="plus"></span></summary><button class="copy-cite" type="button">Copy BibTeX</button><pre><code>@techreport{adero2026tte,
+<a href="https://github.com/AderoVick/target-trial-emulation">Code and data on GitHub</a>
+<a href="../target-trial-emulation/citation.bib" download>Download BibTeX</a></div></details><details><summary>Reproduce<span class="plus"></span></summary><p>Bias, empirical and model standard errors, root mean squared error, coverage and interval width of five estimators of each strategy's three-year risk and of their difference, by simulated scenario.</p><div class="refs"><a href="https://github.com/AderoVick/target-trial-emulation/blob/d2d218ace69bfd11aed676b92781b725d53ca9cb/README.md#reproduce">Reproduction instructions <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a><a href="https://github.com/AderoVick/target-trial-emulation/blob/d2d218ace69bfd11aed676b92781b725d53ca9cb/results/summary_estimators.csv">Original CSV on GitHub <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a></div></details><details><summary>Cite<span class="plus"></span></summary><button class="copy-cite" type="button">Copy BibTeX</button><pre><code>@techreport{adero2026tte,
   author      = {Adero, Victor Odhiambo},
-  title       = {Emulating the trial that was never run: targeted
-                 learning for treatment strategies in routine
-                 health records},
+  title       = {Emulating the trial that was never run: targeted learning for treatment strategies in routine health records},
   institution = {AderoVick working papers},
   year        = {2026},
   doi         = {10.5281/zenodo.25655797},
-  url         = {https://aderovick.github.io/target-trial-emulation/paper.html}
+  url         = {https://aderovick.github.io/target-trial-emulation/paper.html},
+  note        = {Working paper, simulation study}
 }</code></pre></details></div>
 </div>
 </article>
@@ -872,14 +885,15 @@
 <div class="pub-extra"><details><summary>Overview &amp; links<span class="plus"></span></summary><p class="pub-abstract">Can a data centre reduce emissions by shifting AI training to cleaner hours? This study compares six scheduling policies in 400 simulated months on a cluster of 1,000 accelerators. Across the 100 base-case months, the stochastic planner reduced emissions per unit of useful work by 12.1% and electricity cost per unit by 14.0% versus immediate dispatch. It met every deadline due during the 28-day window but completed 0.97% less training work within it. Of six methods for verifying savings, randomly assigning jobs to two groups of accelerators gave the smallest root mean squared error, 0.62 percentage points in the base case and 0.80 under high load.</p><div class="refs"><a href="../ai-datacenter-energy/brief.html">Brief for operators and investors</a>
 <a href="https://doi.org/10.5281/zenodo.25634124" rel="noopener">DOI 10.5281/zenodo.25634124</a>
 <a href="https://zenodo.org/records/25634124" rel="noopener">View on Zenodo</a>
-<a href="https://github.com/AderoVick/ai-datacenter-energy">Code and data on GitHub</a></div></details><details><summary>Reproduce<span class="plus"></span></summary><p>Changes in emissions, cost and energy per unit of useful work relative to immediate dispatch, training work completed in 28 days, deadline misses and comparisons with the perfect-forecast benchmark.</p><div class="refs"><a href="https://github.com/AderoVick/ai-datacenter-energy/blob/866a1615602337752b0f1c8e0e59344eea50aa39/README.md#reproduce">Reproduction instructions <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a><a href="https://github.com/AderoVick/ai-datacenter-energy/blob/866a1615602337752b0f1c8e0e59344eea50aa39/results/summary_controllers.csv">Original CSV on GitHub <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a></div></details><details><summary>Cite<span class="plus"></span></summary><button class="copy-cite" type="button">Copy BibTeX</button><pre><code>@techreport{adero2026dcflex,
+<a href="https://github.com/AderoVick/ai-datacenter-energy">Code and data on GitHub</a>
+<a href="../ai-datacenter-energy/citation.bib" download>Download BibTeX</a></div></details><details><summary>Reproduce<span class="plus"></span></summary><p>Changes in emissions, cost and energy per unit of useful work relative to immediate dispatch, training work completed in 28 days, deadline misses and comparisons with the perfect-forecast benchmark.</p><div class="refs"><a href="https://github.com/AderoVick/ai-datacenter-energy/blob/866a1615602337752b0f1c8e0e59344eea50aa39/README.md#reproduce">Reproduction instructions <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a><a href="https://github.com/AderoVick/ai-datacenter-energy/blob/866a1615602337752b0f1c8e0e59344eea50aa39/results/summary_controllers.csv">Original CSV on GitHub <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a></div></details><details><summary>Cite<span class="plus"></span></summary><button class="copy-cite" type="button">Copy BibTeX</button><pre><code>@techreport{adero2026dcflex,
   author      = {Adero, Victor Odhiambo},
-  title       = {Same work, less carbon? Scheduling AI training under uncertainty
-                 and verifying emissions savings},
+  title       = {Same work, less carbon? Scheduling {AI} training under uncertainty and verifying emissions savings},
   institution = {AderoVick working papers},
   year        = {2026},
   doi         = {10.5281/zenodo.25634124},
-  url         = {https://aderovick.github.io/ai-datacenter-energy/paper.html}
+  url         = {https://doi.org/10.5281/zenodo.25634124},
+  note        = {Working paper, simulation study}
 }</code></pre></details></div>
 </div>
 </article>
@@ -893,13 +907,17 @@
 <a class="launch-study" href="../small-area-nowcasting/#demo">Open demo <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a>
 <a class="download" href="../data/research/nowcast.csv" download>Results CSV ↓</a><a href="../monitoring-evaluation/">Monitoring and evaluation →</a></div>
 <div class="pub-extra"><details><summary>Overview &amp; links<span class="plus"></span></summary><p class="pub-abstract">When surveys are months apart, can mobile money, job searches and satellite observations flag a shock earlier? This study compares six methods across 500 simulations in four scenarios. In the 200 base runs, a switching state-space model captured half the drought-related rise in poverty after 2.5 months on average, compared with 16.5 months for the surveys-only model. From shock onset through month 12, it reduced poverty root mean squared error from 10.60 to 6.11 percentage points. Across all months, the same error rose from 5.20 to 5.32 points. The 90% intervals from the switching model contained the simulated truth 91.7% of the time for poverty and 85.9% for unemployment.</p><div class="refs"><a href="../small-area-nowcasting/brief.html">Brief for statistics offices and funders</a>
-<a href="https://github.com/AderoVick/small-area-nowcasting">Code and data on GitHub</a></div></details><details><summary>Reproduce<span class="plus"></span></summary><p>Accuracy, bias, 90% interval coverage and width by method, indicator, kind of month and simulated scenario.</p><div class="refs"><a href="https://github.com/AderoVick/small-area-nowcasting/blob/e3f0adc87bafff0be0bfa2c53e10c7666f3756d1/README.md#reproduce">Reproduction instructions <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a><a href="https://github.com/AderoVick/small-area-nowcasting/blob/e3f0adc87bafff0be0bfa2c53e10c7666f3756d1/results/summary_cells.csv">Original CSV on GitHub <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a></div></details><details><summary>Cite<span class="plus"></span></summary><button class="copy-cite" type="button">Copy BibTeX</button><pre><code>@techreport{adero2026nowcast,
+<a href="https://doi.org/10.5281/zenodo.25635097" rel="noopener">DOI 10.5281/zenodo.25635097</a>
+<a href="https://zenodo.org/records/25635097" rel="noopener">View on Zenodo</a>
+<a href="https://github.com/AderoVick/small-area-nowcasting">Code and data on GitHub</a>
+<a href="../small-area-nowcasting/citation.bib" download>Download BibTeX</a></div></details><details><summary>Reproduce<span class="plus"></span></summary><p>Accuracy, bias, 90% interval coverage and width by method, indicator, kind of month and simulated scenario.</p><div class="refs"><a href="https://github.com/AderoVick/small-area-nowcasting/blob/e3f0adc87bafff0be0bfa2c53e10c7666f3756d1/README.md#reproduce">Reproduction instructions <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a><a href="https://github.com/AderoVick/small-area-nowcasting/blob/e3f0adc87bafff0be0bfa2c53e10c7666f3756d1/results/summary_cells.csv">Original CSV on GitHub <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a></div></details><details><summary>Cite<span class="plus"></span></summary><button class="copy-cite" type="button">Copy BibTeX</button><pre><code>@techreport{adero2026nowcast,
   author      = {Adero, Victor Odhiambo},
   title       = {Between the surveys: honest monthly small-area
                  nowcasts of poverty and unemployment from surveys
                  and high-frequency signals},
   institution = {AderoVick working papers},
   year        = {2026},
+  doi         = {10.5281/zenodo.25635097},
   url         = {https://aderovick.github.io/small-area-nowcasting/paper.html}
 }</code></pre></details></div>
 </div>
@@ -917,12 +935,14 @@
 <a href="https://github.com/AderoVick/synthetic-microdata-privacy">Code and data on GitHub</a>
 <a href="https://doi.org/10.5281/zenodo.25612445" rel="noopener">DOI 10.5281/zenodo.25612445</a>
 <a href="https://zenodo.org/records/25612445" rel="noopener">View on Zenodo</a>
-<a href="https://www.researchgate.net/publication/419834748_Safe_to_share_still_true_differentially_private_synthetic_survey_microdata_with_noise-aware_multiple_synthesis">ResearchGate</a></div></details><details><summary>Reproduce<span class="plus"></span></summary><p>Coverage, interval width and disclosure risk by release method, privacy budget and simulated sample size.</p><div class="refs"><a href="https://github.com/AderoVick/synthetic-microdata-privacy/blob/613217e815a109ba995e5b7a3f035582cb39d76a/README.md#reproduce">Reproduction instructions <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a><a href="https://github.com/AderoVick/synthetic-microdata-privacy/blob/613217e815a109ba995e5b7a3f035582cb39d76a/results/summary_releases.csv">Original CSV on GitHub <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a></div></details><details><summary>Cite<span class="plus"></span></summary><button class="copy-cite" type="button">Copy BibTeX</button><pre><code>@techreport{adero2026safesynth,
+<a href="https://www.researchgate.net/publication/419834748_Safe_to_share_still_true_differentially_private_synthetic_survey_microdata_with_noise-aware_multiple_synthesis">ResearchGate</a>
+<a href="../synthetic-microdata-privacy/citation.bib" download>Download BibTeX</a></div></details><details><summary>Reproduce<span class="plus"></span></summary><p>Coverage, interval width and disclosure risk by release method, privacy budget and simulated sample size.</p><div class="refs"><a href="https://github.com/AderoVick/synthetic-microdata-privacy/blob/613217e815a109ba995e5b7a3f035582cb39d76a/README.md#reproduce">Reproduction instructions <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a><a href="https://github.com/AderoVick/synthetic-microdata-privacy/blob/613217e815a109ba995e5b7a3f035582cb39d76a/results/summary_releases.csv">Original CSV on GitHub <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a></div></details><details><summary>Cite<span class="plus"></span></summary><button class="copy-cite" type="button">Copy BibTeX</button><pre><code>@techreport{adero2026safesynth,
   author      = {Adero, Victor Odhiambo},
   title       = {Safe to share, still true: differentially private
                  synthetic survey microdata with noise-aware
                  multiple synthesis},
   institution = {AderoVick working papers},
+  type        = {Working paper},
   year        = {2026},
   doi         = {10.5281/zenodo.25612445},
   url         = {https://aderovick.github.io/synthetic-microdata-privacy/paper.html}
@@ -941,7 +961,8 @@
 <div class="pub-extra"><details><summary>Overview &amp; links<span class="plus"></span></summary><p class="pub-abstract">Index insurance pays farmers when an index says the season was bad, not when their own harvest fails. On a simulated smallholder region in which every farm's loss is known, a weather-station rainfall index left 20.9% of severe area-wide losses unpaid and single satellite indices 9.2% to 13.9%. A hierarchical Bayesian index that fuses four signals, calibrated on crop cuts and paying its posterior expected payout, left 6.8%. Audits that farmers trigger when the index pays little brought this to 0.1%, at a survey cost of 0.08% of harvest value against 0.55% for crop cuts every season. The study also measures where the design fails: unfounded audit requests and a drying climate that every product priced from the past underestimates.</p><div class="refs"><a href="../index-insurance-basis-risk/brief.html">Brief for insurers and governments</a>
 <a href="https://github.com/AderoVick/index-insurance-basis-risk">Code on GitHub</a>
 <a href="https://doi.org/10.5281/zenodo.25587439" rel="noopener">DOI 10.5281/zenodo.25587439</a>
-<a href="https://zenodo.org/records/25587439" rel="noopener">View on Zenodo</a></div></details><details><summary>Reproduce<span class="plus"></span></summary><p>Missed losses, false alarms, premiums and payout errors by product and simulated weather scenario.</p><div class="refs"><a href="https://github.com/AderoVick/index-insurance-basis-risk/blob/74353207550aa21f670bbecc9b068636fbf8ca56/README.md#reproduce">Reproduction instructions <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a><a href="https://github.com/AderoVick/index-insurance-basis-risk/blob/74353207550aa21f670bbecc9b068636fbf8ca56/results/summary_products.csv">Original CSV on GitHub <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a></div></details><details><summary>Cite<span class="plus"></span></summary><button class="copy-cite" type="button">Copy BibTeX</button><pre><code>@techreport{adero2026basisrisk,
+<a href="https://zenodo.org/records/25587439" rel="noopener">View on Zenodo</a>
+<a href="../index-insurance-basis-risk/citation.bib" download>Download BibTeX</a></div></details><details><summary>Reproduce<span class="plus"></span></summary><p>Missed losses, false alarms, premiums and payout errors by product and simulated weather scenario.</p><div class="refs"><a href="https://github.com/AderoVick/index-insurance-basis-risk/blob/74353207550aa21f670bbecc9b068636fbf8ca56/README.md#reproduce">Reproduction instructions <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a><a href="https://github.com/AderoVick/index-insurance-basis-risk/blob/74353207550aa21f670bbecc9b068636fbf8ca56/results/summary_products.csv">Original CSV on GitHub <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a></div></details><details><summary>Cite<span class="plus"></span></summary><button class="copy-cite" type="button">Copy BibTeX</button><pre><code>@techreport{adero2026basisrisk,
   author      = {Adero, Victor Odhiambo},
   title       = {Paying when it hurts: reducing basis risk in
                  agricultural index insurance with {Bayesian} data
@@ -949,23 +970,34 @@
   institution = {AderoVick working papers},
   year        = {2026},
   doi         = {10.5281/zenodo.25587439},
-  url         = {https://aderovick.github.io/index-insurance-basis-risk/}
+  url         = {https://aderovick.github.io/index-insurance-basis-risk/paper.html}
 }</code></pre></details></div>
 </div>
 </article>
 <article class="pub" aria-labelledby="pub-mules" data-year="2026-12-23" data-kind="paper demo dataset">
 <div class="pub-art"><a href="../mule-network-detection/#demo" data-experiment="mules" class="artwork study-mules" aria-label="Compare mobile money audits on the day of review and after 30 or 60 days."><canvas data-art="mules" aria-hidden="true" width="840" height="420"></canvas><span class="openExp"><svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></span></a><span>Financial crime · Networks</span></div>
-<div class="pub-body"><p class="pub-kind">Working paper · 23 December 2026</p>
+<div class="pub-body"><p class="pub-kind">Working paper · Revision 2 · 24 December 2026</p>
 <h3 id="pub-mules"><a href="../mule-network-detection/">Following the money: collective detection of money-mule networks in mobile-money payments, and how to measure what detection misses</a></h3>
 <p class="pub-meta">Victor Odhiambo Adero</p>
-<div class="pub-links"><a href="../mule-network-detection/paper.html">Read paper</a>
+<div class="pub-links"><a href="../mule-network-detection/paper.html">Read revision 2</a>
 <a href="../mule-network-detection/paper.pdf">PDF</a>
 <a class="launch-study" href="../mule-network-detection/#demo" data-experiment="mules">Run experiment <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a>
 <a class="download" href="../data/research/mules.csv" download>Results CSV ↓</a><a href="../fraud-analytics/">Fraud detection analytics →</a></div>
 <div class="pub-extra"><details><summary>Overview &amp; links<span class="plus"></span></summary><p class="pub-abstract">Fraud teams learn about money-mule accounts mostly from victims who report a scam payment. On a simulated mobile-money network of 20,000 customers, a Markov random field over the payment graph, solved by belief propagation, found 90% of the mule accounts no victim had reported with 100 investigations a month. A rule scorecard found 36%. Guilt by association flagged 18.6 scam victims per 100 investigations; the network model flagged 1.7. When the mules slowed down, every learned model failed and capture–recapture still reported a 100% detection rate against a true 29%. A random audit of uninvestigated accounts was the only measurement that noticed.</p><div class="refs"><a href="../mule-network-detection/brief.html">Brief for banks and regulators</a>
 <a href="https://github.com/AderoVick/mule-network-detection">Code on GitHub</a>
-<a href="https://doi.org/10.5281/zenodo.25584795" rel="noopener">DOI 10.5281/zenodo.25584795</a>
-<a href="https://zenodo.org/records/25584795" rel="noopener">View on Zenodo</a></div></details><details><summary>Reproduce<span class="plus"></span></summary><p>Detection, bias and uncertainty when the same simulated audit sample is reviewed on days 0, 30 and 60.</p><div class="refs"><a href="https://github.com/AderoVick/mule-network-detection/blob/e62b6795270146543ef2fc937044e6b40c8c9e01/README.md#reproduce">Reproduction instructions <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a><a href="https://github.com/AderoVick/mule-network-detection/blob/e62b6795270146543ef2fc937044e6b40c8c9e01/results/summary_followup_audit.csv">Original CSV on GitHub <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a></div></details><details><summary>Cite<span class="plus"></span></summary><button class="copy-cite" type="button">Copy BibTeX</button><pre><code>@techreport{odhiambo2026mules,
+<a href="https://doi.org/10.5281/zenodo.25584795" rel="noopener">Original preprint DOI 10.5281/zenodo.25584795</a>
+<a href="https://zenodo.org/records/25584795" rel="noopener">Original on Zenodo</a>
+<a href="../mule-network-detection/citation.bib" download>Download BibTeX for both editions</a></div></details><details><summary>Reproduce<span class="plus"></span></summary><p>Detection, bias and uncertainty when the same simulated audit sample is reviewed on days 0, 30 and 60.</p><div class="refs"><a href="https://github.com/AderoVick/mule-network-detection/blob/e62b6795270146543ef2fc937044e6b40c8c9e01/README.md#reproduce">Reproduction instructions <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a><a href="https://github.com/AderoVick/mule-network-detection/blob/e62b6795270146543ef2fc937044e6b40c8c9e01/results/summary_followup_audit.csv">Original CSV on GitHub <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a></div></details><details><summary>Cite<span class="plus"></span></summary><p>Revision 2 includes shared devices and follow-up audits. Cite this version for the results shown here.</p><button class="copy-cite" type="button">Copy BibTeX</button><pre><code>@techreport{adero2026mulesv2,
+  author      = {Adero, Victor Odhiambo},
+  title       = {Following the money: collective detection of money-mule
+                 networks in mobile-money payments, and how to measure
+                 what detection misses},
+  institution = {AderoVick working papers},
+  year        = {2026},
+  note        = {Revision 2, 24 December 2026},
+  url         = {https://aderovick.github.io/mule-network-detection/paper.html}
+}</code></pre>
+<p>The DOI identifies the original preprint from 23 December 2026.</p><button class="copy-cite" type="button">Copy BibTeX</button><pre><code>@techreport{odhiambo2026mules,
   author      = {Adero, Victor Odhiambo},
   title       = {Following the money: collective detection of money-mule
                  networks in mobile-money payments, and how to measure
@@ -973,7 +1005,8 @@
   institution = {AderoVick working papers},
   year        = {2026},
   doi         = {10.5281/zenodo.25584795},
-  url         = {https://aderovick.github.io/mule-network-detection/}
+  note        = {Original preprint, 23 December 2026},
+  url         = {https://zenodo.org/records/25584795}
 }</code></pre></details></div>
 </div>
 </article>
@@ -989,7 +1022,8 @@
 <div class="pub-extra"><details><summary>Overview &amp; links<span class="plus"></span></summary><p class="pub-abstract">AI benchmarks score the final answer, but a correct answer can rest on invalid working. In a simulation study with known ground truth, 6.4–25.6% of correct answers rested on invalid reasoning. Verifier scores taken at face value were biased, and a label-free latent class model understated the share when the verifiers shared blind spots. A two-phase audit, in which verifier flags only decide which answers an expert checks, was unbiased in every setting. With 100 expert checks it was more accurate than a random audit of 400.</p><div class="refs"><a href="../reasoning-reliability/brief.html">Brief for evaluation teams</a>
 <a href="https://github.com/AderoVick/reasoning-reliability">Code on GitHub</a>
 <a href="https://doi.org/10.5281/zenodo.25578292" rel="noopener">DOI 10.5281/zenodo.25578292</a>
-<a href="https://zenodo.org/records/25578292" rel="noopener">View on Zenodo</a></div></details><details><summary>Reproduce<span class="plus"></span></summary><p>Bias, error and interval coverage by estimator, simulated reasoner and verifier setting.</p><div class="refs"><a href="https://github.com/AderoVick/reasoning-reliability/blob/c3610f4380ebe3881a71036f5ea6dba13ec8c507/README.md#reproduce">Reproduction instructions <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a><a href="https://github.com/AderoVick/reasoning-reliability/blob/c3610f4380ebe3881a71036f5ea6dba13ec8c507/results/summary.csv">Original CSV on GitHub <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a></div></details><details><summary>Cite<span class="plus"></span></summary><button class="copy-cite" type="button">Copy BibTeX</button><pre><code>@techreport{odhiambo2026reasoning,
+<a href="https://zenodo.org/records/25578292" rel="noopener">View on Zenodo</a>
+<a href="../reasoning-reliability/citation.bib" download>Download BibTeX</a></div></details><details><summary>Reproduce<span class="plus"></span></summary><p>Bias, error and interval coverage by estimator, simulated reasoner and verifier setting.</p><div class="refs"><a href="https://github.com/AderoVick/reasoning-reliability/blob/c3610f4380ebe3881a71036f5ea6dba13ec8c507/README.md#reproduce">Reproduction instructions <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a><a href="https://github.com/AderoVick/reasoning-reliability/blob/c3610f4380ebe3881a71036f5ea6dba13ec8c507/results/summary.csv">Original CSV on GitHub <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a></div></details><details><summary>Cite<span class="plus"></span></summary><button class="copy-cite" type="button">Copy BibTeX</button><pre><code>@techreport{odhiambo2026reasoning,
   author      = {Adero, Victor Odhiambo},
   title       = {Right answer, wrong reasoning: estimating how often correct
                  answers rest on invalid reasoning, with imperfect verifiers
@@ -997,7 +1031,7 @@
   institution = {AderoVick working papers},
   year        = {2026},
   doi         = {10.5281/zenodo.25578292},
-  url         = {https://aderovick.github.io/reasoning-reliability/}
+  url         = {https://aderovick.github.io/reasoning-reliability/paper.html}
 }</code></pre></details></div>
 </div>
 </article>
@@ -1012,14 +1046,15 @@
 <a class="download" href="../data/research/linkage.csv" download>Results CSV ↓</a><a href="../survey-data-audit/">Survey data quality audit →</a></div>
 <div class="pub-extra"><details><summary>Overview &amp; links<span class="plus"></span></summary><p class="pub-abstract">Panel surveys link each person’s record from one quarter to the next. Without names, twins, siblings in the same age band and rounded ages can make several links equally good. The paper counts these ties exactly and shows what they do to labour-force flow estimates. With ages in five-year bands, breaking ties at random overstated churn by 9.5–9.9%. A joint Bayesian model of links and transitions removed that bias.</p><div class="refs"><a href="https://github.com/AderoVick/panel-linkage-uncertainty">Code on GitHub</a>
 <a href="https://doi.org/10.13140/RG.2.2.11250.13760" rel="noopener">DOI 10.13140/RG.2.2.11250.13760</a>
-<a href="https://zenodo.org/records/25577861" rel="noopener">View on Zenodo</a></div></details><details><summary>Reproduce<span class="plus"></span></summary><p>Bias, error and interval coverage for labour-force flows by linkage method and simulated survey scenario.</p><div class="refs"><a href="https://github.com/AderoVick/panel-linkage-uncertainty/blob/efd63b8cf6fb00c8fa4f721224ffc98f3f95413c/README.md#reproducing-the-study">Reproduction instructions <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a><a href="https://github.com/AderoVick/panel-linkage-uncertainty/blob/efd63b8cf6fb00c8fa4f721224ffc98f3f95413c/results/summary.csv">Original CSV on GitHub <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a></div></details><details><summary>Cite<span class="plus"></span></summary><button class="copy-cite" type="button">Copy BibTeX</button><pre><code>@misc{odhiambo2026linkage,
+<a href="https://zenodo.org/records/25577861" rel="noopener">View on Zenodo</a>
+<a href="../panel-linkage-uncertainty/citation.bib" download>Download BibTeX</a></div></details><details><summary>Reproduce<span class="plus"></span></summary><p>Bias, error and interval coverage for labour-force flows by linkage method and simulated survey scenario.</p><div class="refs"><a href="https://github.com/AderoVick/panel-linkage-uncertainty/blob/efd63b8cf6fb00c8fa4f721224ffc98f3f95413c/README.md#reproducing-the-study">Reproduction instructions <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a><a href="https://github.com/AderoVick/panel-linkage-uncertainty/blob/efd63b8cf6fb00c8fa4f721224ffc98f3f95413c/results/summary.csv">Original CSV on GitHub <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a></div></details><details><summary>Cite<span class="plus"></span></summary><button class="copy-cite" type="button">Copy BibTeX</button><pre><code>@misc{odhiambo2026linkage,
   author       = {Adero, Victor Odhiambo and Otieno, Happiness Atieno},
   title        = {When the best match is not unique: record-linkage ambiguity and
                   labour-force gross flows in panel household surveys},
   year         = {2026},
   howpublished = {Working paper},
   doi          = {10.13140/RG.2.2.11250.13760},
-  url          = {https://aderovick.github.io/panel-linkage-uncertainty/}
+  url          = {https://aderovick.github.io/panel-linkage-uncertainty/paper.html}
 }</code></pre></details></div>
 </div>
 </article>
@@ -1039,7 +1074,8 @@
 <p class="pub-meta">Victor Odhiambo Adero and Happiness Atieno Otieno · <em>Fronteras en Ciencias de la Educación</em>, 2(2), 1–16</p>
 <div class="pub-links"><a href="https://doi.org/10.58283/fce.v2i2.143" rel="noopener">DOI 10.58283/fce.v2i2.143</a><a href="../monitoring-evaluation/">Monitoring and evaluation →</a></div>
 <div class="pub-extra"><details><summary>More links<span class="plus"></span></summary><div class="refs"><a href="https://zenodo.org/records/25577798" rel="noopener">View on Zenodo</a>
-<a href="https://www.researchgate.net/publication/373463361_The_Impact_of_Free_Primary_Education_in_Kenya" rel="noopener">ResearchGate</a></div></details><details><summary>Cite<span class="plus"></span></summary><button class="copy-cite" type="button">Copy BibTeX</button><pre><code>@article{adero2023fpe,
+<a href="https://www.researchgate.net/publication/373463361_The_Impact_of_Free_Primary_Education_in_Kenya" rel="noopener">ResearchGate</a>
+<a href="primary-education.bib" download>Download BibTeX</a></div></details><details><summary>Cite<span class="plus"></span></summary><button class="copy-cite" type="button">Copy BibTeX</button><pre><code>@article{adero2023fpe,
   author  = {Adero, Victor Odhiambo and Otieno, Happiness Atieno},
   title   = {The Impact of Free Primary Education in Kenya},
   journal = {Fronteras en Ciencias de la Educaci{\'o}n},
