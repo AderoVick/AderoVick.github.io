@@ -152,5 +152,16 @@
     "status": "Working paper",
     "summary": "Does rewording a problem affect a model’s chance of getting it right? Explore a 7,000-prompt benchmark, separate wording sensitivity from sampling noise and check how well confidence matches accuracy in your browser.",
     "topics": ["LLM Evaluation", "Benchmarks", "Robustness", "Calibration", "Mixed Models", "Python"]
+  },
+  "survey-data-check": {
+    "title": "Survey Data Check",
+    "category": "Research",
+    "websiteUrl": "",
+    "appUrl": "https://aderovick.github.io/survey-data-check/",
+    "paperUrl": "https://aderovick.github.io/survey-data-check/paper.html",
+    "featured": false,
+    "status": "Working paper",
+    "summary": "Check a survey export in your browser: duplicates, missing-value codes, rushed interviews, straightlining, GPS and interviewer effects, with the rows behind each finding. A known-truth study of 57,000 simulated surveys showed that the first interviewer rules missed most interviewers who made up a quarter of their interviews and mistook regional differences for interviewer effects, so the rules were revised.",
+    "topics": ["Survey Methods", "Data Quality", "Interviewer Falsification", "Interviewer Effects", "Multiple Testing", "Simulation"]
   }
 }
