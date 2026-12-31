@@ -306,6 +306,29 @@
     "stars": 1
   },
   {
+    "repo": "survey-data-check",
+    "title": "Survey Data Check",
+    "summary": "Check your survey for duplicates, missing values and unusually quick interviews in your browser. A study of 57,000 simulated surveys tested how often the tool flags fabricated interviews and mistakes regional differences for interviewer effects.",
+    "category": "Research",
+    "language": "Python",
+    "topics": [
+      "Survey Methods",
+      "Data Quality",
+      "Interviewer Falsification",
+      "Interviewer Effects",
+      "Multiple Testing",
+      "Simulation"
+    ],
+    "websiteUrl": "https://aderovick.github.io/survey-data-check/",
+    "appUrl": "https://aderovick.github.io/survey-data-check/?sample",
+    "paperUrl": "https://aderovick.github.io/survey-data-check/paper.html",
+    "repoUrl": "https://github.com/AderoVick/survey-data-check",
+    "updatedAt": "2026-12-31T18:19:36Z",
+    "status": "Working paper",
+    "featured": false,
+    "stars": 0
+  },
+  {
     "repo": "victor-analytics-portfolio",
     "title": "Retail Revenue Report",
     "summary": "Did a November promotion bring in enough extra sales to cover the discount? Explore 8,760 simulated sales lines, change the discount cap and see how a drop in units sold would affect net revenue.",
@@ -369,29 +392,6 @@
     "appUrl": "https://aderovick.github.io/audit-retention-lab/",
     "repoUrl": "https://github.com/AderoVick/audit-reserve-paper",
     "updatedAt": "2026-12-27T21:29:49Z",
-    "status": "Working paper",
-    "featured": false,
-    "stars": 0
-  },
-  {
-    "repo": "survey-data-check",
-    "title": "Survey Data Check",
-    "summary": "Check your survey for duplicates, missing values and unusually quick interviews in your browser. A study of 57,000 simulated surveys tested how often the tool flags fabricated interviews and mistakes regional differences for interviewer effects.",
-    "category": "Research",
-    "language": "Python",
-    "topics": [
-      "Survey Methods",
-      "Data Quality",
-      "Interviewer Falsification",
-      "Interviewer Effects",
-      "Multiple Testing",
-      "Simulation"
-    ],
-    "websiteUrl": "https://aderovick.github.io/survey-data-check/",
-    "appUrl": "https://aderovick.github.io/survey-data-check/?sample",
-    "paperUrl": "https://aderovick.github.io/survey-data-check/paper.html",
-    "repoUrl": "https://github.com/AderoVick/survey-data-check",
-    "updatedAt": "2026-12-31T18:07:02Z",
     "status": "Working paper",
     "featured": false,
     "stars": 0
