@@ -91,6 +91,8 @@
           "item": {
             "@type": "ScholarlyArticle",
             "@id": "https://aderovick.github.io/survey-data-check/paper.html#paper",
+            "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.5281/zenodo.25845049"},
+            "sameAs": "https://zenodo.org/records/25845049",
             "headline": "Catching falsifiers without flagging honest interviewers? A known-truth test of the interviewer checks in a browser-based survey data checker",
             "author": {
               "@type": "Person",
@@ -643,7 +645,9 @@
 <a class="launch-study" href="../survey-data-check/?sample">Try the sample <svg class="arrow ne" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a>
 <a class="download" href="../data/research/survey-interviewers.csv" download>Results CSV ↓</a></div>
 <div class="pub-extra"><details><summary>Overview &amp; links<span class="plus"></span></summary><p class="pub-abstract">I tested Survey Data Check on 57,000 simulated surveys. In one scenario, 12 interviewers worked at different speeds and completed 40 interviews each. One made up 10 interviews. The revised rules flagged that interviewer in 383 of 400 surveys, up from 117. In a separate set of 400 surveys where everyone was honest, the share of surveys with a false alarm rose from 23% to 26%. Supervisors should verify flagged interviews with respondents before drawing conclusions.</p>
-<div class="refs"><a href="https://github.com/AderoVick/survey-data-check">Code and data on GitHub</a>
+<div class="refs"><a href="https://doi.org/10.5281/zenodo.25845049" rel="noopener">DOI 10.5281/zenodo.25845049</a>
+<a href="https://zenodo.org/records/25845049" rel="noopener">View on Zenodo</a>
+<a href="https://github.com/AderoVick/survey-data-check">Code and data on GitHub</a>
 <a href="../survey-data-check/CITATION.bib" download>Download BibTeX</a></div></details>
 <details><summary>Reproduce<span class="plus"></span></summary><p>Each row summarises 400 simulated surveys. To reproduce the chart, select k = 12, m = 40, varied = True and share = 0.25. Multiply caught by 100 for each rule. For false alarms, set share to 0 and compare survey_any.</p>
 <div class="refs"><a href="https://github.com/AderoVick/survey-data-check/blob/main/README.md#reproduce-the-study">Reproduction instructions ↗</a><a href="https://github.com/AderoVick/survey-data-check/blob/main/results/summary_a.csv">Interviewer results ↗</a><a href="https://github.com/AderoVick/survey-data-check/blob/main/results/summary_b.csv">Regional effects results ↗</a></div></details>
@@ -652,6 +656,7 @@
   title       = {Catching falsifiers without flagging honest interviewers? A known-truth test of the interviewer checks in a browser-based survey data checker},
   institution = {AderoVick working papers},
   year        = {2026},
+  doi         = {10.5281/zenodo.25845049},
   type        = {Working paper},
   url         = {https://aderovick.github.io/survey-data-check/paper.html},
   note        = {Simulation study with synthetic data. Software and data at https://github.com/AderoVick/survey-data-check}
